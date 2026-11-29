@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-11-28 16:52",
- "hoy": "2026-11-28",
+ "actualizado": "2026-11-29 16:52",
+ "hoy": "2026-11-29",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -1249,7 +1249,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en ratios típicos de los cuerpos generales del Estado de nivel C2; no se dispone de datos de convocatorias anteriores en el texto."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1318,7 +1318,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en ratios habituales de los cuerpos C1 generales del Estado; no hay datos de ediciones anteriores en el texto."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1372,7 +1372,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en ratios de cuerpos técnicos del Estado de nivel C1; no hay datos de ediciones anteriores en el texto."
    },
    "afin": true,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
