@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-11-29 16:52",
- "hoy": "2026-11-29",
+ "actualizado": "2026-11-30 20:45",
+ "hoy": "2026-11-30",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -1391,7 +1391,7 @@ window.RADAR = {
    "motivoAccesible": "Es turno libre y la titulación exigida es Bachiller o Técnico de FP, que cumple su Técnico Superior.",
    "titulacion": "Bachiller, Técnico de Formación Profesional o titulación equivalente",
    "requisitos": "Ausencia de condena firme por delitos contra la libertad e indemnidad sexual si hay contacto habitual con menores o con personas con discapacidad o en situación de dependencia. Dos plazas reservadas para discapacidad igual o superior al 33 %. Certificado negativo de delitos sexuales al tomar posesión si el puesto implica contacto con menores.",
-   "estado": "proxima",
+   "estado": "abierta",
    "publicado": "2026-11-27",
    "publicadoBOE": null,
    "inicioPlazo": "2026-11-30",
