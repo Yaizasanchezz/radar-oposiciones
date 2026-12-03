@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-02 04:44",
- "hoy": "2026-12-02",
+ "actualizado": "2026-12-03 09:25",
+ "hoy": "2026-12-03",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -1112,7 +1112,7 @@ window.RADAR = {
    "ambitoNombre": "Ayto. Alcorcón",
    "subgrupo": "DESCONOCIDO",
    "grupoLaboral": null,
-   "personal": "desconocido",
+   "personal": "funcionario",
    "sistema": "concurso",
    "plazas": 3,
    "accesible": "dudoso",
@@ -1121,7 +1121,7 @@ window.RADAR = {
    "requisitos": "No consta en el anuncio",
    "estado": "proxima",
    "publicado": "2026-11-25",
-   "publicadoBOE": null,
+   "publicadoBOE": "2026-12-02",
    "inicioPlazo": null,
    "finPlazo": null,
    "plazoTexto": "",
@@ -1135,6 +1135,14 @@ window.RADAR = {
      "fecha": "2026-11-25",
      "url": "https://www.bocm.es/bocm-20261125-45",
      "titulo": "– Alcorcón. Ofertas de empleo. Proceso selectivo",
+     "tipo": "convocatoria"
+    },
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-25304",
+     "fecha": "2026-12-02",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25304",
+     "titulo": "Resolución de 25 de noviembre de 2026, del Ayuntamiento de Alcorcón (Madrid), referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
      "tipo": "convocatoria"
     }
    ],
