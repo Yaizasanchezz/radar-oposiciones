@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-03 09:25",
- "hoy": "2026-12-03",
+ "actualizado": "2026-12-04 16:28",
+ "hoy": "2026-12-04",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -73,138 +73,6 @@ window.RADAR = {
   }
  ],
  "oposiciones": [
-  {
-   "id": 20,
-   "puesto": "Oficial/Oficiala Tercera de Oficios Auxiliares (Cocina-Comedor)",
-   "cuerpo": "Personal laboral fijo de la Agencia Estatal Boletín Oficial del Estado, nivel retributivo 8, Convenio Colectivo 2010-2012",
-   "organismo": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
-   "ambito": "estatal",
-   "ambitoNombre": "Estado (AGE)",
-   "subgrupo": "LABORAL",
-   "grupoLaboral": "Grupo Profesional IV, Subgrupo II",
-   "personal": "laboral",
-   "sistema": "oposicion",
-   "plazas": 2,
-   "accesible": "si",
-   "motivoAccesible": "Exige ESO o FP de Técnico, y el título de Técnico Superior cumple ese requisito. Hay turno libre y el acceso es por oposición.",
-   "titulacion": "Graduado en Educación Secundaria, Educación General Básica o Formación Profesional de Técnico o Técnico Auxiliar, o equivalentes",
-   "requisitos": "Carné de manipulador de alimentos (lo indica el Anexo I como condición del puesto). Plazas adscritas a la Secretaría General.",
-   "estado": "abierta",
-   "publicado": "2026-11-05",
-   "publicadoBOE": "2026-11-05",
-   "inicioPlazo": "2026-11-06",
-   "finPlazo": "2026-12-03",
-   "plazoTexto": "20 días hábiles",
-   "aperturaEstimada": null,
-   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
-   "tasa": 11.66,
-   "enlaces": [
-    {
-     "fuente": "BOE",
-     "id": "BOE-A-2026-23196",
-     "fecha": "2026-11-05",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23196",
-     "titulo": "Resolución de 28 de octubre de 2026, de la Dirección de la Agencia Estatal Boletín Oficial del Estado, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plazas de Oficial/Oficiala Tercera de Oficios Auxiliares en la Secretaría General.",
-     "tipo": "convocatoria"
-    }
-   ],
-   "resumen": "Convocatoria de dos plazas de Oficial/Oficiala Tercera de Oficios Auxiliares (Cocina-Comedor) por acceso libre en la Agencia Estatal Boletín Oficial del Estado, personal laboral fijo, mediante oposición tipo test. Las solicitudes se presentan por vía electrónica en 20 días hábiles desde el día siguiente a la publicación en el BOE.",
-   "temario": {
-    "disponible": true,
-    "num_temas": 15,
-    "bloques": [
-     {
-      "nombre": "Bloque A. Temas generales",
-      "num_temas": 5,
-      "resumen": "Constitución Española de 1978, Convenio Colectivo de la AEBOE 2010-2012, régimen jurídico del personal laboral y funcionario, prevención de riesgos laborales e igualdad, violencia de género y discapacidad."
-     },
-     {
-      "nombre": "Bloque B. Temas específicos",
-      "num_temas": 10,
-      "resumen": "Organización de cocina y maquinaria, aprovisionamiento y conservación de alimentos, técnicas de preparación, higiene alimentaria y APPCC, alérgenos y limpieza y desinfección de locales y equipos."
-     }
-    ]
-   },
-   "ejercicios": [
-    {
-     "nombre": "Ejercicio único (tipo test, obligatorio y eliminatorio)",
-     "descripcion": "Duración máxima de 90 minutos, calificación de 0 a 80 puntos, con preguntas de cuatro respuestas de las que una es correcta. Primera parte: hasta 20 preguntas del Bloque A (máximo 20 puntos). Segunda parte: 60 preguntas del Bloque B (máximo 60 puntos). Cada error descuenta un tercio de punto y las respuestas en blanco no penalizan. Para superar la fase hay que aprobar ambas partes; el Tribunal fija la puntuación mínima, que es el 30 % de la máxima por parte. Desempate por la mayor puntuación en la segunda parte."
-    }
-   ],
-   "dificultad": {
-    "nivel": 3,
-    "explicacion": "Son 15 temas y 80 preguntas tipo test en 90 minutos, con penalización por error y un umbral mínimo en cada parte. La exigencia es media por el volumen de temario específico, aunque el nivel de las preguntas no parece muy alto."
-   },
-   "aspirantes": {
-    "estimacion": "200–500 (≈100–250 por plaza)",
-    "explicacion": "Estimación orientativa, no basada en ediciones anteriores conocidas de esta convocatoria. Se toma como referencia la demanda habitual de plazas laborales de organismos estatales de nivel bajo con requisito de ESO o FP de Técnico, en Madrid."
-   },
-   "afin": false,
-   "nuevo": false,
-   "modo": "ia"
-  },
-  {
-   "id": 14,
-   "puesto": "Oficial/a cerrajero/a",
-   "cuerpo": "Oficial/a cerrajero/a (Oferta de Empleo Público 2024)",
-   "organismo": "Ayuntamiento de Alcorcón",
-   "ambito": "ayuntamiento_alcorcon",
-   "ambitoNombre": "Ayto. Alcorcón",
-   "subgrupo": "DESCONOCIDO",
-   "grupoLaboral": null,
-   "personal": "funcionario",
-   "sistema": "concurso-oposicion",
-   "plazas": 1,
-   "accesible": "dudoso",
-   "motivoAccesible": "El anuncio no indica la titulación exigida ni el grupo o subgrupo, por lo que hay que revisar las bases en la web municipal.",
-   "titulacion": "No indicada en el anuncio; consultar las bases",
-   "requisitos": "No indicados en el anuncio; consultar las bases",
-   "estado": "abierta",
-   "publicado": "2026-10-28",
-   "publicadoBOE": "2026-11-13",
-   "inicioPlazo": "2026-11-14",
-   "finPlazo": "2026-12-03",
-   "plazoTexto": "20 días naturales",
-   "aperturaEstimada": null,
-   "urlInscripcion": "https://www.ayto-alcorcon.es/",
-   "tasa": null,
-   "enlaces": [
-    {
-     "fuente": "BOCM",
-     "id": "BOCM-20261028-22",
-     "fecha": "2026-10-28",
-     "url": "https://www.bocm.es/bocm-20261028-22",
-     "titulo": "– Alcorcón. Ofertas de empleo. Proceso selectivo",
-     "tipo": "convocatoria"
-    },
-    {
-     "fuente": "BOE",
-     "id": "BOE-A-2026-23800",
-     "fecha": "2026-11-13",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23800",
-     "titulo": "Resolución de 6 de noviembre de 2026, del Ayuntamiento de Alcorcón (Madrid), referente a la convocatoria para proveer una plaza.",
-     "tipo": "extracto"
-    }
-   ],
-   "resumen": "El Ayuntamiento de Alcorcón convoca 1 plaza de oficial/a cerrajero/a por concurso-oposición en turno libre (Oferta de Empleo Público 2024). El anuncio no indica titulación, grupo ni plazo; las bases completas están en la web municipal.",
-   "temario": {
-    "disponible": false,
-    "num_temas": null,
-    "bloques": []
-   },
-   "ejercicios": [],
-   "dificultad": {
-    "nivel": 3,
-    "explicacion": "Estimación: concurso-oposición de oficio con una sola plaza; sin datos sobre temario ni ejercicios en el anuncio."
-   },
-   "aspirantes": {
-    "estimacion": "30–80 (≈ 30–80 por plaza)",
-    "explicacion": "Estimación orientativa basada en la oferta de una plaza municipal de oficio; no hay datos de ediciones anteriores en el anuncio."
-   },
-   "afin": false,
-   "nuevo": false,
-   "modo": "ia"
-  },
   {
    "id": 23,
    "puesto": "Técnico/a Superior de la Rama Social",
@@ -1047,6 +915,496 @@ window.RADAR = {
    },
    "afin": false,
    "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 67,
+   "puesto": "Cocinero/a",
+   "cuerpo": "Personal estatutario fijo - Red Sanitaria Militar (C1)",
+   "organismo": "MINISTERIO DE DEFENSA",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "desconocido",
+   "sistema": "concurso-oposicion",
+   "plazas": 4,
+   "accesible": "si",
+   "motivoAccesible": "Turno libre y titulación de Técnico Superior o Bachiller, que cumples.",
+   "titulacion": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente",
+   "requisitos": "Reserva de 2 plazas para militares (cupos RM) según base 2.3; destinos HCD MAD y HGD ZAR",
+   "estado": "abierta",
+   "publicado": "2026-12-01",
+   "publicadoBOE": "2026-12-01",
+   "inicioPlazo": "2026-12-02",
+   "finPlazo": "2027-01-04",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-25208",
+     "fecha": "2026-12-01",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+     "titulo": "Resolución 430/38470/2026, de 19 de noviembre, de la Subsecretaría, por la que se convoca el proceso selectivo para el ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de las categorías de Técnico/a Titulado Medio en Informática, de Técnico/a Titulado Medio Prevención de Riesgos Laborales Nivel Superior, de Técnico/a Titulado Medio, de Trabajador/a Social, de Cocinero/a, de Controlador/a de Suministros, de Técnico/a Especialista de Sistemas y Tecnologías de la Información, de Técnico/a Superior Oficios, y de Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria de 54 plazas de personal estatutario fijo por acceso libre en la Red Sanitaria Militar. Tu perfil de Técnico Superior puede optar a las 46 plazas de C1, mientras que las 8 de A2 exigen grado universitario; el plazo de solicitudes es de 20 días hábiles desde el día siguiente a la publicación en el BOE del 1 de diciembre de 2026.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 45,
+    "bloques": [
+     {
+      "nombre": "Temas comunes C1",
+      "num_temas": 10,
+      "resumen": "Constitución y Ley General de Sanidad, Ley de Autonomía del paciente, Estatuto Marco, igualdad y calidad."
+     },
+     {
+      "nombre": "Temas específicos de cocina",
+      "num_temas": 35,
+      "resumen": "Manipulación de alimentos, dietas terapéuticas, planificación de menús, técnicas culinarias, control higiénico-sanitario y prevención de riesgos."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Cuestionario tipo test",
+     "descripcion": "95 preguntas más 10 de reserva, 4 respuestas con una correcta, 115 minutos, eliminatorio (mínimo 25 de 50 puntos); fallos restan un cuarto. Después, fase de concurso."
+    }
+   ],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Temario de 45 temas muy práctico y centrado en dietética hospitalaria; el test es de 95 preguntas."
+   },
+   "aspirantes": {
+    "estimacion": "200-400 (aprox. 50-100 por plaza)",
+    "explicacion": "Estimación orientativa sin ediciones anteriores conocidas; el puesto suele tener menos competencia que los técnicos."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 68,
+   "puesto": "Controlador/a de Suministros",
+   "cuerpo": "Personal estatutario fijo - Red Sanitaria Militar (C1)",
+   "organismo": "MINISTERIO DE DEFENSA",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "desconocido",
+   "sistema": "concurso-oposicion",
+   "plazas": 2,
+   "accesible": "si",
+   "motivoAccesible": "Turno libre y titulación de Técnico Superior o Bachiller, que cumples.",
+   "titulacion": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente",
+   "requisitos": "Destinos HCD MAD según base 2.4",
+   "estado": "abierta",
+   "publicado": "2026-12-01",
+   "publicadoBOE": "2026-12-01",
+   "inicioPlazo": "2026-12-02",
+   "finPlazo": "2027-01-04",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-25208",
+     "fecha": "2026-12-01",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+     "titulo": "Resolución 430/38470/2026, de 19 de noviembre, de la Subsecretaría, por la que se convoca el proceso selectivo para el ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de las categorías de Técnico/a Titulado Medio en Informática, de Técnico/a Titulado Medio Prevención de Riesgos Laborales Nivel Superior, de Técnico/a Titulado Medio, de Trabajador/a Social, de Cocinero/a, de Controlador/a de Suministros, de Técnico/a Especialista de Sistemas y Tecnologías de la Información, de Técnico/a Superior Oficios, y de Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria de 54 plazas de personal estatutario fijo por acceso libre en la Red Sanitaria Militar. Tu perfil de Técnico Superior puede optar a las 46 plazas de C1, mientras que las 8 de A2 exigen grado universitario; el plazo de solicitudes es de 20 días hábiles desde el día siguiente a la publicación en el BOE del 1 de diciembre de 2026.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 45,
+    "bloques": [
+     {
+      "nombre": "Temas comunes C1",
+      "num_temas": 10,
+      "resumen": "Sanidad, Estatuto Marco, igualdad, calidad y metodología de investigación."
+     },
+     {
+      "nombre": "Temas específicos de logística",
+      "num_temas": 35,
+      "resumen": "Transporte y seguros, logística de almacén y aprovisionamiento, gestión de stocks, informática básica y normativa de mercancías peligrosas."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Cuestionario tipo test",
+     "descripcion": "95 preguntas más 10 de reserva, 4 respuestas con una correcta, 115 minutos, eliminatorio (mínimo 25 de 50 puntos); fallos restan un cuarto. Después, fase de concurso."
+    }
+   ],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Temario extenso de logística y transporte, con términos técnicos que requieren estudio específico."
+   },
+   "aspirantes": {
+    "estimacion": "150-300 (aprox. 75-150 por plaza)",
+    "explicacion": "Estimación orientativa sin ediciones anteriores; competencia moderada."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 69,
+   "puesto": "Técnico/a Especialista de Sistemas y Tecnologías de la Información",
+   "cuerpo": "Personal estatutario fijo - Red Sanitaria Militar (C1)",
+   "organismo": "MINISTERIO DE DEFENSA",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "desconocido",
+   "sistema": "concurso-oposicion",
+   "plazas": 2,
+   "accesible": "si",
+   "motivoAccesible": "Turno libre y titulación de Técnico Superior o Bachiller; tu formación DAM encaja bien con el temario.",
+   "titulacion": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente",
+   "requisitos": "Destinos HCD MAD según base 2.4",
+   "estado": "abierta",
+   "publicado": "2026-12-01",
+   "publicadoBOE": "2026-12-01",
+   "inicioPlazo": "2026-12-02",
+   "finPlazo": "2027-01-04",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-25208",
+     "fecha": "2026-12-01",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+     "titulo": "Resolución 430/38470/2026, de 19 de noviembre, de la Subsecretaría, por la que se convoca el proceso selectivo para el ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de las categorías de Técnico/a Titulado Medio en Informática, de Técnico/a Titulado Medio Prevención de Riesgos Laborales Nivel Superior, de Técnico/a Titulado Medio, de Trabajador/a Social, de Cocinero/a, de Controlador/a de Suministros, de Técnico/a Especialista de Sistemas y Tecnologías de la Información, de Técnico/a Superior Oficios, y de Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria de 54 plazas de personal estatutario fijo por acceso libre en la Red Sanitaria Militar. Tu perfil de Técnico Superior puede optar a las 46 plazas de C1, mientras que las 8 de A2 exigen grado universitario; el plazo de solicitudes es de 20 días hábiles desde el día siguiente a la publicación en el BOE del 1 de diciembre de 2026.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 45,
+    "bloques": [
+     {
+      "nombre": "Temas comunes C1",
+      "num_temas": 10,
+      "resumen": "Sanidad, Estatuto Marco, igualdad, calidad y comunicación."
+     },
+     {
+      "nombre": "Temas específicos de sistemas",
+      "num_temas": 35,
+      "resumen": "Windows y Linux, redes, Active Directory, seguridad informática, copias de seguridad, POO, bases de datos y sistemas hospitalarios."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Cuestionario tipo test",
+     "descripcion": "95 preguntas más 10 de reserva, 4 respuestas con una correcta, 115 minutos, eliminatorio (mínimo 25 de 50 puntos); fallos restan un cuarto. Después, fase de concurso."
+    }
+   ],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Temario informático de 45 temas, accesible si ya tienes base de sistemas y programación."
+   },
+   "aspirantes": {
+    "estimacion": "300-600 (aprox. 150-300 por plaza)",
+    "explicacion": "Estimación orientativa; el perfil informático atrae a muchos candidatos con FP de informática."
+   },
+   "afin": true,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 70,
+   "puesto": "Técnico/a Superior Oficios",
+   "cuerpo": "Personal estatutario fijo - Red Sanitaria Militar (C1)",
+   "organismo": "MINISTERIO DE DEFENSA",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "desconocido",
+   "sistema": "concurso-oposicion",
+   "plazas": 1,
+   "accesible": "si",
+   "motivoAccesible": "Turno libre y titulación de Técnico Superior o Bachiller, que cumples.",
+   "titulacion": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente",
+   "requisitos": "Destino HCD MAD según base 2.4",
+   "estado": "abierta",
+   "publicado": "2026-12-01",
+   "publicadoBOE": "2026-12-01",
+   "inicioPlazo": "2026-12-02",
+   "finPlazo": "2027-01-04",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-25208",
+     "fecha": "2026-12-01",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+     "titulo": "Resolución 430/38470/2026, de 19 de noviembre, de la Subsecretaría, por la que se convoca el proceso selectivo para el ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de las categorías de Técnico/a Titulado Medio en Informática, de Técnico/a Titulado Medio Prevención de Riesgos Laborales Nivel Superior, de Técnico/a Titulado Medio, de Trabajador/a Social, de Cocinero/a, de Controlador/a de Suministros, de Técnico/a Especialista de Sistemas y Tecnologías de la Información, de Técnico/a Superior Oficios, y de Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria de 54 plazas de personal estatutario fijo por acceso libre en la Red Sanitaria Militar. Tu perfil de Técnico Superior puede optar a las 46 plazas de C1, mientras que las 8 de A2 exigen grado universitario; el plazo de solicitudes es de 20 días hábiles desde el día siguiente a la publicación en el BOE del 1 de diciembre de 2026.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 45,
+    "bloques": [
+     {
+      "nombre": "Temas comunes C1",
+      "num_temas": 10,
+      "resumen": "Sanidad, Estatuto Marco, igualdad, calidad y metodología."
+     },
+     {
+      "nombre": "Temas específicos de oficios",
+      "num_temas": 35,
+      "resumen": "Instalaciones térmicas y frigoríficas, electricidad básica, ICT, cerrajería, fontanería, albañilería y prevención de riesgos."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Cuestionario tipo test",
+     "descripcion": "95 preguntas más 10 de reserva, 4 respuestas con una correcta, 115 minutos, eliminatorio (mínimo 25 de 50 puntos); fallos restan un cuarto. Después, fase de concurso."
+    }
+   ],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Temario técnico de oficios con 35 temas específicos; conviene tener base práctica."
+   },
+   "aspirantes": {
+    "estimacion": "100-250 (aprox. 100-250 por plaza)",
+    "explicacion": "Estimación orientativa; plaza única de oficios con competencia moderada."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 71,
+   "puesto": "Técnico/a Superior Oficios (Electricista)",
+   "cuerpo": "Personal estatutario fijo - Red Sanitaria Militar (C1)",
+   "organismo": "MINISTERIO DE DEFENSA",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "desconocido",
+   "sistema": "concurso-oposicion",
+   "plazas": 4,
+   "accesible": "si",
+   "motivoAccesible": "Turno libre y titulación de Técnico Superior o Bachiller, que cumples.",
+   "titulacion": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente",
+   "requisitos": "Reserva de plazas militares según base 2.3; destinos HCD MAD y HGD ZAR",
+   "estado": "abierta",
+   "publicado": "2026-12-01",
+   "publicadoBOE": "2026-12-01",
+   "inicioPlazo": "2026-12-02",
+   "finPlazo": "2027-01-04",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-25208",
+     "fecha": "2026-12-01",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+     "titulo": "Resolución 430/38470/2026, de 19 de noviembre, de la Subsecretaría, por la que se convoca el proceso selectivo para el ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de las categorías de Técnico/a Titulado Medio en Informática, de Técnico/a Titulado Medio Prevención de Riesgos Laborales Nivel Superior, de Técnico/a Titulado Medio, de Trabajador/a Social, de Cocinero/a, de Controlador/a de Suministros, de Técnico/a Especialista de Sistemas y Tecnologías de la Información, de Técnico/a Superior Oficios, y de Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria de 54 plazas de personal estatutario fijo por acceso libre en la Red Sanitaria Militar. Tu perfil de Técnico Superior puede optar a las 46 plazas de C1, mientras que las 8 de A2 exigen grado universitario; el plazo de solicitudes es de 20 días hábiles desde el día siguiente a la publicación en el BOE del 1 de diciembre de 2026.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 45,
+    "bloques": [
+     {
+      "nombre": "Temas comunes C1",
+      "num_temas": 10,
+      "resumen": "Sanidad, Estatuto Marco, igualdad, calidad y metodología."
+     },
+     {
+      "nombre": "Temas específicos de electricidad",
+      "num_temas": 35,
+      "resumen": "Baja tensión, automatismos, autómatas, protecciones, centros de transformación, puestas a tierra, quirófanos y riesgo eléctrico."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Cuestionario tipo test",
+     "descripcion": "95 preguntas más 10 de reserva, 4 respuestas con una correcta, 115 minutos, eliminatorio (mínimo 25 de 50 puntos); fallos restan un cuarto. Después, fase de concurso."
+    }
+   ],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Temario técnico de electricidad con normativa REBT y sanitaria; conviene experiencia práctica."
+   },
+   "aspirantes": {
+    "estimacion": "200-400 (aprox. 50-100 por plaza)",
+    "explicacion": "Estimación orientativa sin ediciones anteriores; competencia moderada."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 72,
+   "puesto": "Técnico/a Superior Oficios (Técnico/a Instalación Climatización)",
+   "cuerpo": "Personal estatutario fijo - Red Sanitaria Militar (C1)",
+   "organismo": "MINISTERIO DE DEFENSA",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "desconocido",
+   "sistema": "concurso-oposicion",
+   "plazas": 4,
+   "accesible": "si",
+   "motivoAccesible": "Turno libre y titulación de Técnico Superior o Bachiller, que cumples.",
+   "titulacion": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente",
+   "requisitos": "Reserva de plazas militares según base 2.3; destinos HCD MAD y HGD ZAR",
+   "estado": "abierta",
+   "publicado": "2026-12-01",
+   "publicadoBOE": "2026-12-01",
+   "inicioPlazo": "2026-12-02",
+   "finPlazo": "2027-01-04",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-25208",
+     "fecha": "2026-12-01",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+     "titulo": "Resolución 430/38470/2026, de 19 de noviembre, de la Subsecretaría, por la que se convoca el proceso selectivo para el ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de las categorías de Técnico/a Titulado Medio en Informática, de Técnico/a Titulado Medio Prevención de Riesgos Laborales Nivel Superior, de Técnico/a Titulado Medio, de Trabajador/a Social, de Cocinero/a, de Controlador/a de Suministros, de Técnico/a Especialista de Sistemas y Tecnologías de la Información, de Técnico/a Superior Oficios, y de Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria de 54 plazas de personal estatutario fijo por acceso libre en la Red Sanitaria Militar. Tu perfil de Técnico Superior puede optar a las 46 plazas de C1, mientras que las 8 de A2 exigen grado universitario; el plazo de solicitudes es de 20 días hábiles desde el día siguiente a la publicación en el BOE del 1 de diciembre de 2026.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 45,
+    "bloques": [
+     {
+      "nombre": "Temas comunes C1",
+      "num_temas": 10,
+      "resumen": "Sanidad, Estatuto Marco, igualdad, calidad y metodología."
+     },
+     {
+      "nombre": "Temas específicos de climatización",
+      "num_temas": 35,
+      "resumen": "Ciclo frigorífico, refrigerantes, psicrometría, RITE, legionelosis, montaje de conductos y mantenimiento de equipos."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Cuestionario tipo test",
+     "descripcion": "95 preguntas más 10 de reserva, 4 respuestas con una correcta, 115 minutos, eliminatorio (mínimo 25 de 50 puntos); fallos restan un cuarto. Después, fase de concurso."
+    }
+   ],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Temario técnico de climatización con normativa RITE y de gases fluorados; exige estudio específico."
+   },
+   "aspirantes": {
+    "estimacion": "200-400 (aprox. 50-100 por plaza)",
+    "explicacion": "Estimación orientativa sin ediciones anteriores; competencia moderada."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 73,
+   "puesto": "Titulado/a Administrativo Administración Sanitaria",
+   "cuerpo": "Personal estatutario fijo - Red Sanitaria Militar (C1)",
+   "organismo": "MINISTERIO DE DEFENSA",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "desconocido",
+   "sistema": "concurso-oposicion",
+   "plazas": 29,
+   "accesible": "si",
+   "motivoAccesible": "Turno libre y titulación de Técnico Superior o Bachiller, que cumples; es la categoría con más plazas del proceso.",
+   "titulacion": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente",
+   "requisitos": "Reserva de 14 plazas militares según base 2.3; destinos mayoritariamente HCD MAD y otros centros militares",
+   "estado": "abierta",
+   "publicado": "2026-12-01",
+   "publicadoBOE": "2026-12-01",
+   "inicioPlazo": "2026-12-02",
+   "finPlazo": "2027-01-04",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-25208",
+     "fecha": "2026-12-01",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+     "titulo": "Resolución 430/38470/2026, de 19 de noviembre, de la Subsecretaría, por la que se convoca el proceso selectivo para el ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de las categorías de Técnico/a Titulado Medio en Informática, de Técnico/a Titulado Medio Prevención de Riesgos Laborales Nivel Superior, de Técnico/a Titulado Medio, de Trabajador/a Social, de Cocinero/a, de Controlador/a de Suministros, de Técnico/a Especialista de Sistemas y Tecnologías de la Información, de Técnico/a Superior Oficios, y de Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria de 54 plazas de personal estatutario fijo por acceso libre en la Red Sanitaria Militar. Tu perfil de Técnico Superior puede optar a las 46 plazas de C1, mientras que las 8 de A2 exigen grado universitario; el plazo de solicitudes es de 20 días hábiles desde el día siguiente a la publicación en el BOE del 1 de diciembre de 2026.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 45,
+    "bloques": [
+     {
+      "nombre": "Temas comunes C1",
+      "num_temas": 10,
+      "resumen": "Constitución, Ley General de Sanidad, Estatuto Marco, igualdad, calidad y protección de datos."
+     },
+     {
+      "nombre": "Temas específicos administrativos",
+      "num_temas": 35,
+      "resumen": "Procedimiento administrativo, régimen jurídico, Estatuto Básico del Empleado Público, ofimática, administración electrónica, presupuestos, contratación y gestión de historia clínica."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Cuestionario tipo test",
+     "descripcion": "95 preguntas más 10 de reserva, 4 respuestas con una correcta, 115 minutos, eliminatorio (mínimo 25 de 50 puntos); fallos restan un cuarto. Después, fase de concurso."
+    }
+   ],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Temario jurídico-administrativo amplio pero con mucha materia de estudio reglado; el número de plazas hace la competencia alta."
+   },
+   "aspirantes": {
+    "estimacion": "1.500-3.000 (aprox. 50-100 por plaza)",
+    "explicacion": "Estimación orientativa; al ser la categoría con más plazas y perfil administrativo muy demandado, prevé una participación alta."
+   },
+   "afin": false,
+   "nuevo": true,
    "modo": "ia"
   },
   {
@@ -4987,6 +5345,138 @@ window.RADAR = {
    "aspirantes": {
     "estimacion": "200–500 (≈ 35–85 por plaza)",
     "explicacion": "Estimación orientativa, sin datos de convocatorias anteriores de esta categoría en el texto. Se basa en ratios típicos de plazas de categorías básicas del INGESA, que suelen tener menos competencia que las de Estado C2 o Policía."
+   },
+   "afin": false,
+   "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 20,
+   "puesto": "Oficial/Oficiala Tercera de Oficios Auxiliares (Cocina-Comedor)",
+   "cuerpo": "Personal laboral fijo de la Agencia Estatal Boletín Oficial del Estado, nivel retributivo 8, Convenio Colectivo 2010-2012",
+   "organismo": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "LABORAL",
+   "grupoLaboral": "Grupo Profesional IV, Subgrupo II",
+   "personal": "laboral",
+   "sistema": "oposicion",
+   "plazas": 2,
+   "accesible": "si",
+   "motivoAccesible": "Exige ESO o FP de Técnico, y el título de Técnico Superior cumple ese requisito. Hay turno libre y el acceso es por oposición.",
+   "titulacion": "Graduado en Educación Secundaria, Educación General Básica o Formación Profesional de Técnico o Técnico Auxiliar, o equivalentes",
+   "requisitos": "Carné de manipulador de alimentos (lo indica el Anexo I como condición del puesto). Plazas adscritas a la Secretaría General.",
+   "estado": "cerrada",
+   "publicado": "2026-11-05",
+   "publicadoBOE": "2026-11-05",
+   "inicioPlazo": "2026-11-06",
+   "finPlazo": "2026-12-03",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 11.66,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-23196",
+     "fecha": "2026-11-05",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23196",
+     "titulo": "Resolución de 28 de octubre de 2026, de la Dirección de la Agencia Estatal Boletín Oficial del Estado, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plazas de Oficial/Oficiala Tercera de Oficios Auxiliares en la Secretaría General.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria de dos plazas de Oficial/Oficiala Tercera de Oficios Auxiliares (Cocina-Comedor) por acceso libre en la Agencia Estatal Boletín Oficial del Estado, personal laboral fijo, mediante oposición tipo test. Las solicitudes se presentan por vía electrónica en 20 días hábiles desde el día siguiente a la publicación en el BOE.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 15,
+    "bloques": [
+     {
+      "nombre": "Bloque A. Temas generales",
+      "num_temas": 5,
+      "resumen": "Constitución Española de 1978, Convenio Colectivo de la AEBOE 2010-2012, régimen jurídico del personal laboral y funcionario, prevención de riesgos laborales e igualdad, violencia de género y discapacidad."
+     },
+     {
+      "nombre": "Bloque B. Temas específicos",
+      "num_temas": 10,
+      "resumen": "Organización de cocina y maquinaria, aprovisionamiento y conservación de alimentos, técnicas de preparación, higiene alimentaria y APPCC, alérgenos y limpieza y desinfección de locales y equipos."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Ejercicio único (tipo test, obligatorio y eliminatorio)",
+     "descripcion": "Duración máxima de 90 minutos, calificación de 0 a 80 puntos, con preguntas de cuatro respuestas de las que una es correcta. Primera parte: hasta 20 preguntas del Bloque A (máximo 20 puntos). Segunda parte: 60 preguntas del Bloque B (máximo 60 puntos). Cada error descuenta un tercio de punto y las respuestas en blanco no penalizan. Para superar la fase hay que aprobar ambas partes; el Tribunal fija la puntuación mínima, que es el 30 % de la máxima por parte. Desempate por la mayor puntuación en la segunda parte."
+    }
+   ],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Son 15 temas y 80 preguntas tipo test en 90 minutos, con penalización por error y un umbral mínimo en cada parte. La exigencia es media por el volumen de temario específico, aunque el nivel de las preguntas no parece muy alto."
+   },
+   "aspirantes": {
+    "estimacion": "200–500 (≈100–250 por plaza)",
+    "explicacion": "Estimación orientativa, no basada en ediciones anteriores conocidas de esta convocatoria. Se toma como referencia la demanda habitual de plazas laborales de organismos estatales de nivel bajo con requisito de ESO o FP de Técnico, en Madrid."
+   },
+   "afin": false,
+   "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 14,
+   "puesto": "Oficial/a cerrajero/a",
+   "cuerpo": "Oficial/a cerrajero/a (Oferta de Empleo Público 2024)",
+   "organismo": "Ayuntamiento de Alcorcón",
+   "ambito": "ayuntamiento_alcorcon",
+   "ambitoNombre": "Ayto. Alcorcón",
+   "subgrupo": "DESCONOCIDO",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "concurso-oposicion",
+   "plazas": 1,
+   "accesible": "dudoso",
+   "motivoAccesible": "El anuncio no indica la titulación exigida ni el grupo o subgrupo, por lo que hay que revisar las bases en la web municipal.",
+   "titulacion": "No indicada en el anuncio; consultar las bases",
+   "requisitos": "No indicados en el anuncio; consultar las bases",
+   "estado": "cerrada",
+   "publicado": "2026-10-28",
+   "publicadoBOE": "2026-11-13",
+   "inicioPlazo": "2026-11-14",
+   "finPlazo": "2026-12-03",
+   "plazoTexto": "20 días naturales",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://www.ayto-alcorcon.es/",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261028-22",
+     "fecha": "2026-10-28",
+     "url": "https://www.bocm.es/bocm-20261028-22",
+     "titulo": "– Alcorcón. Ofertas de empleo. Proceso selectivo",
+     "tipo": "convocatoria"
+    },
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-23800",
+     "fecha": "2026-11-13",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23800",
+     "titulo": "Resolución de 6 de noviembre de 2026, del Ayuntamiento de Alcorcón (Madrid), referente a la convocatoria para proveer una plaza.",
+     "tipo": "extracto"
+    }
+   ],
+   "resumen": "El Ayuntamiento de Alcorcón convoca 1 plaza de oficial/a cerrajero/a por concurso-oposición en turno libre (Oferta de Empleo Público 2024). El anuncio no indica titulación, grupo ni plazo; las bases completas están en la web municipal.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Estimación: concurso-oposición de oficio con una sola plaza; sin datos sobre temario ni ejercicios en el anuncio."
+   },
+   "aspirantes": {
+    "estimacion": "30–80 (≈ 30–80 por plaza)",
+    "explicacion": "Estimación orientativa basada en la oferta de una plaza municipal de oficio; no hay datos de ediciones anteriores en el anuncio."
    },
    "afin": false,
    "nuevo": false,
