@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-06 16:58",
- "hoy": "2026-12-06",
+ "actualizado": "2026-12-07 21:15",
+ "hoy": "2026-12-07",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -930,7 +930,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa sin ediciones anteriores conocidas; el puesto suele tener menos competencia que los técnicos."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1000,7 +1000,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa sin ediciones anteriores; competencia moderada."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1070,7 +1070,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa; el perfil informático atrae a muchos candidatos con FP de informática."
    },
    "afin": true,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1140,7 +1140,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa; plaza única de oficios con competencia moderada."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1210,7 +1210,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa sin ediciones anteriores; competencia moderada."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1280,7 +1280,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa sin ediciones anteriores; competencia moderada."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1350,7 +1350,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa; al ser la categoría con más plazas y perfil administrativo muy demandado, prevé una participación alta."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
