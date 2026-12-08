@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-07 21:15",
- "hoy": "2026-12-07",
+ "actualizado": "2026-12-08 20:07",
+ "hoy": "2026-12-08",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -73,132 +73,6 @@ window.RADAR = {
   }
  ],
  "oposiciones": [
-  {
-   "id": 21,
-   "puesto": "Grupo Administrativo de la Función Administrativa",
-   "cuerpo": "Personal estatutario fijo, Grupo Administrativo de la Función Administrativa (Grupo C, Subgrupo C1), SERMAS",
-   "organismo": "SERVICIO MADRILEÑO DE SALUD",
-   "ambito": "comunidad_madrid",
-   "ambitoNombre": "Comunidad de Madrid",
-   "subgrupo": "C1",
-   "grupoLaboral": null,
-   "personal": "funcionario",
-   "sistema": "concurso-oposicion",
-   "plazas": 263,
-   "accesible": "si",
-   "motivoAccesible": "Subgrupo C1 con turno libre y titulación de Bachiller o Formación Profesional de Grado Superior, que coincide con tu título de Técnico Superior.",
-   "titulacion": "Bachiller, Formación Profesional de Grado Superior o titulación equivalente (o en condiciones de obtenerla antes de que acabe el plazo de solicitudes)",
-   "requisitos": "16 años, no superar la edad de jubilación, nacionalidad española o de la UE (con extensiones previstas), capacidad funcional, no haber sido separado del servicio ni inhabilitado, no ser ya personal estatutario fijo en la categoría, certificado negativo de delitos sexuales, pago de tasa o exención. Cupo de discapacidad de 19 plazas con grado igual o superior al 33 por 100.",
-   "estado": "abierta",
-   "publicado": "2026-11-06",
-   "publicadoBOE": null,
-   "inicioPlazo": "2026-11-07",
-   "finPlazo": "2026-12-07",
-   "plazoTexto": "",
-   "aperturaEstimada": null,
-   "urlInscripcion": "https://www.comunidad.madrid/servicios/salud/seleccion-personal-estatutario-servicio-madrileno-salud",
-   "tasa": 16.89,
-   "enlaces": [
-    {
-     "fuente": "BOCM",
-     "id": "BOCM-20261106-25",
-     "fecha": "2026-11-06",
-     "url": "https://www.bocm.es/bocm-20261106-25",
-     "titulo": "Convocatoria proceso selectivo – Resolución de 20 de octubre de 2026, de la Dirección General de Recursos Humanos y Relaciones Laborales del Servicio Madrileño de Salud, por la que se convocan pruebas selectivas por el turno libre para el acceso a la condición de personal estatutario fijo en la categoría de Grupo Administrativo de la Función Administrativa, Grupo C, Subgrupo C1, del Servicio Madrileño de Salud",
-     "tipo": "convocatoria"
-    }
-   ],
-   "resumen": "Convocatoria de 263 plazas de personal estatutario fijo de Grupo Administrativo de la Función Administrativa (C1) del SERMAS, por turno libre y concurso-oposición, con solicitudes abiertas durante un mes desde el día siguiente a esta publicación en el BOCM. Se admite titulación de Bachiller o FP de Grado Superior, por lo que es accesible para tu perfil.",
-   "temario": {
-    "disponible": false,
-    "num_temas": 40,
-    "bloques": []
-   },
-   "ejercicios": [
-    {
-     "nombre": "Ejercicio tipo test (fase de oposición)",
-     "descripcion": "Cuestionario tipo test de 90 preguntas más 10 de reserva sobre todo el temario, con cuatro respuestas alternativas y una sola correcta, en 100 minutos. Cada acierto suma 1 punto, cada error resta 0,25 y las preguntas no contestadas no puntúan. Es eliminatorio: se califica de 0 a 50 y se necesitan al menos 25 puntos para pasar a la fase de concurso. Su peso es del 50 % del proceso."
-    },
-    {
-     "nombre": "Fase de concurso de méritos",
-     "descripcion": "No es un ejercicio escrito. Se valoran méritos de experiencia y formación mediante autobaremo en el Registro Electrónico de Méritos del SERMAS, con un peso del 50 % del proceso. La experiencia en el SERMAS se calcula de oficio."
-    }
-   ],
-   "dificultad": {
-    "nivel": 3,
-    "explicacion": "Test de 90 preguntas sobre 40 temas, con penalización por errores. El número de plazas (263) es alto y el requisito de titulación es asequible, lo que reduce la dificultad relativa."
-   },
-   "aspirantes": {
-    "estimacion": "5.000–9.000 (≈ 20–35 por plaza)",
-    "explicacion": "Estimación orientativa basada en el volumen de plazas y en la demanda habitual de plazas administrativas del SERMAS; no hay datos de ediciones anteriores en el anuncio."
-   },
-   "afin": false,
-   "nuevo": false,
-   "modo": "ia"
-  },
-  {
-   "id": 22,
-   "puesto": "Gestión y Servicios (categorías del Anexo I)",
-   "cuerpo": "Personal estatutario de Gestión y Servicios del SERMAS, Grupo C, Subgrupo C2",
-   "organismo": "SERVICIO MADRILEÑO DE SALUD",
-   "ambito": "comunidad_madrid",
-   "ambitoNombre": "Comunidad de Madrid",
-   "subgrupo": "C2",
-   "grupoLaboral": null,
-   "personal": "desconocido",
-   "sistema": "concurso-oposicion",
-   "plazas": 186,
-   "accesible": "si",
-   "motivoAccesible": "Es subgrupo C2 con turno libre y la titulación exigida es FP de Grado Medio o ESO, que tu Técnico Superior supera.",
-   "titulacion": "Formación Profesional de Grado Medio, Educación Secundaria Obligatoria (ESO) o titulación equivalente",
-   "requisitos": "Acceso a personal estatutario fijo (no tener ya la condición de fijo en la categoría); no haber sido condenado por delitos contra la libertad e indemnidad sexuales; capacidad funcional; pago de la tasa o exención. Cupo de discapacidad (15 plazas) para grado igual o superior al 33 %. Las categorías concretas y su número de plazas figuran en el Anexo I, que no se incluye en el texto.",
-   "estado": "abierta",
-   "publicado": "2026-11-06",
-   "publicadoBOE": null,
-   "inicioPlazo": "2026-11-07",
-   "finPlazo": "2026-12-07",
-   "plazoTexto": "",
-   "aperturaEstimada": null,
-   "urlInscripcion": "https://www.comunidad.madrid/servicios/salud/seleccion-personal-estatutario-servicio-madrileno-salud",
-   "tasa": 11.28,
-   "enlaces": [
-    {
-     "fuente": "BOCM",
-     "id": "BOCM-20261106-30",
-     "fecha": "2026-11-06",
-     "url": "https://www.bocm.es/bocm-20261106-30",
-     "titulo": "Convocatoria proceso selectivo – Resolución de 20 octubre de 2026, de la Dirección General de Recursos Humanos y Relaciones Laborales del Servicio Madrileño de Salud, por la que se convocan pruebas selectivas por el turno libre para el acceso a la condición de personal estatutario fijo en las categorías de Gestión y Servicios, Grupo C, Subgrupo C2, del Servicio Madrileño de Salud, que se relacionan en el Anexo I",
-     "tipo": "convocatoria"
-    }
-   ],
-   "resumen": "Convocatoria del SERMAS de 186 plazas por turno libre para personal estatutario fijo de Gestión y Servicios (Grupo C, Subgrupo C2), mediante concurso-oposición con un test de 80 preguntas. Puedes presentar la solicitud en el mes siguiente a la publicación, y el requisito de titulación es FP de Grado Medio, ESO o equivalente, que tu Técnico Superior cumple.",
-   "temario": {
-    "disponible": false,
-    "num_temas": 30,
-    "bloques": []
-   },
-   "ejercicios": [
-    {
-     "nombre": "Fase de oposición: test",
-     "descripcion": "Ejercicio único, obligatorio y eliminatorio, de 100 minutos. Consta de 80 preguntas tipo test con 4 respuestas, solo una correcta, más 10 de reserva sobre todo el temario. Cada acierto suma 1 punto, cada error resta 0,25 y las no contestadas no puntúan. Se puntúa de 0 a 50 y hace falta un mínimo de 25 para pasar a concurso. Puntúa el 50 % del proceso."
-    },
-    {
-     "nombre": "Fase de concurso de méritos",
-     "descripcion": "Valoración de méritos (experiencia en el SERMAS, otra experiencia, formación) mediante autobaremo en el Registro Electrónico de Méritos. Puntúa de 0 a 50, el otro 50 % del proceso."
-    }
-   ],
-   "dificultad": {
-    "nivel": 3,
-    "explicacion": "Temario de 30 temas (5 generales y 25 específicos), test de 80 preguntas en 100 minutos con penalización por error y un número alto de plazas. Es una oposición de C2 de nivel medio, con un volumen de plazas que suele tener competencia moderada."
-   },
-   "aspirantes": {
-    "estimacion": "3.000–6.000 (≈ 15–30 por plaza)",
-    "explicacion": "Estimación orientativa, no basada en datos oficiales de ediciones anteriores. Se apoya en ratios habituales de oposiciones de C2 del SERMAS con un número amplio de plazas, y el resultado real puede diferir."
-   },
-   "afin": false,
-   "nuevo": false,
-   "modo": "ia"
-  },
   {
    "id": 24,
    "puesto": "Técnico/a Superior Oficios, Jefe/a de Taller y Encargado/a",
@@ -5477,6 +5351,132 @@ window.RADAR = {
    "aspirantes": {
     "estimacion": "1.000–2.500 (≈50–125 por plaza)",
     "explicacion": "Estimación orientativa, no dato oficial. Se basa en que es una convocatoria de 20 plazas en la capital, con ratios habituales en plazas técnicas municipales de Madrid."
+   },
+   "afin": false,
+   "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 21,
+   "puesto": "Grupo Administrativo de la Función Administrativa",
+   "cuerpo": "Personal estatutario fijo, Grupo Administrativo de la Función Administrativa (Grupo C, Subgrupo C1), SERMAS",
+   "organismo": "SERVICIO MADRILEÑO DE SALUD",
+   "ambito": "comunidad_madrid",
+   "ambitoNombre": "Comunidad de Madrid",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "concurso-oposicion",
+   "plazas": 263,
+   "accesible": "si",
+   "motivoAccesible": "Subgrupo C1 con turno libre y titulación de Bachiller o Formación Profesional de Grado Superior, que coincide con tu título de Técnico Superior.",
+   "titulacion": "Bachiller, Formación Profesional de Grado Superior o titulación equivalente (o en condiciones de obtenerla antes de que acabe el plazo de solicitudes)",
+   "requisitos": "16 años, no superar la edad de jubilación, nacionalidad española o de la UE (con extensiones previstas), capacidad funcional, no haber sido separado del servicio ni inhabilitado, no ser ya personal estatutario fijo en la categoría, certificado negativo de delitos sexuales, pago de tasa o exención. Cupo de discapacidad de 19 plazas con grado igual o superior al 33 por 100.",
+   "estado": "cerrada",
+   "publicado": "2026-11-06",
+   "publicadoBOE": null,
+   "inicioPlazo": "2026-11-07",
+   "finPlazo": "2026-12-07",
+   "plazoTexto": "",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://www.comunidad.madrid/servicios/salud/seleccion-personal-estatutario-servicio-madrileno-salud",
+   "tasa": 16.89,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261106-25",
+     "fecha": "2026-11-06",
+     "url": "https://www.bocm.es/bocm-20261106-25",
+     "titulo": "Convocatoria proceso selectivo – Resolución de 20 de octubre de 2026, de la Dirección General de Recursos Humanos y Relaciones Laborales del Servicio Madrileño de Salud, por la que se convocan pruebas selectivas por el turno libre para el acceso a la condición de personal estatutario fijo en la categoría de Grupo Administrativo de la Función Administrativa, Grupo C, Subgrupo C1, del Servicio Madrileño de Salud",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria de 263 plazas de personal estatutario fijo de Grupo Administrativo de la Función Administrativa (C1) del SERMAS, por turno libre y concurso-oposición, con solicitudes abiertas durante un mes desde el día siguiente a esta publicación en el BOCM. Se admite titulación de Bachiller o FP de Grado Superior, por lo que es accesible para tu perfil.",
+   "temario": {
+    "disponible": false,
+    "num_temas": 40,
+    "bloques": []
+   },
+   "ejercicios": [
+    {
+     "nombre": "Ejercicio tipo test (fase de oposición)",
+     "descripcion": "Cuestionario tipo test de 90 preguntas más 10 de reserva sobre todo el temario, con cuatro respuestas alternativas y una sola correcta, en 100 minutos. Cada acierto suma 1 punto, cada error resta 0,25 y las preguntas no contestadas no puntúan. Es eliminatorio: se califica de 0 a 50 y se necesitan al menos 25 puntos para pasar a la fase de concurso. Su peso es del 50 % del proceso."
+    },
+    {
+     "nombre": "Fase de concurso de méritos",
+     "descripcion": "No es un ejercicio escrito. Se valoran méritos de experiencia y formación mediante autobaremo en el Registro Electrónico de Méritos del SERMAS, con un peso del 50 % del proceso. La experiencia en el SERMAS se calcula de oficio."
+    }
+   ],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Test de 90 preguntas sobre 40 temas, con penalización por errores. El número de plazas (263) es alto y el requisito de titulación es asequible, lo que reduce la dificultad relativa."
+   },
+   "aspirantes": {
+    "estimacion": "5.000–9.000 (≈ 20–35 por plaza)",
+    "explicacion": "Estimación orientativa basada en el volumen de plazas y en la demanda habitual de plazas administrativas del SERMAS; no hay datos de ediciones anteriores en el anuncio."
+   },
+   "afin": false,
+   "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 22,
+   "puesto": "Gestión y Servicios (categorías del Anexo I)",
+   "cuerpo": "Personal estatutario de Gestión y Servicios del SERMAS, Grupo C, Subgrupo C2",
+   "organismo": "SERVICIO MADRILEÑO DE SALUD",
+   "ambito": "comunidad_madrid",
+   "ambitoNombre": "Comunidad de Madrid",
+   "subgrupo": "C2",
+   "grupoLaboral": null,
+   "personal": "desconocido",
+   "sistema": "concurso-oposicion",
+   "plazas": 186,
+   "accesible": "si",
+   "motivoAccesible": "Es subgrupo C2 con turno libre y la titulación exigida es FP de Grado Medio o ESO, que tu Técnico Superior supera.",
+   "titulacion": "Formación Profesional de Grado Medio, Educación Secundaria Obligatoria (ESO) o titulación equivalente",
+   "requisitos": "Acceso a personal estatutario fijo (no tener ya la condición de fijo en la categoría); no haber sido condenado por delitos contra la libertad e indemnidad sexuales; capacidad funcional; pago de la tasa o exención. Cupo de discapacidad (15 plazas) para grado igual o superior al 33 %. Las categorías concretas y su número de plazas figuran en el Anexo I, que no se incluye en el texto.",
+   "estado": "cerrada",
+   "publicado": "2026-11-06",
+   "publicadoBOE": null,
+   "inicioPlazo": "2026-11-07",
+   "finPlazo": "2026-12-07",
+   "plazoTexto": "",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://www.comunidad.madrid/servicios/salud/seleccion-personal-estatutario-servicio-madrileno-salud",
+   "tasa": 11.28,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261106-30",
+     "fecha": "2026-11-06",
+     "url": "https://www.bocm.es/bocm-20261106-30",
+     "titulo": "Convocatoria proceso selectivo – Resolución de 20 octubre de 2026, de la Dirección General de Recursos Humanos y Relaciones Laborales del Servicio Madrileño de Salud, por la que se convocan pruebas selectivas por el turno libre para el acceso a la condición de personal estatutario fijo en las categorías de Gestión y Servicios, Grupo C, Subgrupo C2, del Servicio Madrileño de Salud, que se relacionan en el Anexo I",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria del SERMAS de 186 plazas por turno libre para personal estatutario fijo de Gestión y Servicios (Grupo C, Subgrupo C2), mediante concurso-oposición con un test de 80 preguntas. Puedes presentar la solicitud en el mes siguiente a la publicación, y el requisito de titulación es FP de Grado Medio, ESO o equivalente, que tu Técnico Superior cumple.",
+   "temario": {
+    "disponible": false,
+    "num_temas": 30,
+    "bloques": []
+   },
+   "ejercicios": [
+    {
+     "nombre": "Fase de oposición: test",
+     "descripcion": "Ejercicio único, obligatorio y eliminatorio, de 100 minutos. Consta de 80 preguntas tipo test con 4 respuestas, solo una correcta, más 10 de reserva sobre todo el temario. Cada acierto suma 1 punto, cada error resta 0,25 y las no contestadas no puntúan. Se puntúa de 0 a 50 y hace falta un mínimo de 25 para pasar a concurso. Puntúa el 50 % del proceso."
+    },
+    {
+     "nombre": "Fase de concurso de méritos",
+     "descripcion": "Valoración de méritos (experiencia en el SERMAS, otra experiencia, formación) mediante autobaremo en el Registro Electrónico de Méritos. Puntúa de 0 a 50, el otro 50 % del proceso."
+    }
+   ],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Temario de 30 temas (5 generales y 25 específicos), test de 80 preguntas en 100 minutos con penalización por error y un número alto de plazas. Es una oposición de C2 de nivel medio, con un volumen de plazas que suele tener competencia moderada."
+   },
+   "aspirantes": {
+    "estimacion": "3.000–6.000 (≈ 15–30 por plaza)",
+    "explicacion": "Estimación orientativa, no basada en datos oficiales de ediciones anteriores. Se apoya en ratios habituales de oposiciones de C2 del SERMAS con un número amplio de plazas, y el resultado real puede diferir."
    },
    "afin": false,
    "nuevo": false,
