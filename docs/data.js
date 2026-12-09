@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-08 20:07",
- "hoy": "2026-12-08",
+ "actualizado": "2026-12-09 22:46",
+ "hoy": "2026-12-09",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -1341,6 +1341,114 @@ window.RADAR = {
    },
    "afin": false,
    "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 74,
+   "puesto": "Policía Local",
+   "cuerpo": "Escala de Administración Especial, Subescala de Servicios Especiales, clase Policía Local",
+   "organismo": "Ayuntamiento de Valdemoro",
+   "ambito": "ayuntamiento_valdemoro",
+   "ambitoNombre": "Ayto. Valdemoro",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "desconocido",
+   "plazas": 10,
+   "accesible": "dudoso",
+   "motivoAccesible": "La OEP no indica la titulación exigida. Un C1 suele exigir Bachiller o Técnico, pero hay que confirmarlo en las bases.",
+   "titulacion": "No indicada en la OEP",
+   "requisitos": "No indicados en la OEP; las bases concretarán requisitos físicos y médicos habituales en Policía Local.",
+   "estado": "prevista",
+   "publicado": "2026-12-09",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "La OEP debe publicarse en el BOCM antes del 31 de diciembre de 2026 para cumplir la tasa de reposición. Las bases y el plazo de solicitudes de cada plaza llegarán en convocatorias posteriores, que suelen tardar varios meses.",
+   "urlInscripcion": "https://www.valdemoro.es/",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261209-98",
+     "fecha": "2026-12-09",
+     "url": "https://www.bocm.es/bocm-20261209-98",
+     "titulo": "– Valdemoro. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
+    }
+   ],
+   "resumen": "Oferta de Empleo Público 2026 del Ayuntamiento de Valdemoro, con plazas de Policía Local (C1), Administrativo (C1), Conserje (AP, laboral) y promoción interna. Las plazas de A1 quedan fuera de tu perfil. Esta OEP no abre plazo de inscripción: las convocatorias de cada plaza se publicarán después.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Estimación: hay pruebas físicas y médicas habituales en Policía Local y un temario que probablemente será amplio, aunque no está publicado."
+   },
+   "aspirantes": {
+    "estimacion": "500–1.500 (≈ 50–150 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicos de Policía Local en la Comunidad de Madrid; no hay datos de convocatorias anteriores en el anuncio."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 75,
+   "puesto": "Administrativo",
+   "cuerpo": "Escala de Administración General, Subescala Administrativa",
+   "organismo": "Ayuntamiento de Valdemoro",
+   "ambito": "ayuntamiento_valdemoro",
+   "ambitoNombre": "Ayto. Valdemoro",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "desconocido",
+   "plazas": 3,
+   "accesible": "dudoso",
+   "motivoAccesible": "La OEP no indica la titulación exigida. Un C1 suele exigir Bachiller o Técnico, pero hay que confirmarlo en las bases.",
+   "titulacion": "No indicada en la OEP",
+   "requisitos": "Turno de discapacidad: 1 plaza. No se indican más requisitos en la OEP.",
+   "estado": "prevista",
+   "publicado": "2026-12-09",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "La OEP debe publicarse en el BOCM antes del 31 de diciembre de 2026 para cumplir la tasa de reposición. Las bases y el plazo de solicitudes de cada plaza llegarán en convocatorias posteriores, que suelen tardar varios meses.",
+   "urlInscripcion": "https://www.valdemoro.es/",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261209-98",
+     "fecha": "2026-12-09",
+     "url": "https://www.bocm.es/bocm-20261209-98",
+     "titulo": "– Valdemoro. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
+    }
+   ],
+   "resumen": "Oferta de Empleo Público 2026 del Ayuntamiento de Valdemoro, con plazas de Policía Local (C1), Administrativo (C1), Conserje (AP, laboral) y promoción interna. Las plazas de A1 quedan fuera de tu perfil. Esta OEP no abre plazo de inscripción: las convocatorias de cada plaza se publicarán después.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Estimación: temario habitual de Administración General (normativa, administración local, ofimática) y pocas plazas, con competencia media."
+   },
+   "aspirantes": {
+    "estimacion": "200–500 (≈ 50–125 por plaza)",
+    "explicacion": "Estimación orientativa con ratios típicos de plazas de Administrativo de ayuntamientos grandes de Madrid; no hay datos de convocatorias anteriores en el anuncio."
+   },
+   "afin": false,
+   "nuevo": true,
    "modo": "ia"
   },
   {
@@ -3773,7 +3881,7 @@ window.RADAR = {
    "inicioPlazo": null,
    "finPlazo": null,
    "plazoTexto": "",
-   "aperturaEstimada": null,
+   "aperturaEstimada": "La OEP debe publicarse en el BOCM antes del 31 de diciembre de 2026 para cumplir la tasa de reposición. Las bases y el plazo de solicitudes de cada plaza llegarán en convocatorias posteriores, que suelen tardar varios meses.",
    "urlInscripcion": "https://www.valdemoro.es/",
    "tasa": null,
    "enlaces": [
@@ -3784,6 +3892,14 @@ window.RADAR = {
      "url": "https://www.bocm.es/bocm-20261016-77",
      "titulo": "– Valdemoro. Ofertas de empleo. Proceso selectivo",
      "tipo": "otro"
+    },
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261209-98",
+     "fecha": "2026-12-09",
+     "url": "https://www.bocm.es/bocm-20261209-98",
+     "titulo": "– Valdemoro. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
     }
    ],
    "resumen": "Rectificación de errores en las bases del proceso selectivo para cubrir 5 plazas de Conserje (personal laboral, Grupo 5 AP, turno libre) del Ayuntamiento de Valdemoro. Cambia la forma de calcular la nota del segundo ejercicio: pasa de la media a la suma de los dos supuestos, con máximo 20 puntos.",
