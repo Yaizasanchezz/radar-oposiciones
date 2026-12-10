@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-09 22:46",
- "hoy": "2026-12-09",
+ "actualizado": "2026-12-11 00:35",
+ "hoy": "2026-12-11",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -73,95 +73,6 @@ window.RADAR = {
   }
  ],
  "oposiciones": [
-  {
-   "id": 24,
-   "puesto": "Técnico/a Superior Oficios, Jefe/a de Taller y Encargado/a",
-   "cuerpo": "Personal estatutario fijo de INGESA: categoría de Técnico/a Superior Oficios, Jefe/a de Taller y Encargado/a",
-   "organismo": "MINISTERIO DE SANIDAD",
-   "ambito": "estatal",
-   "ambitoNombre": "Estado (AGE)",
-   "subgrupo": "B",
-   "grupoLaboral": null,
-   "personal": "funcionario",
-   "sistema": "concurso-oposicion",
-   "plazas": 2,
-   "accesible": "si",
-   "motivoAccesible": "Turno libre con 2 plazas y titulación exigida de Bachiller o FP de Grado Superior, que cumple su perfil. La promoción interna no es accesible para ella salvo que ya sea personal estatutario fijo de INGESA.",
-   "titulacion": "Bachiller o Formación Profesional de Grado Superior, o equivalente, a la fecha de fin del plazo de solicitudes",
-   "requisitos": "Nacionalidad española o de otro Estado de la UE en los supuestos previstos; capacidad funcional; no haber sido separado del servicio; no ser titular de plaza en la misma categoría; abonar la tasa o acreditar exención. Las plazas de promoción interna son solo para personal ya destinado en INGESA como estatutario fijo con al menos dos años en la categoría de procedencia; la persona interesada solo puede concurrir a un sistema.",
-   "estado": "abierta",
-   "publicado": "2026-11-10",
-   "publicadoBOE": "2026-11-10",
-   "inicioPlazo": "2026-11-11",
-   "finPlazo": "2026-12-10",
-   "plazoTexto": "20 días hábiles",
-   "aperturaEstimada": null,
-   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
-   "tasa": null,
-   "enlaces": [
-    {
-     "fuente": "BOE",
-     "id": "BOE-A-2026-23546",
-     "fecha": "2026-11-10",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23546",
-     "titulo": "Resolución de 30 de octubre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se convoca proceso selectivo, por concurso oposición, por el sistema general de acceso libre y promoción interna, para acceso a la condición de personal estatutario fijo en plazas de la categoría de Técnico/a Superior Oficios, Jefe/a de Taller y Encargado/a.",
-     "tipo": "convocatoria"
-    }
-   ],
-   "resumen": "El Instituto Nacional de Gestión Sanitaria convoca por concurso-oposición 2 plazas de acceso libre y 3 de promoción interna de Técnico/a Superior Oficios, Jefe/a de Taller y Encargado/a, para personal estatutario fijo. El plazo de solicitudes es de 20 días hábiles desde el 11 de noviembre de 2026, lo que sitúa el fin estimado en el 9 de diciembre de 2026.",
-   "temario": {
-    "disponible": true,
-    "num_temas": 52,
-    "bloques": [
-     {
-      "nombre": "Parte general (temas 1-15)",
-      "num_temas": 15,
-      "resumen": "Constitución, Unión Europea, asistencia sanitaria, Ceuta y Melilla, estructura del INGESA, Ley General de Sanidad, derechos de personas con discapacidad, igualdad, violencia de género, dependencia y Estatuto Marco del personal estatutario."
-     },
-     {
-      "nombre": "Termodinámica, agua y climatización (temas 16-24)",
-      "num_temas": 9,
-      "resumen": "Calor y temperatura, instalaciones de vapor, calderas y ACS, tratamiento del agua y prevención de legionella, climatización, climatizadores, cámaras frigoríficas y transporte de fluidos."
-     },
-     {
-      "nombre": "Fluidos, gases, mecánica y seguridad contra incendios (temas 25-32)",
-      "num_temas": 8,
-      "resumen": "Eficiencia energética y solar, soldadura, procesos de fabricación, sistemas mecánicos, neumática, gases medicinales e industriales, hidráulica e instalaciones de protección contra incendios."
-     },
-     {
-      "nombre": "Electrotecnia y automatismos (temas 33-43)",
-      "num_temas": 11,
-      "resumen": "Corriente alterna y trifásica, medidas eléctricas, cálculo y reglamentación de baja tensión, alumbrado y fotovoltaica, regulación automática y autómatas, domótica, electrónica analógica y mantenimiento de motores."
-     },
-     {
-      "nombre": "Máquinas, centros especiales, normativa y PRL (temas 44-52)",
-      "num_temas": 9,
-      "resumen": "Transformadores y centros de transformación, grupos electrógenos, revisiones eléctricas en quirófanos, ICT, mantenimiento de lavandería y cocina, representación gráfica, normativa (REBT, CTE, RITE), gestión de calidad y prevención de riesgos laborales."
-     }
-    ]
-   },
-   "ejercicios": [
-    {
-     "nombre": "Fase de oposición: ejercicio único eliminatorio (acceso libre)",
-     "descripcion": "Test de 50 preguntas más 5 de reserva, con 3 respuestas por pregunta y una correcta, y dos supuestos prácticos de 4 preguntas cada uno más 1 de reserva. Tiempo máximo de 120 minutos. Cada error resta un cuarto del valor de la respuesta correcta. Puntuación máxima de 100 puntos y se supera con la mitad."
-    },
-    {
-     "nombre": "Fase de concurso (méritos)",
-     "descripcion": "Se valoran méritos sobre un máximo de 100 puntos, con baremo de experiencia, formación continuada y otros méritos. Solo se valora a quienes superan la oposición. Los puntos del concurso no cuentan para alcanzar la nota mínima de la oposición. Se presenta la documentación en 15 días hábiles desde la publicación de las calificaciones de la oposición."
-    }
-   ],
-   "dificultad": {
-    "nivel": 4,
-    "explicacion": "Temario muy amplio de 52 temas con mucha materia técnica (instalaciones térmicas, electrotecnia, normativa de instalaciones) y test con penalización por error. El examen es único y eliminatorio, con solo 2 plazas libres."
-   },
-   "aspirantes": {
-    "estimacion": "150-400 (aprox. 75-200 por plaza libre)",
-    "explicacion": "Estimación orientativa sin datos de ediciones anteriores de esta categoría. Se basa en que el requisito de Bachiller o FP de Grado Superior es amplio, pero el temario técnico y el número reducido de plazas limitan la participación real. Las plazas de promoción interna no sacadas se acumulan a acceso libre."
-   },
-   "afin": false,
-   "nuevo": false,
-   "modo": "ia"
-  },
   {
    "id": 55,
    "puesto": "Oficial de Arsenales (11 programas: construcción-albañil, construcción-pintor, calefactor-fontanero, composición, ebanista-carpintero, electricidad del automóvil, electrónico I, electrónico II, instalador-montador, mecánico del automóvil, soldador-chapista y tornero-fresador)",
@@ -1341,6 +1252,222 @@ window.RADAR = {
    },
    "afin": false,
    "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 76,
+   "puesto": "Policía Local",
+   "cuerpo": "Policía Local",
+   "organismo": "Ayuntamiento de Ciempozuelos",
+   "ambito": "ayuntamiento_ciempozuelos",
+   "ambitoNombre": "Ayto. Ciempozuelos",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "desconocido",
+   "plazas": 3,
+   "accesible": "dudoso",
+   "motivoAccesible": "Subgrupo C1 con turno libre, pero la OEP no indica la titulación exigida; hay que confirmarla en las bases.",
+   "titulacion": "No indicada en la OEP; debe verificarse en las bases.",
+   "requisitos": "No especificados en la OEP. Las oposiciones de Policía Local suelen incluir pruebas físicas y reconocimiento médico.",
+   "estado": "prevista",
+   "publicado": "2026-12-10",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "Las bases y la convocatoria de estas plazas aún no se han publicado. Los ayuntamientos suelen publicar las convocatorias de la OEP en los meses siguientes a su aprobación, por lo que el plazo podría abrirse en los próximos meses de 2027.",
+   "urlInscripcion": "https://sede.ayto-ciempozuelos.org/eAdmin/Sede.do",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261210-54",
+     "fecha": "2026-12-10",
+     "url": "https://www.bocm.es/bocm-20261210-54",
+     "titulo": "– Ciempozuelos. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
+    }
+   ],
+   "resumen": "Oferta de Empleo Público 2026 del Ayuntamiento de Ciempozuelos con plazas de Policía Local, Administrativo, Dinamizadora Cultural, Conserje (reserva discapacidad intelectual), Auxiliar de Jardinería y Oficial de Policía Local (promoción interna). Solo se incluyen los cuerpos de grupo C1 o laborales; las plazas A1 y A2 no son accesibles para ti. Las bases aún no están publicadas y no hay plazo abierto.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "Estimación: las pruebas físicas, médicas y de conocimientos suelen ser exigentes y el temario es amplio."
+   },
+   "aspirantes": {
+    "estimacion": "150–300 (≈ 50–100 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicos de Policía Local en municipios de la zona; no se dispone de datos de ediciones anteriores."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 77,
+   "puesto": "Administrativo",
+   "cuerpo": "Administrativo",
+   "organismo": "Ayuntamiento de Ciempozuelos",
+   "ambito": "ayuntamiento_ciempozuelos",
+   "ambitoNombre": "Ayto. Ciempozuelos",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "desconocido",
+   "plazas": 1,
+   "accesible": "dudoso",
+   "motivoAccesible": "Subgrupo C1 con turno libre, pero la OEP no indica la titulación exigida; hay que confirmarla en las bases.",
+   "titulacion": "No indicada en la OEP; debe verificarse en las bases.",
+   "requisitos": "No especificados en la OEP.",
+   "estado": "prevista",
+   "publicado": "2026-12-10",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "Las bases y la convocatoria de estas plazas aún no se han publicado. Los ayuntamientos suelen publicar las convocatorias de la OEP en los meses siguientes a su aprobación, por lo que el plazo podría abrirse en los próximos meses de 2027.",
+   "urlInscripcion": "https://sede.ayto-ciempozuelos.org/eAdmin/Sede.do",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261210-54",
+     "fecha": "2026-12-10",
+     "url": "https://www.bocm.es/bocm-20261210-54",
+     "titulo": "– Ciempozuelos. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
+    }
+   ],
+   "resumen": "Oferta de Empleo Público 2026 del Ayuntamiento de Ciempozuelos con plazas de Policía Local, Administrativo, Dinamizadora Cultural, Conserje (reserva discapacidad intelectual), Auxiliar de Jardinería y Oficial de Policía Local (promoción interna). Solo se incluyen los cuerpos de grupo C1 o laborales; las plazas A1 y A2 no son accesibles para ti. Las bases aún no están publicadas y no hay plazo abierto.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Estimación: una única plaza de C1 con temario administrativo habitual de administración local."
+   },
+   "aspirantes": {
+    "estimacion": "100–250 (≈ 100–250 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicos de plazas administrativas de C1 en ayuntamientos; no se dispone de datos de ediciones anteriores."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 78,
+   "puesto": "Dinamizadora Cultural",
+   "cuerpo": "Personal laboral fijo",
+   "organismo": "Ayuntamiento de Ciempozuelos",
+   "ambito": "ayuntamiento_ciempozuelos",
+   "ambitoNombre": "Ayto. Ciempozuelos",
+   "subgrupo": "LABORAL",
+   "grupoLaboral": null,
+   "personal": "laboral",
+   "sistema": "desconocido",
+   "plazas": 1,
+   "accesible": "dudoso",
+   "motivoAccesible": "Turno libre de personal laboral, pero la OEP no indica grupo ni titulación; hay que confirmarlos en las bases.",
+   "titulacion": "No indicada en la OEP; debe verificarse en las bases.",
+   "requisitos": "No especificados en la OEP.",
+   "estado": "prevista",
+   "publicado": "2026-12-10",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "Las bases y la convocatoria de estas plazas aún no se han publicado. Los ayuntamientos suelen publicar las convocatorias de la OEP en los meses siguientes a su aprobación, por lo que el plazo podría abrirse en los próximos meses de 2027.",
+   "urlInscripcion": "https://sede.ayto-ciempozuelos.org/eAdmin/Sede.do",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261210-54",
+     "fecha": "2026-12-10",
+     "url": "https://www.bocm.es/bocm-20261210-54",
+     "titulo": "– Ciempozuelos. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
+    }
+   ],
+   "resumen": "Oferta de Empleo Público 2026 del Ayuntamiento de Ciempozuelos con plazas de Policía Local, Administrativo, Dinamizadora Cultural, Conserje (reserva discapacidad intelectual), Auxiliar de Jardinería y Oficial de Policía Local (promoción interna). Solo se incluyen los cuerpos de grupo C1 o laborales; las plazas A1 y A2 no son accesibles para ti. Las bases aún no están publicadas y no hay plazo abierto.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 2,
+    "explicacion": "Estimación: plaza laboral con pruebas probablemente centradas en la práctica y en conocimientos generales."
+   },
+   "aspirantes": {
+    "estimacion": "40–120 (≈ 40–120 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicos de plazas laborales municipales; no se dispone de datos de ediciones anteriores."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 79,
+   "puesto": "Auxiliar de Jardinería",
+   "cuerpo": "Personal laboral fijo",
+   "organismo": "Ayuntamiento de Ciempozuelos",
+   "ambito": "ayuntamiento_ciempozuelos",
+   "ambitoNombre": "Ayto. Ciempozuelos",
+   "subgrupo": "LABORAL",
+   "grupoLaboral": null,
+   "personal": "laboral",
+   "sistema": "desconocido",
+   "plazas": 1,
+   "accesible": "dudoso",
+   "motivoAccesible": "Turno libre de personal laboral, pero la OEP no indica grupo ni titulación; hay que confirmarlos en las bases.",
+   "titulacion": "No indicada en la OEP; debe verificarse en las bases.",
+   "requisitos": "No especificados en la OEP.",
+   "estado": "prevista",
+   "publicado": "2026-12-10",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "Las bases y la convocatoria de estas plazas aún no se han publicado. Los ayuntamientos suelen publicar las convocatorias de la OEP en los meses siguientes a su aprobación, por lo que el plazo podría abrirse en los próximos meses de 2027.",
+   "urlInscripcion": "https://sede.ayto-ciempozuelos.org/eAdmin/Sede.do",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261210-54",
+     "fecha": "2026-12-10",
+     "url": "https://www.bocm.es/bocm-20261210-54",
+     "titulo": "– Ciempozuelos. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
+    }
+   ],
+   "resumen": "Oferta de Empleo Público 2026 del Ayuntamiento de Ciempozuelos con plazas de Policía Local, Administrativo, Dinamizadora Cultural, Conserje (reserva discapacidad intelectual), Auxiliar de Jardinería y Oficial de Policía Local (promoción interna). Solo se incluyen los cuerpos de grupo C1 o laborales; las plazas A1 y A2 no son accesibles para ti. Las bases aún no están publicadas y no hay plazo abierto.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 2,
+    "explicacion": "Estimación: plaza laboral de perfil práctico, con temario probablemente más breve."
+   },
+   "aspirantes": {
+    "estimacion": "40–100 (≈ 40–100 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicos de plazas laborales municipales; no se dispone de datos de ediciones anteriores."
+   },
+   "afin": false,
+   "nuevo": true,
    "modo": "ia"
   },
   {
@@ -5593,6 +5720,95 @@ window.RADAR = {
    "aspirantes": {
     "estimacion": "3.000–6.000 (≈ 15–30 por plaza)",
     "explicacion": "Estimación orientativa, no basada en datos oficiales de ediciones anteriores. Se apoya en ratios habituales de oposiciones de C2 del SERMAS con un número amplio de plazas, y el resultado real puede diferir."
+   },
+   "afin": false,
+   "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 24,
+   "puesto": "Técnico/a Superior Oficios, Jefe/a de Taller y Encargado/a",
+   "cuerpo": "Personal estatutario fijo de INGESA: categoría de Técnico/a Superior Oficios, Jefe/a de Taller y Encargado/a",
+   "organismo": "MINISTERIO DE SANIDAD",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "B",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "concurso-oposicion",
+   "plazas": 2,
+   "accesible": "si",
+   "motivoAccesible": "Turno libre con 2 plazas y titulación exigida de Bachiller o FP de Grado Superior, que cumple su perfil. La promoción interna no es accesible para ella salvo que ya sea personal estatutario fijo de INGESA.",
+   "titulacion": "Bachiller o Formación Profesional de Grado Superior, o equivalente, a la fecha de fin del plazo de solicitudes",
+   "requisitos": "Nacionalidad española o de otro Estado de la UE en los supuestos previstos; capacidad funcional; no haber sido separado del servicio; no ser titular de plaza en la misma categoría; abonar la tasa o acreditar exención. Las plazas de promoción interna son solo para personal ya destinado en INGESA como estatutario fijo con al menos dos años en la categoría de procedencia; la persona interesada solo puede concurrir a un sistema.",
+   "estado": "cerrada",
+   "publicado": "2026-11-10",
+   "publicadoBOE": "2026-11-10",
+   "inicioPlazo": "2026-11-11",
+   "finPlazo": "2026-12-10",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-23546",
+     "fecha": "2026-11-10",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23546",
+     "titulo": "Resolución de 30 de octubre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se convoca proceso selectivo, por concurso oposición, por el sistema general de acceso libre y promoción interna, para acceso a la condición de personal estatutario fijo en plazas de la categoría de Técnico/a Superior Oficios, Jefe/a de Taller y Encargado/a.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "El Instituto Nacional de Gestión Sanitaria convoca por concurso-oposición 2 plazas de acceso libre y 3 de promoción interna de Técnico/a Superior Oficios, Jefe/a de Taller y Encargado/a, para personal estatutario fijo. El plazo de solicitudes es de 20 días hábiles desde el 11 de noviembre de 2026, lo que sitúa el fin estimado en el 9 de diciembre de 2026.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 52,
+    "bloques": [
+     {
+      "nombre": "Parte general (temas 1-15)",
+      "num_temas": 15,
+      "resumen": "Constitución, Unión Europea, asistencia sanitaria, Ceuta y Melilla, estructura del INGESA, Ley General de Sanidad, derechos de personas con discapacidad, igualdad, violencia de género, dependencia y Estatuto Marco del personal estatutario."
+     },
+     {
+      "nombre": "Termodinámica, agua y climatización (temas 16-24)",
+      "num_temas": 9,
+      "resumen": "Calor y temperatura, instalaciones de vapor, calderas y ACS, tratamiento del agua y prevención de legionella, climatización, climatizadores, cámaras frigoríficas y transporte de fluidos."
+     },
+     {
+      "nombre": "Fluidos, gases, mecánica y seguridad contra incendios (temas 25-32)",
+      "num_temas": 8,
+      "resumen": "Eficiencia energética y solar, soldadura, procesos de fabricación, sistemas mecánicos, neumática, gases medicinales e industriales, hidráulica e instalaciones de protección contra incendios."
+     },
+     {
+      "nombre": "Electrotecnia y automatismos (temas 33-43)",
+      "num_temas": 11,
+      "resumen": "Corriente alterna y trifásica, medidas eléctricas, cálculo y reglamentación de baja tensión, alumbrado y fotovoltaica, regulación automática y autómatas, domótica, electrónica analógica y mantenimiento de motores."
+     },
+     {
+      "nombre": "Máquinas, centros especiales, normativa y PRL (temas 44-52)",
+      "num_temas": 9,
+      "resumen": "Transformadores y centros de transformación, grupos electrógenos, revisiones eléctricas en quirófanos, ICT, mantenimiento de lavandería y cocina, representación gráfica, normativa (REBT, CTE, RITE), gestión de calidad y prevención de riesgos laborales."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Fase de oposición: ejercicio único eliminatorio (acceso libre)",
+     "descripcion": "Test de 50 preguntas más 5 de reserva, con 3 respuestas por pregunta y una correcta, y dos supuestos prácticos de 4 preguntas cada uno más 1 de reserva. Tiempo máximo de 120 minutos. Cada error resta un cuarto del valor de la respuesta correcta. Puntuación máxima de 100 puntos y se supera con la mitad."
+    },
+    {
+     "nombre": "Fase de concurso (méritos)",
+     "descripcion": "Se valoran méritos sobre un máximo de 100 puntos, con baremo de experiencia, formación continuada y otros méritos. Solo se valora a quienes superan la oposición. Los puntos del concurso no cuentan para alcanzar la nota mínima de la oposición. Se presenta la documentación en 15 días hábiles desde la publicación de las calificaciones de la oposición."
+    }
+   ],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "Temario muy amplio de 52 temas con mucha materia técnica (instalaciones térmicas, electrotecnia, normativa de instalaciones) y test con penalización por error. El examen es único y eliminatorio, con solo 2 plazas libres."
+   },
+   "aspirantes": {
+    "estimacion": "150-400 (aprox. 75-200 por plaza libre)",
+    "explicacion": "Estimación orientativa sin datos de ediciones anteriores de esta categoría. Se basa en que el requisito de Bachiller o FP de Grado Superior es amplio, pero el temario técnico y el número reducido de plazas limitan la participación real. Las plazas de promoción interna no sacadas se acumulan a acceso libre."
    },
    "afin": false,
    "nuevo": false,
