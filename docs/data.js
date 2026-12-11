@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-11 00:35",
- "hoy": "2026-12-11",
+ "actualizado": "2026-12-12 00:57",
+ "hoy": "2026-12-12",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -1521,7 +1521,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en ratios típicos de Policía Local en la Comunidad de Madrid; no hay datos de convocatorias anteriores en el anuncio."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1575,7 +1575,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa con ratios típicos de plazas de Administrativo de ayuntamientos grandes de Madrid; no hay datos de convocatorias anteriores en el anuncio."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
