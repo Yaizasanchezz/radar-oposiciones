@@ -1,5 +1,5 @@
 window.RADAR = {
- "actualizado": "2026-12-12 00:57",
+ "actualizado": "2026-12-12 23:46",
  "hoy": "2026-12-12",
  "ambitos": {
   "estatal": "Estado (AGE)",
