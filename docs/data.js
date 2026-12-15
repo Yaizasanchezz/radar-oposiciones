@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-13 23:19",
- "hoy": "2026-12-13",
+ "actualizado": "2026-12-15 03:48",
+ "hoy": "2026-12-15",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -1139,6 +1139,60 @@ window.RADAR = {
    "modo": "ia"
   },
   {
+   "id": 88,
+   "puesto": "Personal de Oficios de Servicios Internos para personas con discapacidad intelectual",
+   "cuerpo": "Administración Especial, subescala Servicios especiales",
+   "organismo": "ADMINISTRACIÓN LOCAL",
+   "ambito": "ayuntamiento_madrid",
+   "ambitoNombre": "Ayto. Madrid",
+   "subgrupo": "DESCONOCIDO",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 17,
+   "accesible": "dudoso",
+   "motivoAccesible": "El anuncio no indica subgrupo ni titulación. Las plazas de oficios suelen ser de agrupación profesional o C2, que serían accesibles, pero hay que confirmarlo en las bases.",
+   "titulacion": "No consta en el anuncio; las bases la concretarán.",
+   "requisitos": "No constan en el anuncio; ver bases. Plazas orientadas a personas con discapacidad intelectual en servicios internos.",
+   "estado": "abierta",
+   "publicado": "2026-12-14",
+   "publicadoBOE": "2026-12-14",
+   "inicioPlazo": "2026-12-15",
+   "finPlazo": "2027-01-14",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://www.madrid.es/oposiciones",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-26192",
+     "fecha": "2026-12-14",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26192",
+     "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Madrid, referente a la convocatoria para proveer varias plazas.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "El Ayuntamiento de Madrid convoca 81 plazas en turno libre por oposición: 45 de Ingeniero/a Técnico/a Industrial, 19 de Ingeniero/a Técnico/a de Obras Públicas (ambas A2, no accesibles con tu titulación) y 17 de Personal de Oficios de Servicios Internos para personas con discapacidad intelectual (subgrupo no indicado, a revisar en las bases). El plazo de solicitudes es de 20 días hábiles desde el día siguiente a esta publicación en el BOE.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 2,
+    "explicacion": "Plazas de oficios con requisitos probablemente básicos. Estimación orientativa sin programa publicado."
+   },
+   "aspirantes": {
+    "estimacion": "200–500 (≈ 12–30 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicas de plazas de oficios en ayuntamientos. No se conocen ediciones anteriores de esta convocatoria concreta."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
    "id": 66,
    "puesto": "Técnico/a superior de Hacienda (Tesorería)",
    "cuerpo": "Técnico/a superior de Hacienda, adscrito a Tesorería",
@@ -1305,7 +1359,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en ratios típicos de Policía Local en municipios de la zona; no se dispone de datos de ediciones anteriores."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1359,7 +1413,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en ratios típicos de plazas administrativas de C1 en ayuntamientos; no se dispone de datos de ediciones anteriores."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1413,7 +1467,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en ratios típicos de plazas laborales municipales; no se dispone de datos de ediciones anteriores."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1467,7 +1521,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en ratios típicos de plazas laborales municipales; no se dispone de datos de ediciones anteriores."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1576,6 +1630,438 @@ window.RADAR = {
    },
    "afin": false,
    "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 80,
+   "puesto": "Redactor/a (Dirección de Informativos)",
+   "cuerpo": "Personal laboral indefinido, categoría de Redactor/a",
+   "organismo": "RADIO TELEVISIÓN MADRID, S. A. U.",
+   "ambito": "comunidad_madrid",
+   "ambitoNombre": "Comunidad de Madrid",
+   "subgrupo": "LABORAL",
+   "grupoLaboral": null,
+   "personal": "laboral",
+   "sistema": "desconocido",
+   "plazas": 8,
+   "accesible": "dudoso",
+   "motivoAccesible": "El anuncio no indica titulación ni requisitos; hay que esperar a las bases para confirmar si son accesibles con un Técnico Superior.",
+   "titulacion": "No especificada en el anuncio; dependerá de las bases pendientes de publicar.",
+   "requisitos": "Pendiente de las bases.",
+   "estado": "consultar",
+   "publicado": "2026-12-14",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "El plazo no está abierto. Las bases se publicarán 'en las próximas semanas' en la web de RTVM (Empleo/Estabilización > Empleo RTVM, https://bolsartvm.telemadrid.es/inicio.aspx). Habrá que esperar a esa publicación para conocer el plazo.",
+   "urlInscripcion": "https://www.comunidad.madrid/servicios/empleo/oposiciones-administracion-servicios-comunidad-madrid",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261214-2",
+     "fecha": "2026-12-14",
+     "url": "https://www.bocm.es/bocm-20261214-2",
+     "titulo": "Convocatoria proceso selectivo – Anuncio de 2 de diciembre de 2026, por el que se convocan veinticuatro puestos",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Radio Televisión Madrid convoca 24 plazas indefinidas de personal laboral en ocho categorías (redactores, técnicos, presentador, analista-programador y titulado superior). Las bases aún no se han publicado y se anunciarán en las próximas semanas en la web de RTVM, así que el plazo de solicitudes no está abierto.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Estimación: las pruebas de redactor de medios suelen incluir ejercicios prácticos de redacción y actualidad; sin bases no se puede afinar."
+   },
+   "aspirantes": {
+    "estimacion": "500–1.500 (≈60–190 por plaza)",
+    "explicacion": "Estimación orientativa basada en la alta demanda habitual de empleo periodístico en RTVM; no hay datos de ediciones anteriores en el anuncio."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 81,
+   "puesto": "Redactor/a (Dirección de Onda Madrid)",
+   "cuerpo": "Personal laboral indefinido, categoría de Redactor/a",
+   "organismo": "RADIO TELEVISIÓN MADRID, S. A. U.",
+   "ambito": "comunidad_madrid",
+   "ambitoNombre": "Comunidad de Madrid",
+   "subgrupo": "LABORAL",
+   "grupoLaboral": null,
+   "personal": "laboral",
+   "sistema": "desconocido",
+   "plazas": 5,
+   "accesible": "dudoso",
+   "motivoAccesible": "El anuncio no indica titulación ni requisitos; hay que esperar a las bases para confirmar si son accesibles con un Técnico Superior.",
+   "titulacion": "No especificada en el anuncio; dependerá de las bases pendientes de publicar.",
+   "requisitos": "Pendiente de las bases.",
+   "estado": "consultar",
+   "publicado": "2026-12-14",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "El plazo no está abierto. Las bases se publicarán 'en las próximas semanas' en la web de RTVM (Empleo/Estabilización > Empleo RTVM, https://bolsartvm.telemadrid.es/inicio.aspx). Habrá que esperar a esa publicación para conocer el plazo.",
+   "urlInscripcion": "https://www.comunidad.madrid/servicios/empleo/oposiciones-administracion-servicios-comunidad-madrid",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261214-2",
+     "fecha": "2026-12-14",
+     "url": "https://www.bocm.es/bocm-20261214-2",
+     "titulo": "Convocatoria proceso selectivo – Anuncio de 2 de diciembre de 2026, por el que se convocan veinticuatro puestos",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Radio Televisión Madrid convoca 24 plazas indefinidas de personal laboral en ocho categorías (redactores, técnicos, presentador, analista-programador y titulado superior). Las bases aún no se han publicado y se anunciarán en las próximas semanas en la web de RTVM, así que el plazo de solicitudes no está abierto.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Estimación: pruebas de redacción radiofónica y actualidad probablemente; sin bases no se puede afinar."
+   },
+   "aspirantes": {
+    "estimacion": "300–900 (≈60–180 por plaza)",
+    "explicacion": "Estimación orientativa basada en la demanda habitual de empleo periodístico en RTVM; no hay datos de ediciones anteriores."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 82,
+   "puesto": "Redactor/a (Área Digital)",
+   "cuerpo": "Personal laboral indefinido, categoría de Redactor/a",
+   "organismo": "RADIO TELEVISIÓN MADRID, S. A. U.",
+   "ambito": "comunidad_madrid",
+   "ambitoNombre": "Comunidad de Madrid",
+   "subgrupo": "LABORAL",
+   "grupoLaboral": null,
+   "personal": "laboral",
+   "sistema": "desconocido",
+   "plazas": 2,
+   "accesible": "dudoso",
+   "motivoAccesible": "El anuncio no indica titulación ni requisitos; hay que esperar a las bases para confirmar si son accesibles con un Técnico Superior.",
+   "titulacion": "No especificada en el anuncio; dependerá de las bases pendientes de publicar.",
+   "requisitos": "Pendiente de las bases.",
+   "estado": "consultar",
+   "publicado": "2026-12-14",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "El plazo no está abierto. Las bases se publicarán 'en las próximas semanas' en la web de RTVM (Empleo/Estabilización > Empleo RTVM, https://bolsartvm.telemadrid.es/inicio.aspx). Habrá que esperar a esa publicación para conocer el plazo.",
+   "urlInscripcion": "https://www.comunidad.madrid/servicios/empleo/oposiciones-administracion-servicios-comunidad-madrid",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261214-2",
+     "fecha": "2026-12-14",
+     "url": "https://www.bocm.es/bocm-20261214-2",
+     "titulo": "Convocatoria proceso selectivo – Anuncio de 2 de diciembre de 2026, por el que se convocan veinticuatro puestos",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Radio Televisión Madrid convoca 24 plazas indefinidas de personal laboral en ocho categorías (redactores, técnicos, presentador, analista-programador y titulado superior). Las bases aún no se han publicado y se anunciarán en las próximas semanas en la web de RTVM, así que el plazo de solicitudes no está abierto.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Estimación: se espera una prueba de redacción web y conocimiento de medios digitales; sin bases no se puede afinar."
+   },
+   "aspirantes": {
+    "estimacion": "200–600 (≈100–300 por plaza)",
+    "explicacion": "Estimación orientativa; con solo 2 plazas la competencia por plaza suele ser alta."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 83,
+   "puesto": "Técnico/a de Mantenimiento",
+   "cuerpo": "Personal laboral indefinido, categoría de Técnico/a de Mantenimiento (Dirección de Operaciones y Tecnología)",
+   "organismo": "RADIO TELEVISIÓN MADRID, S. A. U.",
+   "ambito": "comunidad_madrid",
+   "ambitoNombre": "Comunidad de Madrid",
+   "subgrupo": "LABORAL",
+   "grupoLaboral": null,
+   "personal": "laboral",
+   "sistema": "desconocido",
+   "plazas": 4,
+   "accesible": "dudoso",
+   "motivoAccesible": "El anuncio no indica titulación ni requisitos; si pide un ciclo concreto de FP (p. ej. electricidad o electrónica) podría no coincidir con su titulación.",
+   "titulacion": "No especificada en el anuncio; dependerá de las bases pendientes de publicar.",
+   "requisitos": "Pendiente de las bases.",
+   "estado": "consultar",
+   "publicado": "2026-12-14",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "El plazo no está abierto. Las bases se publicarán 'en las próximas semanas' en la web de RTVM (Empleo/Estabilización > Empleo RTVM, https://bolsartvm.telemadrid.es/inicio.aspx). Habrá que esperar a esa publicación para conocer el plazo.",
+   "urlInscripcion": "https://www.comunidad.madrid/servicios/empleo/oposiciones-administracion-servicios-comunidad-madrid",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261214-2",
+     "fecha": "2026-12-14",
+     "url": "https://www.bocm.es/bocm-20261214-2",
+     "titulo": "Convocatoria proceso selectivo – Anuncio de 2 de diciembre de 2026, por el que se convocan veinticuatro puestos",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Radio Televisión Madrid convoca 24 plazas indefinidas de personal laboral en ocho categorías (redactores, técnicos, presentador, analista-programador y titulado superior). Las bases aún no se han publicado y se anunciarán en las próximas semanas en la web de RTVM, así que el plazo de solicitudes no está abierto.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 2,
+    "explicacion": "Estimación: puesto técnico con perfil más práctico que teórico; sin bases no se puede afinar."
+   },
+   "aspirantes": {
+    "estimacion": "150–400 (≈40–100 por plaza)",
+    "explicacion": "Estimación orientativa; los puestos técnicos suelen tener menos candidatos que los de redacción."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 84,
+   "puesto": "Supervisor/a de Imagen",
+   "cuerpo": "Personal laboral indefinido, categoría de Supervisor/a de Imagen (Dirección de Operaciones y Tecnología)",
+   "organismo": "RADIO TELEVISIÓN MADRID, S. A. U.",
+   "ambito": "comunidad_madrid",
+   "ambitoNombre": "Comunidad de Madrid",
+   "subgrupo": "LABORAL",
+   "grupoLaboral": null,
+   "personal": "laboral",
+   "sistema": "desconocido",
+   "plazas": 1,
+   "accesible": "dudoso",
+   "motivoAccesible": "El anuncio no indica titulación ni requisitos; hay que esperar a las bases para confirmar si son accesibles con un Técnico Superior.",
+   "titulacion": "No especificada en el anuncio; dependerá de las bases pendientes de publicar.",
+   "requisitos": "Pendiente de las bases.",
+   "estado": "consultar",
+   "publicado": "2026-12-14",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "El plazo no está abierto. Las bases se publicarán 'en las próximas semanas' en la web de RTVM (Empleo/Estabilización > Empleo RTVM, https://bolsartvm.telemadrid.es/inicio.aspx). Habrá que esperar a esa publicación para conocer el plazo.",
+   "urlInscripcion": "https://www.comunidad.madrid/servicios/empleo/oposiciones-administracion-servicios-comunidad-madrid",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261214-2",
+     "fecha": "2026-12-14",
+     "url": "https://www.bocm.es/bocm-20261214-2",
+     "titulo": "Convocatoria proceso selectivo – Anuncio de 2 de diciembre de 2026, por el que se convocan veinticuatro puestos",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Radio Televisión Madrid convoca 24 plazas indefinidas de personal laboral en ocho categorías (redactores, técnicos, presentador, analista-programador y titulado superior). Las bases aún no se han publicado y se anunciarán en las próximas semanas en la web de RTVM, así que el plazo de solicitudes no está abierto.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Estimación: puesto de realización audiovisual con posible prueba práctica técnica; sin bases no se puede afinar."
+   },
+   "aspirantes": {
+    "estimacion": "100–300 (≈100–300 por plaza)",
+    "explicacion": "Estimación orientativa; plaza única con interés audiovisual alto."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 85,
+   "puesto": "Presentador/a (excluido de convenio)",
+   "cuerpo": "Personal laboral indefinido, Presentador/a excluido de convenio (Dirección de Onda Madrid)",
+   "organismo": "RADIO TELEVISIÓN MADRID, S. A. U.",
+   "ambito": "comunidad_madrid",
+   "ambitoNombre": "Comunidad de Madrid",
+   "subgrupo": "LABORAL",
+   "grupoLaboral": null,
+   "personal": "laboral",
+   "sistema": "desconocido",
+   "plazas": 1,
+   "accesible": "dudoso",
+   "motivoAccesible": "El anuncio no indica titulación ni requisitos; al tratarse de un puesto excluido de convenio, hay que revisar las bases para confirmar los requisitos.",
+   "titulacion": "No especificada en el anuncio; dependerá de las bases pendientes de publicar.",
+   "requisitos": "Pendiente de las bases. Al ser excluido de convenio, las condiciones pueden diferir del personal convenido.",
+   "estado": "consultar",
+   "publicado": "2026-12-14",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "El plazo no está abierto. Las bases se publicarán 'en las próximas semanas' en la web de RTVM (Empleo/Estabilización > Empleo RTVM, https://bolsartvm.telemadrid.es/inicio.aspx). Habrá que esperar a esa publicación para conocer el plazo.",
+   "urlInscripcion": "https://www.comunidad.madrid/servicios/empleo/oposiciones-administracion-servicios-comunidad-madrid",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261214-2",
+     "fecha": "2026-12-14",
+     "url": "https://www.bocm.es/bocm-20261214-2",
+     "titulo": "Convocatoria proceso selectivo – Anuncio de 2 de diciembre de 2026, por el que se convocan veinticuatro puestos",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Radio Televisión Madrid convoca 24 plazas indefinidas de personal laboral en ocho categorías (redactores, técnicos, presentador, analista-programador y titulado superior). Las bases aún no se han publicado y se anunciarán en las próximas semanas en la web de RTVM, así que el plazo de solicitudes no está abierto.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "Estimación: suelen exigirse pruebas de locución y cámara, con competencia muy alta por la visibilidad del puesto."
+   },
+   "aspirantes": {
+    "estimacion": "500–1.500 (≈500–1.500 por plaza)",
+    "explicacion": "Estimación orientativa; plaza única de presentador en televisión autonómica, con gran interés público."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 86,
+   "puesto": "Responsable de Arquitectura (Analista-Programador)",
+   "cuerpo": "Personal laboral indefinido, categoría de Analista-Programador (Dirección de Operaciones y Tecnología)",
+   "organismo": "RADIO TELEVISIÓN MADRID, S. A. U.",
+   "ambito": "comunidad_madrid",
+   "ambitoNombre": "Comunidad de Madrid",
+   "subgrupo": "LABORAL",
+   "grupoLaboral": null,
+   "personal": "laboral",
+   "sistema": "desconocido",
+   "plazas": 1,
+   "accesible": "dudoso",
+   "motivoAccesible": "El anuncio no indica titulación; si se exige experiencia senior o titulación universitaria, no sería accesible. Hay que revisar las bases.",
+   "titulacion": "No especificada en el anuncio; dependerá de las bases pendientes de publicar.",
+   "requisitos": "Pendiente de las bases. Por las funciones de responsable de arquitectura, es probable que se pidan años de experiencia.",
+   "estado": "consultar",
+   "publicado": "2026-12-14",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "El plazo no está abierto. Las bases se publicarán 'en las próximas semanas' en la web de RTVM (Empleo/Estabilización > Empleo RTVM, https://bolsartvm.telemadrid.es/inicio.aspx). Habrá que esperar a esa publicación para conocer el plazo.",
+   "urlInscripcion": "https://www.comunidad.madrid/servicios/empleo/oposiciones-administracion-servicios-comunidad-madrid",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261214-2",
+     "fecha": "2026-12-14",
+     "url": "https://www.bocm.es/bocm-20261214-2",
+     "titulo": "Convocatoria proceso selectivo – Anuncio de 2 de diciembre de 2026, por el que se convocan veinticuatro puestos",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Radio Televisión Madrid convoca 24 plazas indefinidas de personal laboral en ocho categorías (redactores, técnicos, presentador, analista-programador y titulado superior). Las bases aún no se han publicado y se anunciarán en las próximas semanas en la web de RTVM, así que el plazo de solicitudes no está abierto.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "Estimación: puesto de responsabilidad técnica que probablemente exija experiencia previa acreditada y prueba técnica avanzada."
+   },
+   "aspirantes": {
+    "estimacion": "50–150 (≈50–150 por plaza)",
+    "explicacion": "Estimación orientativa; el perfil de arquitectura reduce el número de candidatos cualificados."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 87,
+   "puesto": "Titulado/a Superior (Dirección Económico-Financiera)",
+   "cuerpo": "Personal laboral indefinido, categoría de Titulado/a Superior (Dirección Económico-Financiera)",
+   "organismo": "RADIO TELEVISIÓN MADRID, S. A. U.",
+   "ambito": "comunidad_madrid",
+   "ambitoNombre": "Comunidad de Madrid",
+   "subgrupo": "LABORAL",
+   "grupoLaboral": null,
+   "personal": "laboral",
+   "sistema": "desconocido",
+   "plazas": 2,
+   "accesible": "dudoso",
+   "motivoAccesible": "La categoría 'Titulado Superior' suele exigir titulación universitaria, lo que la haría no accesible; hay que confirmarlo en las bases.",
+   "titulacion": "No especificada en el anuncio; la categoría 'Titulado Superior' suele exigir titulación universitaria.",
+   "requisitos": "Pendiente de las bases.",
+   "estado": "consultar",
+   "publicado": "2026-12-14",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "El plazo no está abierto. Las bases se publicarán 'en las próximas semanas' en la web de RTVM (Empleo/Estabilización > Empleo RTVM, https://bolsartvm.telemadrid.es/inicio.aspx). Habrá que esperar a esa publicación para conocer el plazo.",
+   "urlInscripcion": "https://www.comunidad.madrid/servicios/empleo/oposiciones-administracion-servicios-comunidad-madrid",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261214-2",
+     "fecha": "2026-12-14",
+     "url": "https://www.bocm.es/bocm-20261214-2",
+     "titulo": "Convocatoria proceso selectivo – Anuncio de 2 de diciembre de 2026, por el que se convocan veinticuatro puestos",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Radio Televisión Madrid convoca 24 plazas indefinidas de personal laboral en ocho categorías (redactores, técnicos, presentador, analista-programador y titulado superior). Las bases aún no se han publicado y se anunciarán en las próximas semanas en la web de RTVM, así que el plazo de solicitudes no está abierto.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Estimación: pruebas de conocimientos económico-financieros y, probablemente, de idiomas o informática; sin bases no se puede afinar."
+   },
+   "aspirantes": {
+    "estimacion": "200–500 (≈100–250 por plaza)",
+    "explicacion": "Estimación orientativa; el perfil económico-financiero suele atraer bastantes candidatos."
+   },
+   "afin": false,
+   "nuevo": true,
    "modo": "ia"
   },
   {
