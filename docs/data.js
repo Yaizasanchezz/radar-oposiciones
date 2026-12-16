@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-15 03:48",
- "hoy": "2026-12-15",
+ "actualizado": "2026-12-16 03:41",
+ "hoy": "2026-12-16",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
