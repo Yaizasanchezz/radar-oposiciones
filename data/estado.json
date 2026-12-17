@@ -1,5 +1,5 @@
 {
- "ejecucion": "2026-12-16T18:37",
+ "ejecucion": "2026-12-17T14:49",
  "fuentes": {
   "BOE": {
    "ok": 1,
@@ -10,7 +10,7 @@
   "BOCM": {
    "ok": 1,
    "errores": 0,
-   "candidatos": 0,
+   "candidatos": 2,
    "avisos": []
   },
   "BOP Toledo": {

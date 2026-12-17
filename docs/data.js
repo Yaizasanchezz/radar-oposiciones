@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-16 18:37",
- "hoy": "2026-12-16",
+ "actualizado": "2026-12-17 14:49",
+ "hoy": "2026-12-17",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -1193,6 +1193,77 @@ window.RADAR = {
    "modo": "ia"
   },
   {
+   "id": 89,
+   "puesto": "Operador de Comunicaciones (Bomberos)",
+   "cuerpo": "Cuerpo de Bomberos de la Comunidad de Madrid, Escala Ejecutiva u Operativa, Especialidad de Comunicaciones, Categoría de Operador",
+   "organismo": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+   "ambito": "comunidad_madrid",
+   "ambitoNombre": "Comunidad de Madrid",
+   "subgrupo": "C1",
+   "grupoLaboral": "Grupo Profesional III",
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 21,
+   "accesible": "si",
+   "motivoAccesible": "Subgrupo C1 en turno libre, con titulación exigida de Bachiller o Técnico, que cubre el perfil de Técnico Superior.",
+   "titulacion": "Bachiller, Técnico o equivalente (Técnico Superior cumple el requisito)",
+   "requisitos": "Permiso de conducir clase B; no padecer las patologías excluyentes del Anexo III (aptitud médica); nacionalidad española o acceso por Decreto 230/2001. De las 21 plazas, 2 están reservadas al cupo de discapacidad igual o superior al 33 %; si no hay aprobados en ese cupo, se acumulan al turno libre.",
+   "estado": "proxima",
+   "publicado": "2026-12-17",
+   "publicadoBOE": null,
+   "inicioPlazo": "2026-12-18",
+   "finPlazo": "2027-01-19",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://www.comunidad.madrid/empleo/oposiciones-administracion-servicios-comunidad-madrid",
+   "tasa": 28.14,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261217-2",
+     "fecha": "2026-12-17",
+     "url": "https://www.bocm.es/bocm-20261217-2",
+     "titulo": "Convocatoria proceso selectivo – Orden 2719/2026, de 1 de diciembre, de la Consejería de Economía, Hacienda y Empleo, por la que se convocan pruebas selectivas para el ingreso, por el sistema general de acceso libre en el Cuerpo de Bomberos de la Comunidad de Madrid, Escala Ejecutiva u Operativa, Especialidad de Comunicaciones, Categoría de Operador, Grupo C, Subgrupo C1",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria de 21 plazas para Operador de Comunicaciones del Cuerpo de Bomberos de la Comunidad de Madrid (C1, acceso libre, funcionariado), con plazo de 20 días hábiles desde hoy. Exige Bachiller o Técnico, por lo que es accesible con un Técnico Superior.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [
+    {
+     "nombre": "Primer ejercicio (test)",
+     "descripcion": "Test de 100 preguntas sobre el programa (Bloque I: 25; Bloque II: 75), con 4 respuestas por pregunta y 1 correcta. Incluye 5 preguntas de reserva. Penaliza el error con un tercio del valor. Tiempo máximo 105 minutos. Eliminatorio: se puntúa de 0 a 30 y hay que llegar a 15."
+    },
+    {
+     "nombre": "Segundo ejercicio, fase 1 (supuesto de comunicaciones de emergencias)",
+     "descripcion": "Escucha tres comunicaciones (de unos 80, 40 y 40 segundos) y las transcribe o resume en Word en primera persona, sin tomar notas en papel. Se puntúa de 0 a 60 y hay que llegar a 30. Se valora la información recogida (60 %), los recursos correctos (15 %), las abreviaturas y códigos (15 %) y la ortografía (10 %). Seguir escribiendo tras el tiempo supone suspenso."
+    },
+    {
+     "nombre": "Segundo ejercicio, fase 2 (ofimática y mecanografía)",
+     "descripcion": "Supuesto práctico de nivel básico en Word y Excel más transcripción de un texto, con un tiempo máximo de 45 minutos. Se puntúa de 0 a 10 y hay que llegar a 5. Ponderación: Word 35 %, Excel 35 %, velocidad de mecanografiado 30 %."
+    },
+    {
+     "nombre": "Tercer ejercicio (reconocimiento médico)",
+     "descripcion": "Reconocimiento médico apto o no apto realizado a los 21 mejores aspirantes tras el segundo ejercicio, según patologías excluyentes del Anexo III."
+    }
+   ],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "El test de 100 preguntas sobre un programa con dos bloques es exigente, y la fase de comunicaciones y la prueba de mecanografía añaden una dificultad práctica. El tercer ejercicio médico es eliminatorio. Hay 21 plazas, lo que implica una competencia alta."
+   },
+   "aspirantes": {
+    "estimacion": "1.500–3.000 (≈ 70–140 por plaza)",
+    "explicacion": "Es una estimación orientativa. No hay datos de ediciones anteriores de esta plaza en el texto. Se basa en ratios habituales de cuerpos C1 de la Comunidad de Madrid con pocas plazas y en requisitos de titulación accesibles."
+   },
+   "afin": true,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
    "id": 66,
    "puesto": "Técnico/a superior de Hacienda (Tesorería)",
    "cuerpo": "Técnico/a superior de Hacienda, adscrito a Tesorería",
@@ -1384,7 +1455,7 @@ window.RADAR = {
    "inicioPlazo": null,
    "finPlazo": null,
    "plazoTexto": "",
-   "aperturaEstimada": "Las bases y la convocatoria de estas plazas aún no se han publicado. Los ayuntamientos suelen publicar las convocatorias de la OEP en los meses siguientes a su aprobación, por lo que el plazo podría abrirse en los próximos meses de 2027.",
+   "aperturaEstimada": "Pendiente de la convocatoria específica de las plazas, que el anuncio no fecha. Las plazas de una OEP suelen convocarse en los meses posteriores a su aprobación, aunque el calendario varía según el ayuntamiento.",
    "urlInscripcion": "https://sede.ayto-ciempozuelos.org/eAdmin/Sede.do",
    "tasa": null,
    "enlaces": [
@@ -1393,6 +1464,14 @@ window.RADAR = {
      "id": "BOCM-20261210-54",
      "fecha": "2026-12-10",
      "url": "https://www.bocm.es/bocm-20261210-54",
+     "titulo": "– Ciempozuelos. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
+    },
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261217-65",
+     "fecha": "2026-12-17",
+     "url": "https://www.bocm.es/bocm-20261217-65",
      "titulo": "– Ciempozuelos. Ofertas de empleo. Oferta empleo público",
      "tipo": "oferta_empleo_publico"
     }
