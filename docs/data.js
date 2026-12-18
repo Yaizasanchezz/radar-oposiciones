@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-17 14:49",
- "hoy": "2026-12-17",
+ "actualizado": "2026-12-18 14:24",
+ "hoy": "2026-12-18",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -1189,7 +1189,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en ratios típicas de plazas de oficios en ayuntamientos. No se conocen ediciones anteriores de esta convocatoria concreta."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1208,7 +1208,7 @@ window.RADAR = {
    "motivoAccesible": "Subgrupo C1 en turno libre, con titulación exigida de Bachiller o Técnico, que cubre el perfil de Técnico Superior.",
    "titulacion": "Bachiller, Técnico o equivalente (Técnico Superior cumple el requisito)",
    "requisitos": "Permiso de conducir clase B; no padecer las patologías excluyentes del Anexo III (aptitud médica); nacionalidad española o acceso por Decreto 230/2001. De las 21 plazas, 2 están reservadas al cupo de discapacidad igual o superior al 33 %; si no hay aprobados en ese cupo, se acumulan al turno libre.",
-   "estado": "proxima",
+   "estado": "abierta",
    "publicado": "2026-12-17",
    "publicadoBOE": null,
    "inicioPlazo": "2026-12-18",
@@ -1762,7 +1762,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en la alta demanda habitual de empleo periodístico en RTVM; no hay datos de ediciones anteriores en el anuncio."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1816,7 +1816,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en la demanda habitual de empleo periodístico en RTVM; no hay datos de ediciones anteriores."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1870,7 +1870,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa; con solo 2 plazas la competencia por plaza suele ser alta."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1924,7 +1924,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa; los puestos técnicos suelen tener menos candidatos que los de redacción."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1978,7 +1978,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa; plaza única con interés audiovisual alto."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -2032,7 +2032,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa; plaza única de presentador en televisión autonómica, con gran interés público."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -2086,7 +2086,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa; el perfil de arquitectura reduce el número de candidatos cualificados."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -2140,7 +2140,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa; el perfil económico-financiero suele atraer bastantes candidatos."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
