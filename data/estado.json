@@ -1,10 +1,10 @@
 {
- "ejecucion": "2026-12-18T14:24",
+ "ejecucion": "2026-12-19T13:47",
  "fuentes": {
   "BOE": {
    "ok": 1,
    "errores": 0,
-   "candidatos": 2,
+   "candidatos": 0,
    "avisos": []
   },
   "BOCM": {
