@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-19 13:47",
- "hoy": "2026-12-19",
+ "actualizado": "2026-12-20 13:59",
+ "hoy": "2026-12-20",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -1260,7 +1260,7 @@ window.RADAR = {
     "explicacion": "Es una estimación orientativa. No hay datos de ediciones anteriores de esta plaza en el texto. Se basa en ratios habituales de cuerpos C1 de la Comunidad de Madrid con pocas plazas y en requisitos de titulación accesibles."
    },
    "afin": true,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
