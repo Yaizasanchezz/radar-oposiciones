@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-20 13:59",
- "hoy": "2026-12-20",
+ "actualizado": "2026-12-21 17:18",
+ "hoy": "2026-12-21",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -1264,6 +1264,81 @@ window.RADAR = {
    "modo": "ia"
   },
   {
+   "id": 90,
+   "puesto": "Auxiliar de Archivos, Bibliotecas y Museos",
+   "cuerpo": "Cuerpo de Técnicos Auxiliares, Escala de Auxiliares de Archivos, Bibliotecas y Museos, de Administración Especial",
+   "organismo": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+   "ambito": "comunidad_madrid",
+   "ambitoNombre": "Comunidad de Madrid",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "desconocido",
+   "plazas": 29,
+   "accesible": "dudoso",
+   "motivoAccesible": "El anuncio no indica la titulación exigida para el C1; hay que comprobarla en las bases de la Orden 2534/2026 antes de solicitar.",
+   "titulacion": "No indicada en este anuncio; figura en la Orden 2534/2026 (no incluida en el texto).",
+   "requisitos": "",
+   "estado": "proxima",
+   "publicado": "2026-12-21",
+   "publicadoBOE": null,
+   "inicioPlazo": "2026-12-22",
+   "finPlazo": "2027-01-21",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://www.comunidad.madrid/empleo/tecnicos-auxiliares-archivos-bibliotecas-museos-c1-2026",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261221-1",
+     "fecha": "2026-12-21",
+     "url": "https://www.bocm.es/bocm-20261221-1",
+     "titulo": "Convocatoria proceso selectivo – Orden 2753/2026, de 2 de diciembre, de la Consejería de Economía, Hacienda y Empleo, por la que se modifica la Orden 2534/2026, de 12 de noviembre, de la Consejería de Economía, Hacienda y Empleo, por la que se convocan pruebas selectivas para el ingreso, por el sistema general de acceso libre y por promoción interna, en el Cuerpo de Técnicos Auxiliares, Escala de Auxiliares de Archivos, Bibliotecas y Museos, de Administración Especial, Grupo C, Subgrupo C1, de la Comunidad de Madrid",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "La Comunidad de Madrid modifica los cuatro primeros temas del programa de la convocatoria de Auxiliares de Archivos, Bibliotecas y Museos (C1, 29 plazas libres y 4 de promoción interna) y abre un nuevo plazo de 20 días hábiles desde el día siguiente a esta publicación, que terminaría aproximadamente el 21 de enero de 2027, para presentar la solicitud telemática.",
+   "temario": {
+    "disponible": true,
+    "num_temas": null,
+    "bloques": [
+     {
+      "nombre": "Tema 1 (modificado): normativa archivística",
+      "num_temas": 1,
+      "resumen": "Normativa estatal de Archivos y Patrimonio Documental, Ley 6/2023 de Archivos y Documentos de la Comunidad de Madrid y Decreto 48/2026 (Reglamento del Sistema de Archivos)."
+     },
+     {
+      "nombre": "Tema 2 (modificado): el archivo y el sistema archivístico",
+      "num_temas": 1,
+      "resumen": "Concepto, evolución histórica, tipología de archivos y Sistema Español de Archivos; Archivo Regional, Archivo Histórico Provincial y Archivo Judicial Territorial de Madrid."
+     },
+     {
+      "nombre": "Tema 3 (modificado): Sistema de Archivos de la Comunidad de Madrid",
+      "num_temas": 1,
+      "resumen": "Subsistemas de Archivos de la Administración autonómica y de Justicia, y órganos colegiados como el Consejo de Archivos y la Comisión de Acceso y Valoración de Documentos."
+     },
+     {
+      "nombre": "Tema 4 (modificado): el documento y el documento electrónico",
+      "num_temas": 1,
+      "resumen": "Concepto y valores del documento de archivo, ciclo vital, documentos electrónicos, metadatos (e-EMGDE) y principio de procedencia."
+     }
+    ]
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Los temas modificados son extensos y muy normativos (normativa autonómica reciente y terminología archivística), y el número total de temas no se indica en este anuncio."
+   },
+   "aspirantes": {
+    "estimacion": "300–800 (≈ 10–25 por plaza)",
+    "explicacion": "Estimación orientativa, no basada en ediciones anteriores conocidas. Un C1 autonómico con 33 plazas y requisitos de titulación moderados suele atraer un número alto de solicitudes."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
    "id": 66,
    "puesto": "Técnico/a superior de Hacienda (Tesorería)",
    "cuerpo": "Técnico/a superior de Hacienda, adscrito a Tesorería",
@@ -1377,6 +1452,276 @@ window.RADAR = {
    },
    "afin": false,
    "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 91,
+   "puesto": "Policía",
+   "cuerpo": "Policía Local (Administración Especial)",
+   "organismo": "Ayuntamiento de Pinto",
+   "ambito": "ayuntamiento_pinto",
+   "ambitoNombre": "Ayto. Pinto",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "desconocido",
+   "plazas": 6,
+   "accesible": "dudoso",
+   "motivoAccesible": "Subgrupo C1 con turno libre, pero el anuncio no indica la titulación exigida; hay que confirmarla en las bases.",
+   "titulacion": "No consta en la oferta; se fijará en las bases.",
+   "requisitos": "No consta en la oferta; los requisitos físicos y médicos suelen figurar en las bases.",
+   "estado": "prevista",
+   "publicado": "2026-12-21",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "Esta es una oferta de empleo, no una convocatoria: las bases y el plazo de cada plaza se publicarán después. Suele pasar entre unos meses y un año hasta que se abren las convocatorias.",
+   "urlInscripcion": "https://www.ayto-pinto.es/",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261221-61",
+     "fecha": "2026-12-21",
+     "url": "https://www.bocm.es/bocm-20261221-61",
+     "titulo": "– Pinto. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
+    }
+   ],
+   "resumen": "Oferta de empleo público 2026 del Ayuntamiento de Pinto con 6 plazas de Policía (C1) por acceso libre, 1 de Oficial de Policía (C1) por promoción interna y 7 plazas laborales de nivel C2 y similares. Se omiten las plazas de A1/A2 y de grupos 1 y 2 laborales, que exigen título universitario. No hay plazo abierto: las convocatorias concretas se publicarán después.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "Estimación: las plazas de Policía Local suelen tener pruebas físicas, psicotécnicas, médicas y un temario amplio, con alta competencia."
+   },
+   "aspirantes": {
+    "estimacion": "200–400 (≈ 35–65 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios habituales de Policía Local en municipios de la zona sur de Madrid; no se basa en ediciones anteriores de Pinto."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 92,
+   "puesto": "Auxiliar de Mantenimiento Informático",
+   "cuerpo": "Personal laboral",
+   "organismo": "Ayuntamiento de Pinto",
+   "ambito": "ayuntamiento_pinto",
+   "ambitoNombre": "Ayto. Pinto",
+   "subgrupo": "LABORAL",
+   "grupoLaboral": "Grupo profesional 3 / grupo de cotización 5 (la equivalencia con C1 no figura en el anuncio)",
+   "personal": "laboral",
+   "sistema": "desconocido",
+   "plazas": 1,
+   "accesible": "dudoso",
+   "motivoAccesible": "Grupo profesional 3 con turno libre; podría exigir un título de FP concreto que no se puede confirmar con esta oferta.",
+   "titulacion": "No consta en la oferta.",
+   "requisitos": "No consta en la oferta.",
+   "estado": "prevista",
+   "publicado": "2026-12-21",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "Esta es una oferta de empleo, no una convocatoria: las bases y el plazo de cada plaza se publicarán después. Suele pasar entre unos meses y un año hasta que se abren las convocatorias.",
+   "urlInscripcion": "https://www.ayto-pinto.es/",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261221-61",
+     "fecha": "2026-12-21",
+     "url": "https://www.bocm.es/bocm-20261221-61",
+     "titulo": "– Pinto. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
+    }
+   ],
+   "resumen": "Oferta de empleo público 2026 del Ayuntamiento de Pinto con 6 plazas de Policía (C1) por acceso libre, 1 de Oficial de Policía (C1) por promoción interna y 7 plazas laborales de nivel C2 y similares. Se omiten las plazas de A1/A2 y de grupos 1 y 2 laborales, que exigen título universitario. No hay plazo abierto: las convocatorias concretas se publicarán después.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Plaza única de informática; el nivel dependerá de las pruebas técnicas que se publiquen en las bases."
+   },
+   "aspirantes": {
+    "estimacion": "30–80 (≈ 30–80 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicos de plazas laborales municipales; no se basa en ediciones anteriores."
+   },
+   "afin": true,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 93,
+   "puesto": "Auxiliar de Biblioteca",
+   "cuerpo": "Personal laboral",
+   "organismo": "Ayuntamiento de Pinto",
+   "ambito": "ayuntamiento_pinto",
+   "ambitoNombre": "Ayto. Pinto",
+   "subgrupo": "LABORAL",
+   "grupoLaboral": "Grupo profesional 4 / grupo de cotización 7",
+   "personal": "laboral",
+   "sistema": "desconocido",
+   "plazas": 1,
+   "accesible": "si",
+   "motivoAccesible": "Turno libre en un grupo de nivel auxiliar; normalmente se exige ESO o equivalente, compatible con su titulación. Confirmar en las bases.",
+   "titulacion": "No consta en la oferta.",
+   "requisitos": "No consta en la oferta.",
+   "estado": "prevista",
+   "publicado": "2026-12-21",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "Esta es una oferta de empleo, no una convocatoria: las bases y el plazo de cada plaza se publicarán después. Suele pasar entre unos meses y un año hasta que se abren las convocatorias.",
+   "urlInscripcion": "https://www.ayto-pinto.es/",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261221-61",
+     "fecha": "2026-12-21",
+     "url": "https://www.bocm.es/bocm-20261221-61",
+     "titulo": "– Pinto. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
+    }
+   ],
+   "resumen": "Oferta de empleo público 2026 del Ayuntamiento de Pinto con 6 plazas de Policía (C1) por acceso libre, 1 de Oficial de Policía (C1) por promoción interna y 7 plazas laborales de nivel C2 y similares. Se omiten las plazas de A1/A2 y de grupos 1 y 2 laborales, que exigen título universitario. No hay plazo abierto: las convocatorias concretas se publicarán después.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 2,
+    "explicacion": "Plaza de nivel auxiliar; las pruebas suelen ser test y ejercicio práctico."
+   },
+   "aspirantes": {
+    "estimacion": "40–100 (≈ 40–100 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicos de plazas laborales auxiliares; no se basa en ediciones anteriores."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 94,
+   "puesto": "Conserje",
+   "cuerpo": "Personal laboral",
+   "organismo": "Ayuntamiento de Pinto",
+   "ambito": "ayuntamiento_pinto",
+   "ambitoNombre": "Ayto. Pinto",
+   "subgrupo": "LABORAL",
+   "grupoLaboral": "Grupo profesional 5 / grupo de cotización 6",
+   "personal": "laboral",
+   "sistema": "desconocido",
+   "plazas": 2,
+   "accesible": "si",
+   "motivoAccesible": "Turno libre en un grupo de nivel básico; normalmente se exige ESO o ninguna titulación. Confirmar en las bases.",
+   "titulacion": "No consta en la oferta.",
+   "requisitos": "No consta en la oferta.",
+   "estado": "prevista",
+   "publicado": "2026-12-21",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "Esta es una oferta de empleo, no una convocatoria: las bases y el plazo de cada plaza se publicarán después. Suele pasar entre unos meses y un año hasta que se abren las convocatorias.",
+   "urlInscripcion": "https://www.ayto-pinto.es/",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261221-61",
+     "fecha": "2026-12-21",
+     "url": "https://www.bocm.es/bocm-20261221-61",
+     "titulo": "– Pinto. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
+    }
+   ],
+   "resumen": "Oferta de empleo público 2026 del Ayuntamiento de Pinto con 6 plazas de Policía (C1) por acceso libre, 1 de Oficial de Policía (C1) por promoción interna y 7 plazas laborales de nivel C2 y similares. Se omiten las plazas de A1/A2 y de grupos 1 y 2 laborales, que exigen título universitario. No hay plazo abierto: las convocatorias concretas se publicarán después.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 1,
+    "explicacion": "Plazas de nivel básico, con pruebas sencillas según lo habitual en este tipo de puesto."
+   },
+   "aspirantes": {
+    "estimacion": "60–150 (≈ 30–75 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicos de plazas laborales de nivel básico; no se basa en ediciones anteriores."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 95,
+   "puesto": "Auxiliar Administrativo/a",
+   "cuerpo": "Personal laboral",
+   "organismo": "Ayuntamiento de Pinto",
+   "ambito": "ayuntamiento_pinto",
+   "ambitoNombre": "Ayto. Pinto",
+   "subgrupo": "LABORAL",
+   "grupoLaboral": "Grupo profesional 4 / grupo de cotización 7",
+   "personal": "laboral",
+   "sistema": "desconocido",
+   "plazas": 2,
+   "accesible": "si",
+   "motivoAccesible": "Turno libre en un grupo de nivel auxiliar; normalmente se exige ESO o equivalente, compatible con su titulación. Confirmar en las bases.",
+   "titulacion": "No consta en la oferta.",
+   "requisitos": "No consta en la oferta.",
+   "estado": "prevista",
+   "publicado": "2026-12-21",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "Esta es una oferta de empleo, no una convocatoria: las bases y el plazo de cada plaza se publicarán después. Suele pasar entre unos meses y un año hasta que se abren las convocatorias.",
+   "urlInscripcion": "https://www.ayto-pinto.es/",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261221-61",
+     "fecha": "2026-12-21",
+     "url": "https://www.bocm.es/bocm-20261221-61",
+     "titulo": "– Pinto. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
+    }
+   ],
+   "resumen": "Oferta de empleo público 2026 del Ayuntamiento de Pinto con 6 plazas de Policía (C1) por acceso libre, 1 de Oficial de Policía (C1) por promoción interna y 7 plazas laborales de nivel C2 y similares. Se omiten las plazas de A1/A2 y de grupos 1 y 2 laborales, que exigen título universitario. No hay plazo abierto: las convocatorias concretas se publicarán después.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 2,
+    "explicacion": "Plazas de nivel auxiliar; las pruebas suelen ser test de temario y ejercicio práctico de ofimática."
+   },
+   "aspirantes": {
+    "estimacion": "100–250 (≈ 50–125 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicos de plazas administrativas municipales; no se basa en ediciones anteriores."
+   },
+   "afin": false,
+   "nuevo": true,
    "modo": "ia"
   },
   {
@@ -4630,7 +4975,7 @@ window.RADAR = {
    "personal": "laboral",
    "sistema": "oposicion",
    "plazas": 2,
-   "accesible": "dudoso",
+   "accesible": "si",
    "motivoAccesible": "El anuncio no indica la titulación exigida ni la equivalencia del grupo profesional 10; hay que consultar las bases para confirmar si es accesible con un Técnico Superior.",
    "titulacion": "No indicada en este anuncio; se menciona 'titulación de acceso' como requisito de admisión",
    "requisitos": "Documento de identidad, justificante de pago o exención de tasa y, en su caso, justificante de demandante de empleo. El resto de requisitos figura en las bases, que no se publican en este anuncio.",
@@ -4640,7 +4985,7 @@ window.RADAR = {
    "inicioPlazo": null,
    "finPlazo": null,
    "plazoTexto": "",
-   "aperturaEstimada": null,
+   "aperturaEstimada": "Esta es una oferta de empleo, no una convocatoria: las bases y el plazo de cada plaza se publicarán después. Suele pasar entre unos meses y un año hasta que se abren las convocatorias.",
    "urlInscripcion": "https://www.ayto-pinto.es/",
    "tasa": null,
    "enlaces": [
@@ -4651,6 +4996,14 @@ window.RADAR = {
      "url": "https://www.bocm.es/bocm-20261015-70",
      "titulo": "– Pinto. Ofertas de empleo. Proceso selectivo",
      "tipo": "otro"
+    },
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261221-61",
+     "fecha": "2026-12-21",
+     "url": "https://www.bocm.es/bocm-20261221-61",
+     "titulo": "– Pinto. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
     }
    ],
    "resumen": "Lista definitiva de admitidos (56) y excluidos (5) de la oposición libre para dos plazas de Operario/a de deportes (personal laboral, grupo profesional 10) del Ayuntamiento de Pinto, OEP 2024, además de la designación del tribunal calificador. El plazo de solicitudes ya ha cerrado, así que no es una convocatoria abierta.",

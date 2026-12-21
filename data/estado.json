@@ -1,14 +1,26 @@
 {
- "ejecucion": "2026-12-20T13:59",
+ "ejecucion": "2026-12-21T17:18",
  "fuentes": {
+  "BOE": {
+   "ok": 1,
+   "errores": 0,
+   "candidatos": 4,
+   "avisos": []
+  },
+  "BOCM": {
+   "ok": 1,
+   "errores": 0,
+   "candidatos": 2,
+   "avisos": []
+  },
   "BOP Toledo": {
    "ok": 0,
-   "errores": 2,
+   "errores": 1,
    "candidatos": 0,
    "avisos": [
-    "No se pudo descargar https://bop.diputoledo.es/webEbop/ebopResumen.jsp?publication_date=17/12/2026&publication_date_to=17/12/2026",
-    "No se pudo descargar https://bop.diputoledo.es/webEbop/ebopResumen.jsp?publication_date=18/12/2026&publication_date_to=18/12/2026"
-   ]
+    "robots.txt no permite leerlo"
+   ],
+   "robots": true
   },
   "JCCM": {
    "ok": 1,
