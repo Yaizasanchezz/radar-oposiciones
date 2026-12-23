@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-22 15:39",
- "hoy": "2026-12-22",
+ "actualizado": "2026-12-23 15:23",
+ "hoy": "2026-12-23",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -1249,6 +1249,85 @@ window.RADAR = {
    "aspirantes": {
     "estimacion": "300–800 (≈ 10–25 por plaza)",
     "explicacion": "Estimación orientativa, no basada en ediciones anteriores conocidas. Un C1 autonómico con 33 plazas y requisitos de titulación moderados suele atraer un número alto de solicitudes."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 96,
+   "puesto": "Agente de la Hacienda Pública (acceso libre)",
+   "cuerpo": "Cuerpo General Administrativo de la Administración del Estado, especialidad de Agentes de la Hacienda Pública (código 1135H)",
+   "organismo": "MINISTERIO DE HACIENDA",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 1065,
+   "accesible": "si",
+   "motivoAccesible": "Subgrupo C1 con turno libre y titulación de Bachiller o Técnico, que cumple su Técnico Superior.",
+   "titulacion": "Bachiller o Técnico (o título equivalente); acepta Técnico Superior",
+   "requisitos": "Nacionalidad española, capacidad funcional, no estar separado del servicio público ni inhabilitado. De las 1.065 plazas, 144 reservadas a personas con discapacidad igual o superior al 33 %.",
+   "estado": "proxima",
+   "publicado": "2026-12-23",
+   "publicadoBOE": "2026-12-23",
+   "inicioPlazo": "2026-12-24",
+   "finPlazo": "2027-01-25",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://sede.agenciatributaria.gob.es/Sede/procedimientoini/B201.shtml",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-26950",
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26950",
+     "titulo": "Resolución de 3 de diciembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convocan procesos selectivos para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo General Administrativo de la Administración del Estado, especialidad de Agentes de la Hacienda Pública.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria de la AEAT para ingreso en el Cuerpo General Administrativo del Estado (especialidad Agentes de la Hacienda Pública) por acceso libre (1.065 plazas) y promoción interna (500 plazas). Plazo de 20 días hábiles desde el día siguiente a la publicación en el BOE, con inscripción telemática obligatoria.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 27,
+    "bloques": [
+     {
+      "nombre": "Materias comunes: Organización del Estado y AGE",
+      "num_temas": 7,
+      "resumen": "Constitución, Cortes y poder judicial, Gobierno y Administración, organización territorial y UE, administración electrónica y protección de datos, igualdad y discapacidad, régimen del empleado público."
+     },
+     {
+      "nombre": "Derecho Administrativo General",
+      "num_temas": 5,
+      "resumen": "Fuentes del Derecho, actos administrativos, procedimiento administrativo común, fases del procedimiento y recursos administrativos."
+     },
+     {
+      "nombre": "Materias específicas: Hacienda Pública y Derecho Tributario",
+      "num_temas": 20,
+      "resumen": "AEAT, Derecho Tributario general, procedimientos de gestión, inspección, recaudación y sanciones tributarias, IRPF, Impuesto sobre Sociedades, IVA y aduanas."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Primer ejercicio",
+     "descripcion": "Cuestionario de 80 preguntas con cuatro respuestas alternativas (una correcta) sobre el programa. Tiempo máximo de 1 hora y 30 minutos. Penalización: cada error descuenta un cuarto del valor de un acierto. Calificación de 0 a 10, mínimo 5 para superar. Eliminatorio."
+    },
+    {
+     "nombre": "Segundo ejercicio",
+     "descripcion": "Diez supuestos prácticos con respuesta breve y razonada sobre materias específicas. Tiempo máximo de 2 horas y 30 minutos. Calificación de 0 a 30, mínimo 15 para superar. Eliminatorio."
+    }
+   ],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "Programa amplio (27 temas, muchos de tributario y de impuestos complejos), cuestionario de 80 preguntas con penalización y supuestos prácticos de cálculo tributario."
+   },
+   "aspirantes": {
+    "estimacion": "Rango orientativo de 25.000–40.000 (≈ 25–35 por plaza)",
+    "explicacion": "Estimación aproximada basada en la alta demanda de plazas de la AEAT y el número de plazas convocadas; no hay datos de ediciones anteriores en el anuncio. Es solo una estimación."
    },
    "afin": false,
    "nuevo": true,
