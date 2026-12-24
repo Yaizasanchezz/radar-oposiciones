@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-23 15:23",
- "hoy": "2026-12-23",
+ "actualizado": "2026-12-24 15:25",
+ "hoy": "2026-12-24",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -73,246 +73,6 @@ window.RADAR = {
   }
  ],
  "oposiciones": [
-  {
-   "id": 56,
-   "puesto": "Auxiliar de Archivos (acceso libre)",
-   "cuerpo": "Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, sección Archivos (código 5431L)",
-   "organismo": "MINISTERIO DE CULTURA",
-   "ambito": "estatal",
-   "ambitoNombre": "Estado (AGE)",
-   "subgrupo": "C2",
-   "grupoLaboral": null,
-   "personal": "funcionario",
-   "sistema": "oposicion",
-   "plazas": 30,
-   "accesible": "si",
-   "motivoAccesible": "Turno libre con titulación de Bachiller o Técnico, que tu Técnico Superior cumple. El subgrupo C2 se infiere de los requisitos de promoción interna del propio texto, ya que el anuncio no lo indica expresamente.",
-   "titulacion": "Título de Bachiller o Técnico (o estar en condiciones de obtenerlo a la fecha de fin de plazo)",
-   "requisitos": "Nacionalidad española o de otro Estado con los requisitos de la base 3.2; capacidad funcional; tener 16 años cumplidos y no superar la edad de jubilación; no estar inhabilitado; se puede optar por el cupo de discapacidad (33% o más) solo si se concurre únicamente por él.",
-   "estado": "abierta",
-   "publicado": "2026-11-23",
-   "publicadoBOE": "2026-11-23",
-   "inicioPlazo": "2026-11-24",
-   "finPlazo": "2026-12-23",
-   "plazoTexto": "20 días hábiles",
-   "aperturaEstimada": null,
-   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
-   "tasa": 15.57,
-   "enlaces": [
-    {
-     "fuente": "BOE",
-     "id": "BOE-A-2026-24535",
-     "fecha": "2026-11-23",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24535",
-     "titulo": "Resolución de 17 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado.",
-     "tipo": "convocatoria"
-    }
-   ],
-   "resumen": "Convocatoria del Ministerio de Cultura para 86 plazas de acceso libre (79 generales y 7 de discapacidad) en la Escala Auxiliar de Archivos, Bibliotecas y Museos de OOAA, en las secciones Archivos, Bibliotecas y Museos, con plazo de 20 días hábiles desde el día siguiente a la publicación en el BOE. La promoción interna y el cambio de régimen jurídico no son accesibles para tu perfil.",
-   "temario": {
-    "disponible": true,
-    "num_temas": 45,
-    "bloques": [
-     {
-      "nombre": "Bloque I. Legislación",
-      "num_temas": 11,
-      "resumen": "Constitución, organización del Estado, Administración General del Estado, procedimiento administrativo, EBEP, igualdad, transparencia y normativa de archivos (Ley 16/1985 y RD 1708/2011)."
-     },
-     {
-      "nombre": "Bloque II. Historia cultural",
-      "num_temas": 7,
-      "resumen": "Cultura y sociedad de la Edad Media, Renacimiento, Barroco, Ilustración, siglo XIX y siglo XX en España."
-     },
-     {
-      "nombre": "Bloque III. Específico de Archivos",
-      "num_temas": 27,
-      "resumen": "Archivística (ciclo vital, clasificación, valoración, descripción, CNEDA y PARES), conservación y digitalización, instalaciones y archivos históricos y del Estado."
-     },
-     {
-      "nombre": "Bloque IV. Parte práctica",
-      "num_temas": null,
-      "resumen": "Ordenación y conservación de fondos, atención a investigadores y apoyo a procesos técnicos (se evalúa en la segunda parte del ejercicio)."
-     }
-    ]
-   },
-   "ejercicios": [
-    {
-     "nombre": "Ejercicio único (oposición)",
-     "descripcion": "Eliminatorio. Primera parte: test de 100 preguntas con 4 respuestas (más 10 de reserva) sobre bloques I-III, valorado de 0 a 50 con mínimo 25; penaliza 1/3 del valor de cada error. Segunda parte: dos supuestos prácticos de 15 preguntas cada uno (30 en total, con 5 de reserva) sobre el bloque IV, valorada de 0 a 50 con mínimo 25. Tiempo máximo conjunto: 150 minutos."
-    }
-   ],
-   "dificultad": {
-    "nivel": 4,
-    "explicacion": "Son 45 temas más un bloque práctico, 100 + 30 preguntas tipo test con penalización de error en 150 minutos, y un examen eliminatorio en dos partes con mínimos de 25 puntos en cada una."
-   },
-   "aspirantes": {
-    "estimacion": "1.500–3.000 (≈ 50–100 por plaza)",
-    "explicacion": "Estimación orientativa basada en ratios habituales de escalas auxiliares estatales con temario extenso. No se dispone de datos de ediciones anteriores de esta escala."
-   },
-   "afin": false,
-   "nuevo": false,
-   "modo": "ia"
-  },
-  {
-   "id": 57,
-   "puesto": "Auxiliar de Bibliotecas (acceso libre)",
-   "cuerpo": "Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, sección Bibliotecas (código 5431J)",
-   "organismo": "MINISTERIO DE CULTURA",
-   "ambito": "estatal",
-   "ambitoNombre": "Estado (AGE)",
-   "subgrupo": "C2",
-   "grupoLaboral": null,
-   "personal": "funcionario",
-   "sistema": "oposicion",
-   "plazas": 39,
-   "accesible": "si",
-   "motivoAccesible": "Turno libre con titulación de Bachiller o Técnico, que tu Técnico Superior cumple. El subgrupo C2 se infiere de los requisitos de promoción interna del propio texto, ya que el anuncio no lo indica expresamente.",
-   "titulacion": "Título de Bachiller o Técnico (o estar en condiciones de obtenerlo a la fecha de fin de plazo)",
-   "requisitos": "Nacionalidad española o de otro Estado con los requisitos de la base 3.2; capacidad funcional; tener 16 años cumplidos y no superar la edad de jubilación; no estar inhabilitado; se puede optar por el cupo de discapacidad (33% o más) solo si se concurre únicamente por él.",
-   "estado": "abierta",
-   "publicado": "2026-11-23",
-   "publicadoBOE": "2026-11-23",
-   "inicioPlazo": "2026-11-24",
-   "finPlazo": "2026-12-23",
-   "plazoTexto": "20 días hábiles",
-   "aperturaEstimada": null,
-   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
-   "tasa": 15.57,
-   "enlaces": [
-    {
-     "fuente": "BOE",
-     "id": "BOE-A-2026-24535",
-     "fecha": "2026-11-23",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24535",
-     "titulo": "Resolución de 17 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado.",
-     "tipo": "convocatoria"
-    }
-   ],
-   "resumen": "Convocatoria del Ministerio de Cultura para 86 plazas de acceso libre (79 generales y 7 de discapacidad) en la Escala Auxiliar de Archivos, Bibliotecas y Museos de OOAA, en las secciones Archivos, Bibliotecas y Museos, con plazo de 20 días hábiles desde el día siguiente a la publicación en el BOE. La promoción interna y el cambio de régimen jurídico no son accesibles para tu perfil.",
-   "temario": {
-    "disponible": true,
-    "num_temas": 45,
-    "bloques": [
-     {
-      "nombre": "Bloque I. Legislación",
-      "num_temas": 11,
-      "resumen": "Constitución, organización del Estado, Administración General del Estado, procedimiento administrativo, EBEP, igualdad, transparencia y legislación bibliotecaria (Ley 10/2007 y Ley 1/2015 de la BNE)."
-     },
-     {
-      "nombre": "Bloque II. Historia cultural",
-      "num_temas": 4,
-      "resumen": "La imprenta y los incunables, el libro y las bibliotecas en los siglos XVI a XX, y la industria editorial actual."
-     },
-     {
-      "nombre": "Bloque III. Específico de Bibliotecas",
-      "num_temas": 30,
-      "resumen": "Tipos de bibliotecas, proceso técnico (catalogación, MARC 21, ISBN, CDU), servicios al lector, préstamo, sistemas integrados, catálogos colectivos y bibliotecas digitales."
-     },
-     {
-      "nombre": "Bloque IV. Parte práctica",
-      "num_temas": null,
-      "resumen": "Ordenación y conservación de fondos, atención a investigadores y usuarios, y apoyo a procesos técnicos (se evalúa en la segunda parte del ejercicio)."
-     }
-    ]
-   },
-   "ejercicios": [
-    {
-     "nombre": "Ejercicio único (oposición)",
-     "descripcion": "Eliminatorio. Primera parte: test de 100 preguntas con 4 respuestas (más 10 de reserva) sobre bloques I-III, valorado de 0 a 50 con mínimo 25; penaliza 1/3 del valor de cada error. Segunda parte: dos supuestos prácticos de 15 preguntas cada uno (30 en total, con 5 de reserva) sobre el bloque IV, valorada de 0 a 50 con mínimo 25. Tiempo máximo conjunto: 150 minutos."
-    }
-   ],
-   "dificultad": {
-    "nivel": 4,
-    "explicacion": "Son 45 temas más un bloque práctico, 100 + 30 preguntas tipo test con penalización de error en 150 minutos, y un examen eliminatorio en dos partes con mínimos de 25 puntos en cada una."
-   },
-   "aspirantes": {
-    "estimacion": "2.000–4.000 (≈ 50–100 por plaza)",
-    "explicacion": "Estimación orientativa. Es la sección con más plazas y puede atraer más aspirantes. No se dispone de datos de ediciones anteriores de esta escala."
-   },
-   "afin": false,
-   "nuevo": false,
-   "modo": "ia"
-  },
-  {
-   "id": 58,
-   "puesto": "Auxiliar de Museos (acceso libre)",
-   "cuerpo": "Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, sección Museos (código 5431M)",
-   "organismo": "MINISTERIO DE CULTURA",
-   "ambito": "estatal",
-   "ambitoNombre": "Estado (AGE)",
-   "subgrupo": "C2",
-   "grupoLaboral": null,
-   "personal": "funcionario",
-   "sistema": "oposicion",
-   "plazas": 17,
-   "accesible": "si",
-   "motivoAccesible": "Turno libre con titulación de Bachiller o Técnico, que tu Técnico Superior cumple. El subgrupo C2 se infiere de los requisitos de promoción interna del propio texto, ya que el anuncio no lo indica expresamente.",
-   "titulacion": "Título de Bachiller o Técnico (o estar en condiciones de obtenerlo a la fecha de fin de plazo)",
-   "requisitos": "Nacionalidad española o de otro Estado con los requisitos de la base 3.2; capacidad funcional; tener 16 años cumplidos y no superar la edad de jubilación; no estar inhabilitado; se puede optar por el cupo de discapacidad (33% o más) solo si se concurre únicamente por él.",
-   "estado": "abierta",
-   "publicado": "2026-11-23",
-   "publicadoBOE": "2026-11-23",
-   "inicioPlazo": "2026-11-24",
-   "finPlazo": "2026-12-23",
-   "plazoTexto": "20 días hábiles",
-   "aperturaEstimada": null,
-   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
-   "tasa": 15.57,
-   "enlaces": [
-    {
-     "fuente": "BOE",
-     "id": "BOE-A-2026-24535",
-     "fecha": "2026-11-23",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24535",
-     "titulo": "Resolución de 17 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado.",
-     "tipo": "convocatoria"
-    }
-   ],
-   "resumen": "Convocatoria del Ministerio de Cultura para 86 plazas de acceso libre (79 generales y 7 de discapacidad) en la Escala Auxiliar de Archivos, Bibliotecas y Museos de OOAA, en las secciones Archivos, Bibliotecas y Museos, con plazo de 20 días hábiles desde el día siguiente a la publicación en el BOE. La promoción interna y el cambio de régimen jurídico no son accesibles para tu perfil.",
-   "temario": {
-    "disponible": true,
-    "num_temas": 45,
-    "bloques": [
-     {
-      "nombre": "Bloque I. Legislación",
-      "num_temas": 11,
-      "resumen": "Constitución, organización del Estado, Administración General del Estado, procedimiento administrativo, EBEP, igualdad, transparencia y normativa de museos (Patrimonio Histórico y Reglamento de Museos de Titularidad Estatal)."
-     },
-     {
-      "nombre": "Bloque II. Historia cultural",
-      "num_temas": 10,
-      "resumen": "Culturas prerromanas, Hispania romana, arte islámico, románico, gótico, Renacimiento, siglo XVII, Ilustración, siglo XIX y vanguardias del siglo XX."
-     },
-     {
-      "nombre": "Bloque III. Específico de Museos",
-      "num_temas": 24,
-      "resumen": "Historia y colecciones de los grandes museos estatales (Prado, Reina Sofía, Sorolla, Arqueológico Nacional, Altamira), concepto de museo, fondos, conservación preventiva, DOMUS y discurso expositivo."
-     },
-     {
-      "nombre": "Bloque IV. Parte práctica",
-      "num_temas": null,
-      "resumen": "Adaptación de la documentación a DOMUS, movimiento y control de fondos, y control de la instalación expositiva (se evalúa en la segunda parte del ejercicio)."
-     }
-    ]
-   },
-   "ejercicios": [
-    {
-     "nombre": "Ejercicio único (oposición)",
-     "descripcion": "Eliminatorio. Primera parte: test de 100 preguntas con 4 respuestas (más 10 de reserva) sobre bloques I-III, valorado de 0 a 50 con mínimo 25; penaliza 1/3 del valor de cada error. Segunda parte: dos supuestos prácticos de 15 preguntas cada uno (30 en total, con 5 de reserva) sobre el bloque IV, valorada de 0 a 50 con mínimo 25. Tiempo máximo conjunto: 150 minutos."
-    }
-   ],
-   "dificultad": {
-    "nivel": 4,
-    "explicacion": "Son 45 temas más un bloque práctico, 100 + 30 preguntas tipo test con penalización de error en 150 minutos, y un examen eliminatorio en dos partes con mínimos de 25 puntos en cada una."
-   },
-   "aspirantes": {
-    "estimacion": "700–1.500 (≈ 40–90 por plaza)",
-    "explicacion": "Estimación orientativa. Al haber menos plazas que en Archivos o Bibliotecas, el número de aspirantes absolutos suele ser menor. No se dispone de datos de ediciones anteriores de esta escala."
-   },
-   "afin": false,
-   "nuevo": false,
-   "modo": "ia"
-  },
   {
    "id": 60,
    "puesto": "Cuerpo General Auxiliar de la Administración del Estado (ingreso libre)",
@@ -1251,7 +1011,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa, no basada en ediciones anteriores conocidas. Un C1 autonómico con 33 plazas y requisitos de titulación moderados suele atraer un número alto de solicitudes."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1270,7 +1030,7 @@ window.RADAR = {
    "motivoAccesible": "Subgrupo C1 con turno libre y titulación de Bachiller o Técnico, que cumple su Técnico Superior.",
    "titulacion": "Bachiller o Técnico (o título equivalente); acepta Técnico Superior",
    "requisitos": "Nacionalidad española, capacidad funcional, no estar separado del servicio público ni inhabilitado. De las 1.065 plazas, 144 reservadas a personas con discapacidad igual o superior al 33 %.",
-   "estado": "proxima",
+   "estado": "abierta",
    "publicado": "2026-12-23",
    "publicadoBOE": "2026-12-23",
    "inicioPlazo": "2026-12-24",
@@ -1328,6 +1088,101 @@ window.RADAR = {
    "aspirantes": {
     "estimacion": "Rango orientativo de 25.000–40.000 (≈ 25–35 por plaza)",
     "explicacion": "Estimación aproximada basada en la alta demanda de plazas de la AEAT y el número de plazas convocadas; no hay datos de ediciones anteriores en el anuncio. Es solo una estimación."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 97,
+   "puesto": "Administrativo de la Administración de la Seguridad Social (acceso libre)",
+   "cuerpo": "Cuerpo Administrativo de la Administración de la Seguridad Social (código 1616)",
+   "organismo": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 1100,
+   "accesible": "si",
+   "motivoAccesible": "Subgrupo C1 con turno libre y titulación de Bachiller o Técnico, que cumples con tu Técnico Superior.",
+   "titulacion": "Título de Bachiller o Técnico (o equivalente), a la fecha de fin de plazo de solicitudes",
+   "requisitos": "Nacionalidad española o de la UE (con las excepciones del punto 3.2), capacidad funcional, 16 años cumplidos y no exceder la edad de jubilación, no estar separado/a de la Administración ni inhabilitado/a. Reserva de 88 plazas para personas con discapacidad igual o superior al 33 %.",
+   "estado": "proxima",
+   "publicado": "2026-12-24",
+   "publicadoBOE": "2026-12-24",
+   "inicioPlazo": "2026-12-28",
+   "finPlazo": "2027-01-26",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-27055",
+     "fecha": "2026-12-24",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27055",
+     "titulo": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Administrativo de la Administración de la Seguridad Social.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria estatal (BOE 24-12-2026) de 1.100 plazas de acceso libre y 340 de promoción interna en el Cuerpo Administrativo de la Administración de la Seguridad Social (subgrupo C1). Para el acceso libre, con titulación de Bachiller o Técnico, puedes presentarte; el plazo de 20 días hábiles empieza mañana, y la promoción interna no te es accesible.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 36,
+    "bloques": [
+     {
+      "nombre": "Constitución, poderes del Estado, organización territorial, UE y Ministerio",
+      "num_temas": 12,
+      "resumen": "Constitución de 1978, Cortes, Gobierno, Poder Judicial, Administración General del Estado, Comunidades Autónomas, Derecho de la UE y funciones del Ministerio de Inclusión, Seguridad Social y Migraciones."
+     },
+     {
+      "nombre": "Derecho administrativo y procedimiento",
+      "num_temas": 7,
+      "resumen": "Fuentes del Derecho Administrativo, actos administrativos, procedimiento común, plazos, recursos administrativos y régimen del personal al servicio de las Administraciones públicas."
+     },
+     {
+      "nombre": "Atención al público, igualdad, protección de datos y administración electrónica",
+      "num_temas": 4,
+      "resumen": "Atención a la ciudadanía y a personas con discapacidad, políticas de igualdad y violencia de género, RGPD y LOPDGDD, y relaciones electrónicas con la Administración y registros electrónicos."
+     },
+     {
+      "nombre": "Seguridad Social: marco, afiliación y cotización",
+      "num_temas": 4,
+      "resumen": "Constitución y Ley General de la Seguridad Social, campo de aplicación, regímenes, afiliación, altas y bajas, y liquidación de cuotas y bases de cotización."
+     },
+     {
+      "nombre": "Seguridad Social: recaudación",
+      "num_temas": 2,
+      "resumen": "Gestión recaudatoria en periodo voluntario y ejecutivo, embargos, aplazamientos y devolución de ingresos indebidos."
+     },
+     {
+      "nombre": "Seguridad Social: acción protectora y prestaciones",
+      "num_temas": 6,
+      "resumen": "Incapacidad temporal y permanente, maternidad y paternidad, jubilación, viudedad y orfandad, ingreso mínimo vital y pensiones no contributivas."
+     },
+     {
+      "nombre": "Seguridad Social: recursos financieros",
+      "num_temas": 1,
+      "resumen": "Patrimonio único, Fondo de Reserva y gestión de los recursos financieros y del pago de prestaciones."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Ejercicio único (oposición), 120 minutos",
+     "descripcion": "Eliminatorio y con dos partes obligatorias. Primera parte: 70 preguntas tipo test de cuatro opciones sobre los anexos I.A y I.B (3 de reserva), puntuación 0-50, mínimo 25 para pasar. Segunda parte: supuesto práctico con 20 preguntas tipo test de cuatro opciones sobre el anexo I.B (3 de reserva), puntuación 0-50, mínimo 25. Cada respuesta errónea resta un cuarto de punto."
+    }
+   ],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "El temario es amplio (36 temas) y gran parte es de Seguridad Social, con preguntas tipo test que penalizan los errores. Hay 1.100 plazas, pero la competencia es alta por el volumen de aspirantes de la AGE."
+   },
+   "aspirantes": {
+    "estimacion": "40.000–80.000 (≈ 35–70 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicos de grandes convocatorias C1 de la Administración General del Estado. No se conocen ediciones anteriores de esta convocatoria concreta."
    },
    "afin": false,
    "nuevo": true,
@@ -1500,7 +1355,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en ratios habituales de Policía Local en municipios de la zona sur de Madrid; no se basa en ediciones anteriores de Pinto."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1554,7 +1409,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en ratios típicos de plazas laborales municipales; no se basa en ediciones anteriores."
    },
    "afin": true,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1608,7 +1463,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en ratios típicos de plazas laborales auxiliares; no se basa en ediciones anteriores."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1662,7 +1517,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en ratios típicos de plazas laborales de nivel básico; no se basa en ediciones anteriores."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1716,7 +1571,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en ratios típicos de plazas administrativas municipales; no se basa en ediciones anteriores."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -6806,6 +6661,246 @@ window.RADAR = {
    "aspirantes": {
     "estimacion": "2.000–4.000 (≈ 17–34 por plaza)",
     "explicacion": "Estimación orientativa sin ediciones anteriores conocidas. Al exigir solo ESO, puede atraer a muchas personas, aunque la especialización técnica de los programas la reduce. Es una estimación, no un dato oficial."
+   },
+   "afin": false,
+   "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 56,
+   "puesto": "Auxiliar de Archivos (acceso libre)",
+   "cuerpo": "Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, sección Archivos (código 5431L)",
+   "organismo": "MINISTERIO DE CULTURA",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C2",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 30,
+   "accesible": "si",
+   "motivoAccesible": "Turno libre con titulación de Bachiller o Técnico, que tu Técnico Superior cumple. El subgrupo C2 se infiere de los requisitos de promoción interna del propio texto, ya que el anuncio no lo indica expresamente.",
+   "titulacion": "Título de Bachiller o Técnico (o estar en condiciones de obtenerlo a la fecha de fin de plazo)",
+   "requisitos": "Nacionalidad española o de otro Estado con los requisitos de la base 3.2; capacidad funcional; tener 16 años cumplidos y no superar la edad de jubilación; no estar inhabilitado; se puede optar por el cupo de discapacidad (33% o más) solo si se concurre únicamente por él.",
+   "estado": "cerrada",
+   "publicado": "2026-11-23",
+   "publicadoBOE": "2026-11-23",
+   "inicioPlazo": "2026-11-24",
+   "finPlazo": "2026-12-23",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-24535",
+     "fecha": "2026-11-23",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24535",
+     "titulo": "Resolución de 17 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria del Ministerio de Cultura para 86 plazas de acceso libre (79 generales y 7 de discapacidad) en la Escala Auxiliar de Archivos, Bibliotecas y Museos de OOAA, en las secciones Archivos, Bibliotecas y Museos, con plazo de 20 días hábiles desde el día siguiente a la publicación en el BOE. La promoción interna y el cambio de régimen jurídico no son accesibles para tu perfil.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 45,
+    "bloques": [
+     {
+      "nombre": "Bloque I. Legislación",
+      "num_temas": 11,
+      "resumen": "Constitución, organización del Estado, Administración General del Estado, procedimiento administrativo, EBEP, igualdad, transparencia y normativa de archivos (Ley 16/1985 y RD 1708/2011)."
+     },
+     {
+      "nombre": "Bloque II. Historia cultural",
+      "num_temas": 7,
+      "resumen": "Cultura y sociedad de la Edad Media, Renacimiento, Barroco, Ilustración, siglo XIX y siglo XX en España."
+     },
+     {
+      "nombre": "Bloque III. Específico de Archivos",
+      "num_temas": 27,
+      "resumen": "Archivística (ciclo vital, clasificación, valoración, descripción, CNEDA y PARES), conservación y digitalización, instalaciones y archivos históricos y del Estado."
+     },
+     {
+      "nombre": "Bloque IV. Parte práctica",
+      "num_temas": null,
+      "resumen": "Ordenación y conservación de fondos, atención a investigadores y apoyo a procesos técnicos (se evalúa en la segunda parte del ejercicio)."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Ejercicio único (oposición)",
+     "descripcion": "Eliminatorio. Primera parte: test de 100 preguntas con 4 respuestas (más 10 de reserva) sobre bloques I-III, valorado de 0 a 50 con mínimo 25; penaliza 1/3 del valor de cada error. Segunda parte: dos supuestos prácticos de 15 preguntas cada uno (30 en total, con 5 de reserva) sobre el bloque IV, valorada de 0 a 50 con mínimo 25. Tiempo máximo conjunto: 150 minutos."
+    }
+   ],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "Son 45 temas más un bloque práctico, 100 + 30 preguntas tipo test con penalización de error en 150 minutos, y un examen eliminatorio en dos partes con mínimos de 25 puntos en cada una."
+   },
+   "aspirantes": {
+    "estimacion": "1.500–3.000 (≈ 50–100 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios habituales de escalas auxiliares estatales con temario extenso. No se dispone de datos de ediciones anteriores de esta escala."
+   },
+   "afin": false,
+   "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 57,
+   "puesto": "Auxiliar de Bibliotecas (acceso libre)",
+   "cuerpo": "Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, sección Bibliotecas (código 5431J)",
+   "organismo": "MINISTERIO DE CULTURA",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C2",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 39,
+   "accesible": "si",
+   "motivoAccesible": "Turno libre con titulación de Bachiller o Técnico, que tu Técnico Superior cumple. El subgrupo C2 se infiere de los requisitos de promoción interna del propio texto, ya que el anuncio no lo indica expresamente.",
+   "titulacion": "Título de Bachiller o Técnico (o estar en condiciones de obtenerlo a la fecha de fin de plazo)",
+   "requisitos": "Nacionalidad española o de otro Estado con los requisitos de la base 3.2; capacidad funcional; tener 16 años cumplidos y no superar la edad de jubilación; no estar inhabilitado; se puede optar por el cupo de discapacidad (33% o más) solo si se concurre únicamente por él.",
+   "estado": "cerrada",
+   "publicado": "2026-11-23",
+   "publicadoBOE": "2026-11-23",
+   "inicioPlazo": "2026-11-24",
+   "finPlazo": "2026-12-23",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-24535",
+     "fecha": "2026-11-23",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24535",
+     "titulo": "Resolución de 17 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria del Ministerio de Cultura para 86 plazas de acceso libre (79 generales y 7 de discapacidad) en la Escala Auxiliar de Archivos, Bibliotecas y Museos de OOAA, en las secciones Archivos, Bibliotecas y Museos, con plazo de 20 días hábiles desde el día siguiente a la publicación en el BOE. La promoción interna y el cambio de régimen jurídico no son accesibles para tu perfil.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 45,
+    "bloques": [
+     {
+      "nombre": "Bloque I. Legislación",
+      "num_temas": 11,
+      "resumen": "Constitución, organización del Estado, Administración General del Estado, procedimiento administrativo, EBEP, igualdad, transparencia y legislación bibliotecaria (Ley 10/2007 y Ley 1/2015 de la BNE)."
+     },
+     {
+      "nombre": "Bloque II. Historia cultural",
+      "num_temas": 4,
+      "resumen": "La imprenta y los incunables, el libro y las bibliotecas en los siglos XVI a XX, y la industria editorial actual."
+     },
+     {
+      "nombre": "Bloque III. Específico de Bibliotecas",
+      "num_temas": 30,
+      "resumen": "Tipos de bibliotecas, proceso técnico (catalogación, MARC 21, ISBN, CDU), servicios al lector, préstamo, sistemas integrados, catálogos colectivos y bibliotecas digitales."
+     },
+     {
+      "nombre": "Bloque IV. Parte práctica",
+      "num_temas": null,
+      "resumen": "Ordenación y conservación de fondos, atención a investigadores y usuarios, y apoyo a procesos técnicos (se evalúa en la segunda parte del ejercicio)."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Ejercicio único (oposición)",
+     "descripcion": "Eliminatorio. Primera parte: test de 100 preguntas con 4 respuestas (más 10 de reserva) sobre bloques I-III, valorado de 0 a 50 con mínimo 25; penaliza 1/3 del valor de cada error. Segunda parte: dos supuestos prácticos de 15 preguntas cada uno (30 en total, con 5 de reserva) sobre el bloque IV, valorada de 0 a 50 con mínimo 25. Tiempo máximo conjunto: 150 minutos."
+    }
+   ],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "Son 45 temas más un bloque práctico, 100 + 30 preguntas tipo test con penalización de error en 150 minutos, y un examen eliminatorio en dos partes con mínimos de 25 puntos en cada una."
+   },
+   "aspirantes": {
+    "estimacion": "2.000–4.000 (≈ 50–100 por plaza)",
+    "explicacion": "Estimación orientativa. Es la sección con más plazas y puede atraer más aspirantes. No se dispone de datos de ediciones anteriores de esta escala."
+   },
+   "afin": false,
+   "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 58,
+   "puesto": "Auxiliar de Museos (acceso libre)",
+   "cuerpo": "Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, sección Museos (código 5431M)",
+   "organismo": "MINISTERIO DE CULTURA",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C2",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 17,
+   "accesible": "si",
+   "motivoAccesible": "Turno libre con titulación de Bachiller o Técnico, que tu Técnico Superior cumple. El subgrupo C2 se infiere de los requisitos de promoción interna del propio texto, ya que el anuncio no lo indica expresamente.",
+   "titulacion": "Título de Bachiller o Técnico (o estar en condiciones de obtenerlo a la fecha de fin de plazo)",
+   "requisitos": "Nacionalidad española o de otro Estado con los requisitos de la base 3.2; capacidad funcional; tener 16 años cumplidos y no superar la edad de jubilación; no estar inhabilitado; se puede optar por el cupo de discapacidad (33% o más) solo si se concurre únicamente por él.",
+   "estado": "cerrada",
+   "publicado": "2026-11-23",
+   "publicadoBOE": "2026-11-23",
+   "inicioPlazo": "2026-11-24",
+   "finPlazo": "2026-12-23",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-24535",
+     "fecha": "2026-11-23",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24535",
+     "titulo": "Resolución de 17 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria del Ministerio de Cultura para 86 plazas de acceso libre (79 generales y 7 de discapacidad) en la Escala Auxiliar de Archivos, Bibliotecas y Museos de OOAA, en las secciones Archivos, Bibliotecas y Museos, con plazo de 20 días hábiles desde el día siguiente a la publicación en el BOE. La promoción interna y el cambio de régimen jurídico no son accesibles para tu perfil.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 45,
+    "bloques": [
+     {
+      "nombre": "Bloque I. Legislación",
+      "num_temas": 11,
+      "resumen": "Constitución, organización del Estado, Administración General del Estado, procedimiento administrativo, EBEP, igualdad, transparencia y normativa de museos (Patrimonio Histórico y Reglamento de Museos de Titularidad Estatal)."
+     },
+     {
+      "nombre": "Bloque II. Historia cultural",
+      "num_temas": 10,
+      "resumen": "Culturas prerromanas, Hispania romana, arte islámico, románico, gótico, Renacimiento, siglo XVII, Ilustración, siglo XIX y vanguardias del siglo XX."
+     },
+     {
+      "nombre": "Bloque III. Específico de Museos",
+      "num_temas": 24,
+      "resumen": "Historia y colecciones de los grandes museos estatales (Prado, Reina Sofía, Sorolla, Arqueológico Nacional, Altamira), concepto de museo, fondos, conservación preventiva, DOMUS y discurso expositivo."
+     },
+     {
+      "nombre": "Bloque IV. Parte práctica",
+      "num_temas": null,
+      "resumen": "Adaptación de la documentación a DOMUS, movimiento y control de fondos, y control de la instalación expositiva (se evalúa en la segunda parte del ejercicio)."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Ejercicio único (oposición)",
+     "descripcion": "Eliminatorio. Primera parte: test de 100 preguntas con 4 respuestas (más 10 de reserva) sobre bloques I-III, valorado de 0 a 50 con mínimo 25; penaliza 1/3 del valor de cada error. Segunda parte: dos supuestos prácticos de 15 preguntas cada uno (30 en total, con 5 de reserva) sobre el bloque IV, valorada de 0 a 50 con mínimo 25. Tiempo máximo conjunto: 150 minutos."
+    }
+   ],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "Son 45 temas más un bloque práctico, 100 + 30 preguntas tipo test con penalización de error en 150 minutos, y un examen eliminatorio en dos partes con mínimos de 25 puntos en cada una."
+   },
+   "aspirantes": {
+    "estimacion": "700–1.500 (≈ 40–90 por plaza)",
+    "explicacion": "Estimación orientativa. Al haber menos plazas que en Archivos o Bibliotecas, el número de aspirantes absolutos suele ser menor. No se dispone de datos de ediciones anteriores de esta escala."
    },
    "afin": false,
    "nuevo": false,
