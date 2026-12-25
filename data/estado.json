@@ -1,16 +1,10 @@
 {
- "ejecucion": "2026-12-24T15:25",
+ "ejecucion": "2026-12-25T15:20",
  "fuentes": {
   "BOE": {
    "ok": 1,
    "errores": 0,
    "candidatos": 2,
-   "avisos": []
-  },
-  "BOCM": {
-   "ok": 1,
-   "errores": 0,
-   "candidatos": 0,
    "avisos": []
   },
   "BOP Toledo": {

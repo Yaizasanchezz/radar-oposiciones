@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-24 15:25",
- "hoy": "2026-12-24",
+ "actualizado": "2026-12-25 15:20",
+ "hoy": "2026-12-25",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -1088,6 +1088,60 @@ window.RADAR = {
    "aspirantes": {
     "estimacion": "Rango orientativo de 25.000–40.000 (≈ 25–35 por plaza)",
     "explicacion": "Estimación aproximada basada en la alta demanda de plazas de la AEAT y el número de plazas convocadas; no hay datos de ediciones anteriores en el anuncio. Es solo una estimación."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 98,
+   "puesto": "Peón de Jardines",
+   "cuerpo": "Personal laboral fijo, Peón de Jardines",
+   "organismo": "ADMINISTRACIÓN LOCAL",
+   "ambito": "ayuntamiento_illescas",
+   "ambitoNombre": "Ayto. Illescas",
+   "subgrupo": "LABORAL",
+   "grupoLaboral": null,
+   "personal": "laboral",
+   "sistema": "concurso-oposicion",
+   "plazas": 3,
+   "accesible": "dudoso",
+   "motivoAccesible": "El anuncio no indica la titulación exigida, así que no se puede confirmar si es compatible con un Técnico Superior. Hay que revisar las bases del BOP de Toledo.",
+   "titulacion": "No consta en este anuncio; figura en las bases publicadas en el BOP de Toledo.",
+   "requisitos": "No consta en este anuncio; revisar las bases.",
+   "estado": "proxima",
+   "publicado": "2026-12-25",
+   "publicadoBOE": "2026-12-25",
+   "inicioPlazo": "2026-12-28",
+   "finPlazo": "2027-01-26",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://www.illescas.es/",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-27161",
+     "fecha": "2026-12-25",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27161",
+     "titulo": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Illescas (Toledo), referente a la convocatoria para proveer varias plazas.",
+     "tipo": "extracto"
+    }
+   ],
+   "resumen": "El Ayuntamiento de Illescas convoca tres plazas de Peón de Jardines (personal laboral fijo, concurso-oposición, turno libre). El plazo de 20 días hábiles empieza al día siguiente de esta publicación en el BOE, y las bases se publicaron en el BOP de Toledo.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 2,
+    "explicacion": "Plazas de peón laboral en un ayuntamiento, con concurso-oposición y sin temario publicado en este anuncio. Se espera una prueba sencilla, aunque no se conocen los ejercicios."
+   },
+   "aspirantes": {
+    "estimacion": "50–150 (≈17–50 por plaza)",
+    "explicacion": "Estimación orientativa, no un dato oficial. Es un ratio típico para plazas laborales sueltas de un ayuntamiento mediano, sin ediciones anteriores consultadas."
    },
    "afin": false,
    "nuevo": true,
