@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-25 15:20",
- "hoy": "2026-12-25",
+ "actualizado": "2026-12-26 14:45",
+ "hoy": "2026-12-26",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -1090,7 +1090,7 @@ window.RADAR = {
     "explicacion": "Estimación aproximada basada en la alta demanda de plazas de la AEAT y el número de plazas convocadas; no hay datos de ediciones anteriores en el anuncio. Es solo una estimación."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
