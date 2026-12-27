@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-26 14:45",
- "hoy": "2026-12-26",
+ "actualizado": "2026-12-27 15:00",
+ "hoy": "2026-12-27",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -1239,7 +1239,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en ratios típicos de grandes convocatorias C1 de la Administración General del Estado. No se conocen ediciones anteriores de esta convocatoria concreta."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -5094,60 +5094,6 @@ window.RADAR = {
    "aspirantes": {
     "estimacion": "≈ 30 (≈ 15 por plaza)",
     "explicacion": "Estimación orientativa basada en esta lista: 24 admitidos y 6 excluidos, es decir, unos 30 solicitantes para 2 plazas. No es un dato oficial de la convocatoria."
-   },
-   "afin": false,
-   "nuevo": false,
-   "modo": "ia"
-  },
-  {
-   "id": 7,
-   "puesto": "Técnico/a Superior de Gestión Cultural",
-   "cuerpo": "Administración Especial, subescala Técnica, clase Superior",
-   "organismo": "ADMINISTRACIÓN LOCAL",
-   "ambito": "ayuntamiento_alcorcon",
-   "ambitoNombre": "Ayto. Alcorcón",
-   "subgrupo": "DESCONOCIDO",
-   "grupoLaboral": null,
-   "personal": "funcionario",
-   "sistema": "concurso-oposicion",
-   "plazas": 1,
-   "accesible": "dudoso",
-   "motivoAccesible": "El extracto no indica el subgrupo ni la titulación exigida; la subescala técnica de clase superior suele corresponder a A1, que exige título universitario, por lo que es probable que no sea accesible. Confirmar en las bases.",
-   "titulacion": "No indicada en el extracto; consultar las bases del BOCM nº 234",
-   "requisitos": "Consultar las bases publicadas en el BOCM nº 234 de 1-10-2026",
-   "estado": "cerrada",
-   "publicado": "2026-10-07",
-   "publicadoBOE": "2026-10-07",
-   "inicioPlazo": "2026-10-08",
-   "finPlazo": "2026-10-27",
-   "plazoTexto": "20 días naturales",
-   "aperturaEstimada": null,
-   "urlInscripcion": "https://www.ayto-alcorcon.es/",
-   "tasa": null,
-   "enlaces": [
-    {
-     "fuente": "BOE",
-     "id": "BOE-A-2026-20868",
-     "fecha": "2026-10-07",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20868",
-     "titulo": "Resolución de 2 de octubre de 2026, del Ayuntamiento de Alcorcón (Madrid), referente a la convocatoria para proveer una plaza.",
-     "tipo": "extracto"
-    }
-   ],
-   "resumen": "El Ayuntamiento de Alcorcón convoca una plaza de Técnico/a Superior de Gestión Cultural (Concejalía de Mayores) por concurso-oposición, turno libre, con bases publicadas en el BOCM nº 234 de 1-10-2026. El plazo es de 20 días naturales desde el día siguiente a la publicación en el BOE (7-10-2026), por lo que finalizaría aproximadamente el 27-10-2026.",
-   "temario": {
-    "disponible": false,
-    "num_temas": null,
-    "bloques": []
-   },
-   "ejercicios": [],
-   "dificultad": {
-    "nivel": 3,
-    "explicacion": "Plaza única con fase de concurso y oposición; el temario y los ejercicios no constan en este extracto, por lo que la valoración es orientativa."
-   },
-   "aspirantes": {
-    "estimacion": "50–150 (≈ 50–150 por plaza)",
-    "explicacion": "Estimación orientativa basada en ratios típicos de plazas únicas de técnico superior en ayuntamientos de tamaño medio-grande; no se conocen ediciones anteriores de esta convocatoria."
    },
    "afin": false,
    "nuevo": false,
