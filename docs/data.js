@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-27 15:00",
- "hoy": "2026-12-27",
+ "actualizado": "2026-12-28 18:24",
+ "hoy": "2026-12-28",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -1109,7 +1109,7 @@ window.RADAR = {
    "motivoAccesible": "El anuncio no indica la titulación exigida, así que no se puede confirmar si es compatible con un Técnico Superior. Hay que revisar las bases del BOP de Toledo.",
    "titulacion": "No consta en este anuncio; figura en las bases publicadas en el BOP de Toledo.",
    "requisitos": "No consta en este anuncio; revisar las bases.",
-   "estado": "proxima",
+   "estado": "abierta",
    "publicado": "2026-12-25",
    "publicadoBOE": "2026-12-25",
    "inicioPlazo": "2026-12-28",
@@ -1144,7 +1144,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa, no un dato oficial. Es un ratio típico para plazas laborales sueltas de un ayuntamiento mediano, sin ediciones anteriores consultadas."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1163,7 +1163,7 @@ window.RADAR = {
    "motivoAccesible": "Subgrupo C1 con turno libre y titulación de Bachiller o Técnico, que cumples con tu Técnico Superior.",
    "titulacion": "Título de Bachiller o Técnico (o equivalente), a la fecha de fin de plazo de solicitudes",
    "requisitos": "Nacionalidad española o de la UE (con las excepciones del punto 3.2), capacidad funcional, 16 años cumplidos y no exceder la edad de jubilación, no estar separado/a de la Administración ni inhabilitado/a. Reserva de 88 plazas para personas con discapacidad igual o superior al 33 %.",
-   "estado": "proxima",
+   "estado": "abierta",
    "publicado": "2026-12-24",
    "publicadoBOE": "2026-12-24",
    "inicioPlazo": "2026-12-28",
@@ -1243,6 +1243,131 @@ window.RADAR = {
    "modo": "ia"
   },
   {
+   "id": 105,
+   "puesto": "Administrativo/a de Producción y Eventos",
+   "cuerpo": "Personal laboral fijo, convenio colectivo del Consorcio de la Zona Franca de Barcelona",
+   "organismo": "MINISTERIO DE HACIENDA",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "LABORAL",
+   "grupoLaboral": "Nivel 6 del convenio colectivo del Consorcio de la Zona Franca de Barcelona",
+   "personal": "laboral",
+   "sistema": "concurso-oposicion",
+   "plazas": 1,
+   "accesible": "si",
+   "motivoAccesible": "Exige Bachillerato o Técnico de FP, y su título de Técnico Superior cumple ese requisito. Hay turno libre.",
+   "titulacion": "Bachillerato, Técnico de Formación Profesional o titulación oficialmente equivalente relacionada con la organización de eventos",
+   "requisitos": "Experiencia mínima acreditada de tres meses o 450 horas en organización y producción de eventos (valorada). Dominio del castellano; nivel C1 de catalán y B2 de inglés se valoran como méritos. Periodo de prueba de tres meses. Jornada completa de 37,5 horas semanales, jornada partida.",
+   "estado": "proxima",
+   "publicado": "2026-12-28",
+   "publicadoBOE": "2026-12-28",
+   "inicioPlazo": "2026-12-29",
+   "finPlazo": "2027-01-27",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://administracion.gob.es/PAG/ips",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-27352",
+     "fecha": "2026-12-28",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27352",
+     "titulo": "Resolución de 22 de diciembre de 2026, de la Delegación Especial del Estado en el Consorcio de la Zona Franca de Barcelona, por la que se convoca proceso selectivo para la provisión de plazas de personal laboral.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria del Consorcio de la Zona Franca de Barcelona para dos plazas de personal laboral fijo por concurso-oposición: Jefe/a de Comunicación de Eventos Propios (nivel 10, exige titulación universitaria en Periodismo, no accesible) y Administrativo/a de Producción y Eventos (nivel 6, exige Bachillerato o Técnico de FP, accesible). Las solicitudes se presentan por correo a personas@zfbarcelona.es durante 20 días hábiles desde el 29-12-2026.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [
+    {
+     "nombre": "Ejercicio 1 (oposición, eliminatorio)",
+     "descripcion": "Test de 20 preguntas sobre el Decreto de creación, Estatuto Fundacional y Reglamento orgánico del Consorcio, la LO 3/2007 de igualdad y la Constitución española (principios generales, estructura, derechos fundamentales). Máximo 38 puntos, mínimo 21 para aprobar. Duración máxima 45 minutos."
+    },
+    {
+     "nombre": "Ejercicio 2 (oposición, eliminatorio)",
+     "descripcion": "Dos supuestos prácticos relacionados con las funciones del puesto, de 18,5 puntos cada uno (máximo 37). Mínimo 20 puntos para aprobar. Duración máxima 1 hora y 30 minutos."
+    },
+    {
+     "nombre": "Fase de concurso: méritos",
+     "descripcion": "Pasan solo los 10 mejor clasificados de la oposición. Méritos profesionales (máximo 5 puntos), formativos (máximo 10 puntos con formación en administración, ofimática, eventos y audiovisual, además de idiomas) y prueba de castellano si no se acredita el nivel. Máximo 15 puntos."
+    },
+    {
+     "nombre": "Fase de concurso: entrevista",
+     "descripcion": "Entrevista individual sobre los méritos acreditados, con guion publicado previamente. Máximo 10 puntos."
+    }
+   ],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Mismos ejercicios que el puesto de nivel 10, con temario general y supuestos prácticos de administración y producción. Requisito de titulación asequible, por lo que la competencia es mayor."
+   },
+   "aspirantes": {
+    "estimacion": "150–400 (≈150–400 por plaza)",
+    "explicacion": "Estimación orientativa, no basada en ediciones anteriores conocidas. Plaza única de nivel 6 en Barcelona con requisito de FP o Bachillerato, lo que atrae a muchos candidatos."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 99,
+   "puesto": "Oficial/a Carpintero/a",
+   "cuerpo": "Oficial/a (Oferta de Empleo Público 2025)",
+   "organismo": "Ayuntamiento de Alcorcón",
+   "ambito": "ayuntamiento_alcorcon",
+   "ambitoNombre": "Ayto. Alcorcón",
+   "subgrupo": "DESCONOCIDO",
+   "grupoLaboral": null,
+   "personal": "desconocido",
+   "sistema": "concurso-oposicion",
+   "plazas": 1,
+   "accesible": "dudoso",
+   "motivoAccesible": "El anuncio no indica el subgrupo ni la titulación exigida, por lo que no se puede confirmar si es compatible con un Técnico Superior; hay que revisar las bases.",
+   "titulacion": "No especificada en el anuncio; figura en las bases completas.",
+   "requisitos": "No especificados en el anuncio; consultar las bases en la web municipal.",
+   "estado": "proxima",
+   "publicado": "2026-12-28",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "El plazo de presentación se abrirá al publicarse el extracto de la convocatoria en el BOE, según indica el anuncio; no hay fecha concreta.",
+   "urlInscripcion": "https://www.ayto-alcorcon.es/",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261228-60",
+     "fecha": "2026-12-28",
+     "url": "https://www.bocm.es/bocm-20261228-60",
+     "titulo": "– Alcorcón. Ofertas de empleo. Proceso selectivo",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "El Ayuntamiento de Alcorcón convoca 1 plaza de Oficial/a Carpintero/a por concurso-oposición en turno libre (Oferta de Empleo Público 2025). El plazo de solicitudes se abrirá cuando se publique el extracto en el BOE y las bases completas están en la web municipal.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 2,
+    "explicacion": "Plaza única de oficio con concurso-oposición; el temario y los ejercicios se conocerán en las bases, por lo que la dificultad es una estimación provisional."
+   },
+   "aspirantes": {
+    "estimacion": "30–80 (≈30–80 por plaza)",
+    "explicacion": "Estimación orientativa basada en plazas sueltas de oficios en ayuntamientos del área metropolitana de Madrid; no hay datos de ediciones anteriores en el anuncio."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
    "id": 66,
    "puesto": "Técnico/a superior de Hacienda (Tesorería)",
    "cuerpo": "Técnico/a superior de Hacienda, adscrito a Tesorería",
@@ -1318,7 +1443,7 @@ window.RADAR = {
    "inicioPlazo": null,
    "finPlazo": null,
    "plazoTexto": "",
-   "aperturaEstimada": "El plazo de presentación se abrirá cuando se publique el extracto en el BOE, según indica el anuncio. La fecha exacta no consta.",
+   "aperturaEstimada": "El plazo de presentación de solicitudes se abrirá cuando se publique el extracto de la convocatoria en el BOE, según indica el propio anuncio; no hay fecha concreta.",
    "urlInscripcion": "https://www.ayto-alcorcon.es/",
    "tasa": null,
    "enlaces": [
@@ -1336,6 +1461,14 @@ window.RADAR = {
      "fecha": "2026-12-02",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25304",
      "titulo": "Resolución de 25 de noviembre de 2026, del Ayuntamiento de Alcorcón (Madrid), referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
+     "tipo": "convocatoria"
+    },
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261228-61",
+     "fecha": "2026-12-28",
+     "url": "https://www.bocm.es/bocm-20261228-61",
+     "titulo": "– Alcorcón. Ofertas de empleo. Proceso selectivo",
      "tipo": "convocatoria"
     }
    ],
@@ -1356,6 +1489,276 @@ window.RADAR = {
    },
    "afin": false,
    "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 100,
+   "puesto": "Auxiliar Administrativo/a",
+   "cuerpo": "Escala de Administración General, Subescala Auxiliar",
+   "organismo": "Ayuntamiento de Alcorcón",
+   "ambito": "ayuntamiento_alcorcon",
+   "ambitoNombre": "Ayto. Alcorcón",
+   "subgrupo": "C2",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "desconocido",
+   "plazas": 6,
+   "accesible": "si",
+   "motivoAccesible": "Subgrupo C2 de turno libre; la OEP no fija titulación. En C2 suele exigirse ESO o equivalente, compatible con tu título. Confirmar en las bases.",
+   "titulacion": "No consta en la OEP; pendiente de bases",
+   "requisitos": "No consta en la OEP",
+   "estado": "prevista",
+   "publicado": "2026-12-28",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "Aún no hay convocatoria ni bases. Tras una OEP, los ayuntamientos suelen publicar las bases y abrir el plazo en los meses siguientes (estimación orientativa: entre 3 y 12 meses).",
+   "urlInscripcion": "https://www.ayto-alcorcon.es/",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261228-62",
+     "fecha": "2026-12-28",
+     "url": "https://www.bocm.es/bocm-20261228-62",
+     "titulo": "– Alcorcón. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
+    }
+   ],
+   "resumen": "El Ayuntamiento de Alcorcón aprueba su OEP 2026 con 61 plazas de turno libre y 322 de promoción interna (funcionarios y laborales), pero las bases aún no se han publicado. Para ti son accesibles las plazas de turno libre de C1 y C2; las de promoción interna y las de A1/A2 quedan fuera de tu perfil.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Plazas numerosas en un ayuntamiento grande; el temario y los ejercicios concretos dependerán de las bases."
+   },
+   "aspirantes": {
+    "estimacion": "800–1.500 (≈130–250 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicos de auxiliares administrativos de grandes ayuntamientos de Madrid; no hay datos de ediciones anteriores."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 101,
+   "puesto": "Policía Local",
+   "cuerpo": "Escala de Administración Especial, Subescala Servicios Especiales, Clase Policía Local",
+   "organismo": "Ayuntamiento de Alcorcón",
+   "ambito": "ayuntamiento_alcorcon",
+   "ambitoNombre": "Ayto. Alcorcón",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "desconocido",
+   "plazas": 15,
+   "accesible": "si",
+   "motivoAccesible": "Subgrupo C1 de turno libre; en C1 suele exigirse Bachiller o FP de grado medio, que encaja con tu perfil. Confirmar en las bases.",
+   "titulacion": "No consta en la OEP; pendiente de bases",
+   "requisitos": "No consta en la OEP; en Policía Local suelen exigirse pruebas físicas, médicas y psicotécnicas",
+   "estado": "prevista",
+   "publicado": "2026-12-28",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "Aún no hay convocatoria ni bases. Tras una OEP, los ayuntamientos suelen publicar las bases y abrir el plazo en los meses siguientes (estimación orientativa: entre 3 y 12 meses).",
+   "urlInscripcion": "https://www.ayto-alcorcon.es/",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261228-62",
+     "fecha": "2026-12-28",
+     "url": "https://www.bocm.es/bocm-20261228-62",
+     "titulo": "– Alcorcón. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
+    }
+   ],
+   "resumen": "El Ayuntamiento de Alcorcón aprueba su OEP 2026 con 61 plazas de turno libre y 322 de promoción interna (funcionarios y laborales), pero las bases aún no se han publicado. Para ti son accesibles las plazas de turno libre de C1 y C2; las de promoción interna y las de A1/A2 quedan fuera de tu perfil.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "Incluye pruebas físicas y médicas además de los ejercicios escritos, y el temario suele ser amplio (normativa, seguridad vial, derecho penal y administrativo)."
+   },
+   "aspirantes": {
+    "estimacion": "1.000–2.000 (≈65–130 por plaza)",
+    "explicacion": "Estimación orientativa; las plazas de Policía Local en municipios de la Comunidad de Madrid suelen tener muchos aspirantes."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 102,
+   "puesto": "Cometidos Especiales",
+   "cuerpo": "Escala de Administración Especial, Subescala Servicios Especiales, Clase Cometidos Especiales",
+   "organismo": "Ayuntamiento de Alcorcón",
+   "ambito": "ayuntamiento_alcorcon",
+   "ambitoNombre": "Ayto. Alcorcón",
+   "subgrupo": "C2",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "desconocido",
+   "plazas": 1,
+   "accesible": "si",
+   "motivoAccesible": "Subgrupo C2 de turno libre; la OEP no fija titulación. Confirmar en las bases.",
+   "titulacion": "No consta en la OEP; pendiente de bases",
+   "requisitos": "No consta en la OEP",
+   "estado": "prevista",
+   "publicado": "2026-12-28",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "Aún no hay convocatoria ni bases. Tras una OEP, los ayuntamientos suelen publicar las bases y abrir el plazo en los meses siguientes (estimación orientativa: entre 3 y 12 meses).",
+   "urlInscripcion": "https://www.ayto-alcorcon.es/",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261228-62",
+     "fecha": "2026-12-28",
+     "url": "https://www.bocm.es/bocm-20261228-62",
+     "titulo": "– Alcorcón. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
+    }
+   ],
+   "resumen": "El Ayuntamiento de Alcorcón aprueba su OEP 2026 con 61 plazas de turno libre y 322 de promoción interna (funcionarios y laborales), pero las bases aún no se han publicado. Para ti son accesibles las plazas de turno libre de C1 y C2; las de promoción interna y las de A1/A2 quedan fuera de tu perfil.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 2,
+    "explicacion": "Plaza única; el nivel dependerá de las funciones y del temario que fijen las bases."
+   },
+   "aspirantes": {
+    "estimacion": "50–150 (orientativo)",
+    "explicacion": "Estimación orientativa para una plaza única de C2 en un ayuntamiento de tamaño medio-grande."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 103,
+   "puesto": "Encargado/a",
+   "cuerpo": "Escala de Administración Especial, Clase Oficios",
+   "organismo": "Ayuntamiento de Alcorcón",
+   "ambito": "ayuntamiento_alcorcon",
+   "ambitoNombre": "Ayto. Alcorcón",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "desconocido",
+   "plazas": 1,
+   "accesible": "si",
+   "motivoAccesible": "Subgrupo C1 de turno libre; en C1 suele exigirse Bachiller o FP de grado medio, compatible con tu título. Confirmar en las bases.",
+   "titulacion": "No consta en la OEP; pendiente de bases",
+   "requisitos": "No consta en la OEP",
+   "estado": "prevista",
+   "publicado": "2026-12-28",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "Aún no hay convocatoria ni bases. Tras una OEP, los ayuntamientos suelen publicar las bases y abrir el plazo en los meses siguientes (estimación orientativa: entre 3 y 12 meses).",
+   "urlInscripcion": "https://www.ayto-alcorcon.es/",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261228-62",
+     "fecha": "2026-12-28",
+     "url": "https://www.bocm.es/bocm-20261228-62",
+     "titulo": "– Alcorcón. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
+    }
+   ],
+   "resumen": "El Ayuntamiento de Alcorcón aprueba su OEP 2026 con 61 plazas de turno libre y 322 de promoción interna (funcionarios y laborales), pero las bases aún no se han publicado. Para ti son accesibles las plazas de turno libre de C1 y C2; las de promoción interna y las de A1/A2 quedan fuera de tu perfil.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Plaza única con funciones de coordinación de oficios; el temario dependerá de las bases."
+   },
+   "aspirantes": {
+    "estimacion": "50–150 (orientativo)",
+    "explicacion": "Estimación orientativa para una plaza única de C1."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 104,
+   "puesto": "Oficial/a",
+   "cuerpo": "Escala de Administración Especial, Clase Oficios",
+   "organismo": "Ayuntamiento de Alcorcón",
+   "ambito": "ayuntamiento_alcorcon",
+   "ambitoNombre": "Ayto. Alcorcón",
+   "subgrupo": "C2",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "desconocido",
+   "plazas": 2,
+   "accesible": "si",
+   "motivoAccesible": "Subgrupo C2 de turno libre; la OEP no fija titulación. Confirmar en las bases.",
+   "titulacion": "No consta en la OEP; pendiente de bases",
+   "requisitos": "No consta en la OEP; probablemente se exija una prueba práctica del oficio",
+   "estado": "prevista",
+   "publicado": "2026-12-28",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "Aún no hay convocatoria ni bases. Tras una OEP, los ayuntamientos suelen publicar las bases y abrir el plazo en los meses siguientes (estimación orientativa: entre 3 y 12 meses).",
+   "urlInscripcion": "https://www.ayto-alcorcon.es/",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261228-62",
+     "fecha": "2026-12-28",
+     "url": "https://www.bocm.es/bocm-20261228-62",
+     "titulo": "– Alcorcón. Ofertas de empleo. Oferta empleo público",
+     "tipo": "oferta_empleo_publico"
+    }
+   ],
+   "resumen": "El Ayuntamiento de Alcorcón aprueba su OEP 2026 con 61 plazas de turno libre y 322 de promoción interna (funcionarios y laborales), pero las bases aún no se han publicado. Para ti son accesibles las plazas de turno libre de C1 y C2; las de promoción interna y las de A1/A2 quedan fuera de tu perfil.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 2,
+    "explicacion": "Plazas técnicas de oficio; las pruebas prácticas suelen pesar más que el temario teórico."
+   },
+   "aspirantes": {
+    "estimacion": "150–400 (≈75–200 por plaza)",
+    "explicacion": "Estimación orientativa para plazas de oficio de C2 en un ayuntamiento grande."
+   },
+   "afin": false,
+   "nuevo": true,
    "modo": "ia"
   },
   {
@@ -4991,7 +5394,7 @@ window.RADAR = {
    "ambito": "comunidad_madrid",
    "ambitoNombre": "Comunidad de Madrid",
    "subgrupo": "DESCONOCIDO",
-   "grupoLaboral": null,
+   "grupoLaboral": "Grupo II",
    "personal": "laboral",
    "sistema": "desconocido",
    "plazas": 4,
@@ -5005,7 +5408,7 @@ window.RADAR = {
    "inicioPlazo": null,
    "finPlazo": null,
    "plazoTexto": "",
-   "aperturaEstimada": "El anuncio indica que la convocatoria completa se publicará en el BOCM a partir del día hábil siguiente a su comunicación, por lo que el plazo de solicitudes aún no está abierto. Hay que esperar a esa publicación y a las bases para conocer requisitos y fechas.",
+   "aperturaEstimada": "Las bases completas se publicarán en la web de IDIPAZ (Portal del Empleado) y el plazo de solicitud se abrirá después; el anuncio no indica fecha.",
    "urlInscripcion": "https://www.convocatoriascanaldeisabelsegunda.es",
    "tasa": null,
    "enlaces": [
@@ -5023,6 +5426,14 @@ window.RADAR = {
      "fecha": "2026-11-10",
      "url": "https://www.bocm.es/bocm-20261110-29",
      "titulo": "Canal de Isabel II, S. A., M. P. 29 Convocatoria proceso selectivo – Anuncio de 30 de octubre de 2026, de Canal de Isabel II, S. A., M. P., por el que hace pública la convocatoria de proceso selectivo para la cobertura de puestos indefinidos por turno libre de 5 plazas",
+     "tipo": "convocatoria"
+    },
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261228-16",
+     "fecha": "2026-12-28",
+     "url": "https://www.bocm.es/bocm-20261228-16",
+     "titulo": "Convocatoria proceso selectivo – Anuncio de la convocatoria de 17 de diciembre de 2026, de la Fundación para la Investigación Biomédica del Hospital Universitario “La Paz” (FIBHULP) por la que se convocan 2 plazas de personal indefinido con categoría de Titulado Superior",
      "tipo": "convocatoria"
     }
    ],
