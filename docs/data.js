@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-28 18:24",
- "hoy": "2026-12-28",
+ "actualizado": "2026-12-29 16:32",
+ "hoy": "2026-12-29",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -1258,7 +1258,7 @@ window.RADAR = {
    "motivoAccesible": "Exige Bachillerato o Técnico de FP, y su título de Técnico Superior cumple ese requisito. Hay turno libre.",
    "titulacion": "Bachillerato, Técnico de Formación Profesional o titulación oficialmente equivalente relacionada con la organización de eventos",
    "requisitos": "Experiencia mínima acreditada de tres meses o 450 horas en organización y producción de eventos (valorada). Dominio del castellano; nivel C1 de catalán y B2 de inglés se valoran como méritos. Periodo de prueba de tres meses. Jornada completa de 37,5 horas semanales, jornada partida.",
-   "estado": "proxima",
+   "estado": "abierta",
    "publicado": "2026-12-28",
    "publicadoBOE": "2026-12-28",
    "inicioPlazo": "2026-12-29",
