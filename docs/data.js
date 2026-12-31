@@ -1,6 +1,6 @@
 window.RADAR = {
- "actualizado": "2026-12-29 16:32",
- "hoy": "2026-12-29",
+ "actualizado": "2026-12-31 16:06",
+ "hoy": "2026-12-31",
  "ambitos": {
   "estatal": "Estado (AGE)",
   "comunidad_madrid": "Comunidad de Madrid",
@@ -73,257 +73,6 @@ window.RADAR = {
   }
  ],
  "oposiciones": [
-  {
-   "id": 60,
-   "puesto": "Cuerpo General Auxiliar de la Administración del Estado (ingreso libre)",
-   "cuerpo": "Cuerpo General Auxiliar de la Administración del Estado (código 1146)",
-   "organismo": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
-   "ambito": "estatal",
-   "ambitoNombre": "Estado (AGE)",
-   "subgrupo": "C2",
-   "grupoLaboral": null,
-   "personal": "funcionario",
-   "sistema": "oposicion",
-   "plazas": 1450,
-   "accesible": "si",
-   "motivoAccesible": "Subgrupo C2, turno libre y titulación de ESO, por debajo de su Técnico Superior.",
-   "titulacion": "Graduado en ESO o equivalente (Orden EDU/1603/2009). Se admite acreditar un título superior, como el de Técnico Superior.",
-   "requisitos": "Nacionalidad española o de otro Estado con derecho de libre circulación; capacidad funcional; no haber sido separado del servicio; no pertenecer ya al mismo cuerpo; ser mayor de 16 años y no superar la edad de jubilación.",
-   "estado": "abierta",
-   "publicado": "2026-11-26",
-   "publicadoBOE": "2026-11-26",
-   "inicioPlazo": "2026-11-27",
-   "finPlazo": "2026-12-29",
-   "plazoTexto": "20 días hábiles",
-   "aperturaEstimada": null,
-   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
-   "tasa": 11.66,
-   "enlaces": [
-    {
-     "fuente": "BOE",
-     "id": "BOE-A-2026-24839",
-     "fecha": "2026-11-26",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839",
-     "titulo": "Resolución de 24 de noviembre de 2026, de la Secretaría de Estado de Función Pública, por la que se convocan procesos selectivos para el ingreso y el acceso en Cuerpos de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección.",
-     "tipo": "convocatoria"
-    }
-   ],
-   "resumen": "Convocatoria del INAP (Secretaría de Estado de Función Pública) de ingreso libre y promoción interna en el Cuerpo General Auxiliar (C2), el Cuerpo General Administrativo (C1) y el Cuerpo de Técnicos Auxiliares de Informática (C1), con plazo de 20 días hábiles desde el 27/11/2026. Los cuerpos A2 de Gestión quedan fuera por exigir título universitario.",
-   "temario": {
-    "disponible": true,
-    "num_temas": 28,
-    "bloques": [
-     {
-      "nombre": "Bloque I. Organización pública",
-      "num_temas": 16,
-      "resumen": "Constitución, Cortes, Gobierno, Administración General del Estado, organización territorial, Unión Europea, procedimiento administrativo, protección de datos, función pública, presupuesto e igualdad y discapacidad."
-     },
-     {
-      "nombre": "Bloque II. Actividad administrativa y ofimática",
-      "num_temas": 12,
-      "resumen": "Atención al público, registro y archivo, administración electrónica, informática básica, Windows 11, Word, Excel, Access, Outlook y Teams, internet e inteligencia artificial en el puesto de trabajo."
-     }
-    ]
-   },
-   "ejercicios": [
-    {
-     "nombre": "Primera parte (ejercicio único)",
-     "descripcion": "Cuestionario tipo test de hasta 60 preguntas: 30 del bloque I y 30 psicotécnicas, más 5 de reserva. Eliminatoria, mínimo 25 de 50 puntos. Cada error resta un tercio del valor de un acierto."
-    },
-    {
-     "nombre": "Segunda parte (ejercicio único)",
-     "descripcion": "Cuestionario tipo test de hasta 50 preguntas del bloque II, más 5 de reserva. Eliminatoria, mínimo 25 de 50 puntos. Cada error resta un tercio. Las preguntas de Windows y Office se refieren a Windows 11 y Microsoft 365 de escritorio. Tiempo total del ejercicio: 110 minutos."
-    }
-   ],
-   "dificultad": {
-    "nivel": 3,
-    "explicacion": "Programa amplio de 28 temas y dos partes test con penalización de un tercio, aunque el psicotécnico es entrenable. Tiene muchas plazas (1.450), lo que facilita el acceso relativo."
-   },
-   "aspirantes": {
-    "estimacion": "80.000–130.000 (≈ 55–90 por plaza)",
-    "explicacion": "Estimación orientativa basada en ratios típicos de los cuerpos generales del Estado de nivel C2; no se dispone de datos de convocatorias anteriores en el texto."
-   },
-   "afin": false,
-   "nuevo": false,
-   "modo": "ia"
-  },
-  {
-   "id": 61,
-   "puesto": "Cuerpo General Administrativo de la Administración del Estado (ingreso libre)",
-   "cuerpo": "Cuerpo General Administrativo de la Administración del Estado (código 1135)",
-   "organismo": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
-   "ambito": "estatal",
-   "ambitoNombre": "Estado (AGE)",
-   "subgrupo": "C1",
-   "grupoLaboral": null,
-   "personal": "funcionario",
-   "sistema": "oposicion",
-   "plazas": 2300,
-   "accesible": "si",
-   "motivoAccesible": "Subgrupo C1, turno libre y titulación de Bachiller o Técnico, que su Técnico Superior supera.",
-   "titulacion": "Bachiller o Técnico (Orden EDU/1603/2009). Se admite acreditar un título superior, como el de Técnico Superior.",
-   "requisitos": "Nacionalidad española o de otro Estado con derecho de libre circulación; capacidad funcional; no haber sido separado del servicio; mayor de 16 años.",
-   "estado": "abierta",
-   "publicado": "2026-11-26",
-   "publicadoBOE": "2026-11-26",
-   "inicioPlazo": "2026-11-27",
-   "finPlazo": "2026-12-29",
-   "plazoTexto": "20 días hábiles",
-   "aperturaEstimada": null,
-   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
-   "tasa": 15.57,
-   "enlaces": [
-    {
-     "fuente": "BOE",
-     "id": "BOE-A-2026-24839",
-     "fecha": "2026-11-26",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839",
-     "titulo": "Resolución de 24 de noviembre de 2026, de la Secretaría de Estado de Función Pública, por la que se convocan procesos selectivos para el ingreso y el acceso en Cuerpos de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección.",
-     "tipo": "convocatoria"
-    }
-   ],
-   "resumen": "Convocatoria del INAP (Secretaría de Estado de Función Pública) de ingreso libre y promoción interna en el Cuerpo General Auxiliar (C2), el Cuerpo General Administrativo (C1) y el Cuerpo de Técnicos Auxiliares de Informática (C1), con plazo de 20 días hábiles desde el 27/11/2026. Los cuerpos A2 de Gestión quedan fuera por exigir título universitario.",
-   "temario": {
-    "disponible": true,
-    "num_temas": null,
-    "bloques": [
-     {
-      "nombre": "Bloque I. Organización del Estado y de la Administración pública",
-      "num_temas": 11,
-      "resumen": "Constitución, Corona, Cortes Generales, Poder Judicial, Gobierno, Gobierno Abierto, transparencia, Administración General del Estado, organización territorial y Unión Europea. El texto recibido está truncado y solo permite identificar con seguridad este bloque; el resto del programa (bloques II a VI) no aparece completo."
-     }
-    ]
-   },
-   "ejercicios": [
-    {
-     "nombre": "Primera parte",
-     "descripcion": "Cuestionario tipo test de hasta 70 preguntas: 40 de los bloques I a V y 30 del bloque VI (ofimática), más 5 de reserva. Eliminatoria, mínimo 25 de 50 puntos. Cada error resta un tercio."
-    },
-    {
-     "nombre": "Segunda parte",
-     "descripcion": "Supuesto práctico a elegir entre dos propuestos, con 20 preguntas tipo test. Eliminatoria, mínimo 25 de 50 puntos. Si no se marca el supuesto o se marcan los dos, no se corrige. Tiempo total de ambas partes: 100 minutos."
-    }
-   ],
-   "dificultad": {
-    "nivel": 4,
-    "explicacion": "Programa muy extenso (seis bloques), 70 preguntas más un supuesto práctico y penalización de un tercio. El número de plazas es alto, pero la competencia también lo es."
-   },
-   "aspirantes": {
-    "estimacion": "50.000–90.000 (≈ 20–40 por plaza)",
-    "explicacion": "Estimación orientativa basada en ratios habituales de los cuerpos C1 generales del Estado; no hay datos de ediciones anteriores en el texto."
-   },
-   "afin": false,
-   "nuevo": false,
-   "modo": "ia"
-  },
-  {
-   "id": 62,
-   "puesto": "Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado (ingreso libre)",
-   "cuerpo": "Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado",
-   "organismo": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
-   "ambito": "estatal",
-   "ambitoNombre": "Estado (AGE)",
-   "subgrupo": "C1",
-   "grupoLaboral": null,
-   "personal": "funcionario",
-   "sistema": "oposicion",
-   "plazas": 1103,
-   "accesible": "si",
-   "motivoAccesible": "Subgrupo C1, turno libre y titulación de Bachiller o Técnico, que su Técnico Superior supera. Conviene revisar el anexo V porque no aparece completo.",
-   "titulacion": "Bachiller o Técnico (base 3.7.2). Se admite acreditar un título superior, como el de Técnico Superior.",
-   "requisitos": "Requisitos generales de la convocatoria. El anexo V, con programa y ejercicios, no aparece completo en el texto recibido.",
-   "estado": "abierta",
-   "publicado": "2026-11-26",
-   "publicadoBOE": "2026-11-26",
-   "inicioPlazo": "2026-11-27",
-   "finPlazo": "2026-12-29",
-   "plazoTexto": "20 días hábiles",
-   "aperturaEstimada": null,
-   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
-   "tasa": 15.57,
-   "enlaces": [
-    {
-     "fuente": "BOE",
-     "id": "BOE-A-2026-24839",
-     "fecha": "2026-11-26",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839",
-     "titulo": "Resolución de 24 de noviembre de 2026, de la Secretaría de Estado de Función Pública, por la que se convocan procesos selectivos para el ingreso y el acceso en Cuerpos de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección.",
-     "tipo": "convocatoria"
-    }
-   ],
-   "resumen": "Convocatoria del INAP (Secretaría de Estado de Función Pública) de ingreso libre y promoción interna en el Cuerpo General Auxiliar (C2), el Cuerpo General Administrativo (C1) y el Cuerpo de Técnicos Auxiliares de Informática (C1), con plazo de 20 días hábiles desde el 27/11/2026. Los cuerpos A2 de Gestión quedan fuera por exigir título universitario.",
-   "temario": {
-    "disponible": false,
-    "num_temas": null,
-    "bloques": []
-   },
-   "ejercicios": [],
-   "dificultad": {
-    "nivel": 3,
-    "explicacion": "El programa y los ejercicios del anexo V no están completos en el texto recibido. La estimación de dificultad es provisional, dado que el perfil técnico informático puede suponer ventaja."
-   },
-   "aspirantes": {
-    "estimacion": "30.000–60.000 (≈ 27–55 por plaza)",
-    "explicacion": "Estimación orientativa basada en ratios de cuerpos técnicos del Estado de nivel C1; no hay datos de ediciones anteriores en el texto."
-   },
-   "afin": true,
-   "nuevo": false,
-   "modo": "ia"
-  },
-  {
-   "id": 63,
-   "puesto": "Auxiliar de Archivos, Bibliotecas y Museos (acceso libre)",
-   "cuerpo": "Cuerpo de Técnicos Auxiliares, Escala de Auxiliares de Archivos, Bibliotecas y Museos, Administración Especial",
-   "organismo": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
-   "ambito": "comunidad_madrid",
-   "ambitoNombre": "Comunidad de Madrid",
-   "subgrupo": "C1",
-   "grupoLaboral": "Grupo Profesional III",
-   "personal": "funcionario",
-   "sistema": "oposicion",
-   "plazas": 29,
-   "accesible": "si",
-   "motivoAccesible": "Es turno libre y la titulación exigida es Bachiller o Técnico de FP, que cumple su Técnico Superior.",
-   "titulacion": "Bachiller, Técnico de Formación Profesional o titulación equivalente",
-   "requisitos": "Ausencia de condena firme por delitos contra la libertad e indemnidad sexual si hay contacto habitual con menores o con personas con discapacidad o en situación de dependencia. Dos plazas reservadas para discapacidad igual o superior al 33 %. Certificado negativo de delitos sexuales al tomar posesión si el puesto implica contacto con menores.",
-   "estado": "abierta",
-   "publicado": "2026-11-27",
-   "publicadoBOE": null,
-   "inicioPlazo": "2026-11-30",
-   "finPlazo": "2026-12-30",
-   "plazoTexto": "20 días hábiles",
-   "aperturaEstimada": null,
-   "urlInscripcion": "http://www.comunidad.madrid/servicios/empleo/oposiciones-administracion-servicios-comunidad-madrid",
-   "tasa": 21.11,
-   "enlaces": [
-    {
-     "fuente": "BOCM",
-     "id": "BOCM-20261127-1",
-     "fecha": "2026-11-27",
-     "url": "https://www.bocm.es/bocm-20261127-1",
-     "titulo": "Convocatoria proceso selectivo – Orden 2534/2026, de 12 de noviembre, de la Consejería de Economía, Hacienda y Empleo, por la que se convocan pruebas selectivas para el ingreso, por el sistema general de acceso libre y por promoción interna, en el Cuerpo de Técnicos Auxiliares, Escala de Auxiliares de Archivos, Bibliotecas y Museos, de Administración Especial, Grupo C, Subgrupo C1, de la Comunidad de Madrid",
-     "tipo": "convocatoria"
-    }
-   ],
-   "resumen": "Convocatoria de 29 plazas por acceso libre (oposición, C1) y 4 por promoción interna (concurso-oposición) para Auxiliares de Archivos, Bibliotecas y Museos de la Comunidad de Madrid. El plazo es de 20 días hábiles desde el 28 de noviembre de 2026; según un cálculo orientativo termina hacia el 29 de diciembre de 2026.",
-   "temario": {
-    "disponible": false,
-    "num_temas": null,
-    "bloques": []
-   },
-   "ejercicios": [],
-   "dificultad": {
-    "nivel": 3,
-    "explicacion": "El texto no incluye el programa ni el detalle de los ejercicios (están en los Anexos III y I), por lo que la valoración es orientativa. Se trata de una oposición de C1 con 29 plazas y temario probablemente amplio."
-   },
-   "aspirantes": {
-    "estimacion": "1.500–3.000 (≈ 50–100 por plaza)",
-    "explicacion": "Estimación orientativa basada en ratios típicos de los cuerpos C1 de la Comunidad de Madrid con requisito de Bachiller o FP. No se dispone de datos de ediciones anteriores de esta escala."
-   },
-   "afin": false,
-   "nuevo": false,
-   "modo": "ia"
-  },
   {
    "id": 67,
    "puesto": "Cocinero/a",
@@ -1310,6 +1059,883 @@ window.RADAR = {
     "explicacion": "Estimación orientativa, no basada en ediciones anteriores conocidas. Plaza única de nivel 6 en Barcelona con requisito de FP o Bachillerato, lo que atrae a muchos candidatos."
    },
    "afin": false,
+   "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 106,
+   "puesto": "Bombero Especialista Conductor",
+   "cuerpo": "Cuerpo de Bomberos de la Comunidad de Madrid, Escala Ejecutiva u Operativa, Categoría de Bombero Especialista",
+   "organismo": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+   "ambito": "comunidad_madrid",
+   "ambitoNombre": "Comunidad de Madrid",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 137,
+   "accesible": "si",
+   "motivoAccesible": "Subgrupo C1 con turno libre y titulación exigida de Bachiller o Técnico, que cubre su Técnico Superior. Debe tener además el permiso C con E y superar las pruebas físicas y médicas.",
+   "titulacion": "Bachiller, Técnico o equivalente (el Técnico Superior cumple el requisito)",
+   "requisitos": "Nacionalidad española o de la UE según el Decreto 230/2001; permiso de conducir clase C con E asociado (se aporta copia con la solicitud); capacidad funcional y ausencia de patologías del Anexo III; curso selectivo obligatorio de al menos seis meses.",
+   "estado": "abierta",
+   "publicado": "2026-12-30",
+   "publicadoBOE": null,
+   "inicioPlazo": "2026-12-31",
+   "finPlazo": "2027-01-29",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "http://www.comunidad.madrid/empleo/oposiciones-administracion-servicios-comunidad-madrid",
+   "tasa": 28.14,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261230-5",
+     "fecha": "2026-12-30",
+     "url": "https://www.bocm.es/bocm-20261230-5",
+     "titulo": "Convocatoria proceso selectivo – Orden 2787/2026, de 3 de diciembre, de la Consejería de Economía, Hacienda y Empleo, por la que se convocan pruebas selectivas para el ingreso en el Cuerpo de Bomberos de la Comunidad de Madrid, Escala Ejecutiva u Operativa, Categoría de Bombero Especialista, Puestos de Bombero Especialista Conductor, Grupo C, Subgrupo C1",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria de 137 plazas de Bombero Especialista Conductor (Grupo C, Subgrupo C1) del Cuerpo de Bomberos de la Comunidad de Madrid, por acceso libre y oposición. El plazo de solicitudes es de 20 días hábiles desde el día siguiente a la publicación en el BOCM del 30 de diciembre de 2026, e incluye un examen físico y pruebas de aptitud, además de permiso de conducir C con E.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [
+    {
+     "nombre": "Primer ejercicio (test de conocimientos y psicotécnico, eliminatorio)",
+     "descripcion": "180 preguntas tipo test más 10 de reserva, con cuatro respuestas y una correcta. Consta de un cuestionario psicotécnico de 40 preguntas (+4 de reserva) en 44 minutos sobre razonamiento abstracto y concreto, razonamiento espacial y atención, y un cuestionario de 140 preguntas (+6 de reserva) en 146 minutos sobre el programa del Anexo I. Las incorrectas restan un tercio del valor de la correcta. Se exige un mínimo de 70 aciertos netos en el segundo cuestionario. Se puntúa de 0 a 20 y hay que obtener al menos 10."
+    },
+    {
+     "nombre": "Segundo ejercicio (pruebas físicas, eliminatorio)",
+     "descripcion": "Seis pruebas: natación de 100 m, subir a brazo una cuerda lisa de 6 m, levantar 40 kg, carrera de 60 m, carrera de 300 m y carrera de 2.000 m. Se puntúa sobre 30 puntos y hay que alcanzar la marca mínima en cada prueba. Incluye declaración responsable de aptitud médica y posible control antidopaje."
+    },
+    {
+     "nombre": "Tercer ejercicio (tolerancia a espacios confinados y altura, apto/no apto)",
+     "descripcion": "Prueba de espacios confinados sin luz, de 5 a 10 minutos, en una instalación con pasos estrechos y niveles. Prueba de altura: recorrido de más de 20 metros sobre una superficie sin barandilla durante un máximo de 5 minutos, identificando caracteres. Hay que superar ambas pruebas."
+    },
+    {
+     "nombre": "Cuarto ejercicio (reconocimiento médico, apto/no apto)",
+     "descripcion": "Reconocimiento médico realizado por el Tribunal Médico a los 137 mejores aspirantes tras el tercer ejercicio, con pruebas clínicas y analíticas. Se aplican las patologías excluyentes del Anexo III."
+    }
+   ],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "Test de 180 preguntas con penalización, pruebas físicas con marcas mínimas, pruebas de altura y espacios confinados, y reconocimiento médico. Hay que sumar además un curso selectivo de al menos seis meses, con 137 plazas."
+   },
+   "aspirantes": {
+    "estimacion": "3.000–6.000 (≈ 20–45 por plaza)",
+    "explicacion": "Estimación orientativa basada en la convocatoria de bomberos de la Comunidad de Madrid y en ratios típicos para cuerpos de bomberos con plazas numerosas. No se conocen datos de ediciones anteriores de este texto."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 109,
+   "puesto": "Ayudante de Laboratorio",
+   "cuerpo": "Cuerpo Especial de Ayudantes de Laboratorio del INTCF (código 4054)",
+   "organismo": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "DESCONOCIDO",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 12,
+   "accesible": "dudoso",
+   "motivoAccesible": "Exige un título de FP de las familias de Química o Sanidad, que no coincide con Desarrollo de Aplicaciones Multiplataforma ni con Marketing y Publicidad; el anuncio no indica el subgrupo.",
+   "titulacion": "Título de Técnico en Formación Profesional de las familias profesionales de Química y Sanidad, o equivalentes",
+   "requisitos": "Nacionalidad española; capacidad funcional para las tareas del cuerpo; edad mínima 16 años y no superar la edad de jubilación forzosa; no haber sido separado de la Administración ni inhabilitado; no tener condena por delito doloso sin cancelar antecedentes; no ser ya funcionario de carrera de este cuerpo; certificado digital de persona física; titulaciones extranjeras con homologación o certificado de equivalencia. Se reserva 1 plaza para discapacidad igual o superior al 33 por ciento.",
+   "estado": "abierta",
+   "publicado": "2026-12-30",
+   "publicadoBOE": "2026-12-30",
+   "inicioPlazo": "2026-12-31",
+   "finPlazo": "2027-01-29",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 11.66,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-27550",
+     "fecha": "2026-12-30",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27550",
+     "titulo": "Orden PJC/1408/2026, de 21 de diciembre, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, al Cuerpo Especial de Ayudantes de Laboratorio del Instituto Nacional de Toxicología y Ciencias Forenses.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria del INTCF (Ministerio de la Presidencia, Justicia y Relaciones con las Cortes) para 13 plazas de Ayudante de Laboratorio (12 de acceso libre y 1 de discapacidad), con dos test eliminatorios el mismo día. El plazo de 20 días hábiles empieza al día siguiente de la publicación en el BOE del 30-12-2026, pero exige un título de Técnico de FP de Química o Sanidad, que no coincide con los suyos.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 28,
+    "bloques": [
+     {
+      "nombre": "Parte general",
+      "num_temas": 13,
+      "resumen": "Constitución, Unión Europea y Derechos Humanos; igualdad de género y violencia de género; Gobierno Abierto; organización de la Administración de Justicia y protección de datos; régimen del personal al servicio de la Justicia y del INTCF; responsabilidad disciplinaria y penal; prevención de riesgos laborales y norma UNE-EN ISO/IEC 17025."
+     },
+     {
+      "nombre": "Parte específica",
+      "num_temas": 15,
+      "resumen": "Gestión de muestras forenses (recepción, cadena de custodia, tipos de muestra, muestreo); funciones del ayudante y organización del laboratorio; seguridad, gases y residuos peligrosos; técnicas de laboratorio (operaciones con muestras, esterilización, destilación, extracción, balanzas, disoluciones, pH, material volumétrico, calefacción y refrigeración)."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Primer ejercicio (teórico, tipo test, eliminatorio)",
+     "descripcion": "50 preguntas de la parte general con 4 alternativas y una correcta, 60 minutos, calificación de 0 a 50. Acierto +1, error −0,25, no contestada 0. Nota mínima 25. Se celebra el mismo día que el segundo."
+    },
+    {
+     "nombre": "Segundo ejercicio (teórico-práctico, tipo test, eliminatorio)",
+     "descripcion": "50 preguntas de la parte específica con 4 alternativas y una correcta, 60 minutos, calificación de 0 a 50. Acierto +1, error −0,25, no contestada 0. Nota mínima 25. Solo se corrige si se supera el primero."
+    }
+   ],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "Son 28 temas de contenido técnico de laboratorio forense y 100 preguntas tipo test en total con penalización por error, lo que exige un estudio intenso; con 13 plazas la competencia también es alta."
+   },
+   "aspirantes": {
+    "estimacion": "500–1.500 (≈ 40–115 por plaza)",
+    "explicacion": "Estimación orientativa, no basada en ediciones anteriores de esta convocatoria que consten en el texto. Se apoya en una oferta muy reducida, un cuerpo estatal con acceso amplio por FP y el requisito de titulación específica."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 110,
+   "puesto": "Técnico Especialista (INTCF)",
+   "cuerpo": "Cuerpo Especial de Técnicos Especialistas del INTCF (código 4053), ingreso por turno libre",
+   "organismo": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "DESCONOCIDO",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 18,
+   "accesible": "dudoso",
+   "motivoAccesible": "Exige un Técnico Superior de FP de Química o Sanidad, que no coincide con DAM ni Marketing y Publicidad; el texto no indica el subgrupo.",
+   "titulacion": "Técnico Superior en Formación Profesional de las familias profesionales de Química o Sanidad, o equivalentes",
+   "requisitos": "Nacionalidad española; capacidad funcional; no haber sido separado de la Administración ni inhabilitado; no tener antecedentes por delito doloso con pena privativa de libertad; no ser funcionario de carrera de este cuerpo; títulos extranjeros con homologación o equivalencia. Incluye 2 plazas reservadas a personas con discapacidad igual o superior al 33 %.",
+   "estado": "abierta",
+   "publicado": "2026-12-30",
+   "publicadoBOE": "2026-12-30",
+   "inicioPlazo": "2026-12-31",
+   "finPlazo": "2027-01-29",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-27552",
+     "fecha": "2026-12-30",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27552",
+     "titulo": "Orden PJC/1410/2026, de 21 de diciembre, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, al Cuerpo Especial de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria del INTCF para 27 plazas de Técnico Especialista (18 por turno libre y 9 por promoción interna), con plazo de 20 días hábiles desde el 31/12/2026. Exige Técnico Superior de FP de las familias Química o Sanidad, título que no coincide con los suyos (DAM o Marketing y Publicidad), por lo que la accesibilidad es dudosa.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 47,
+    "bloques": [
+     {
+      "nombre": "Parte general: Derecho y Administración de Justicia",
+      "num_temas": 8,
+      "resumen": "Constitución, igualdad de género, Gobierno Abierto, organización de la Administración de Justicia, proceso penal, delitos de funcionarios y estatuto de los funcionarios de Justicia."
+     },
+     {
+      "nombre": "Parte general: INTCF, Institutos de Medicina Legal y prevención",
+      "num_temas": 4,
+      "resumen": "Funciones y normas del INTCF, Institutos de Medicina Legal, funciones del técnico especialista y prevención de riesgos laborales."
+     },
+     {
+      "nombre": "Parte general: calidad y control analítico",
+      "num_temas": 14,
+      "resumen": "Acreditación ISO/IEC 17025, validación analítica, documentación del sistema de calidad, control de calidad, cadena de custodia, gestión de muestras, equipos (balanzas, centrífugas), material de laboratorio, reactivos y material de referencia."
+     },
+     {
+      "nombre": "Parte específica: técnicas instrumentales",
+      "num_temas": 6,
+      "resumen": "Microscopía, cromatografía, espectroscopía, electroforesis, enzimoinmunoensayo y esterilización con autoclave."
+     },
+     {
+      "nombre": "Parte específica: preparación de muestras y riesgos",
+      "num_temas": 6,
+      "resumen": "Riesgos químicos y biológicos, preparación de muestras toxicológicas, criminalísticas, de manchas de sangre y saliva, de semen y medioambientales."
+     },
+     {
+      "nombre": "Parte específica: histopatología",
+      "num_temas": 3,
+      "resumen": "Fijación, inclusión en parafina y tinciones histológicas."
+     },
+     {
+      "nombre": "Parte específica: normas de remisión de muestras y residuos",
+      "num_temas": 6,
+      "resumen": "Preparación y remisión de muestras para toxicología, medioambiente, criminalística, histopatología y estudios biológicos, y gestión de residuos peligrosos."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Primer ejercicio",
+     "descripcion": "Test de 80 preguntas con 4 respuestas sobre la parte general, en 90 minutos. Puntuación de 0 a 20, mínimo 10 para superarlo y eliminatorio. Acierto +0,25, error −0,0625."
+    },
+    {
+     "nombre": "Segundo ejercicio",
+     "descripcion": "Test de 100 preguntas con 4 respuestas sobre la parte específica, en 110 minutos. Puntuación de 0 a 20, mínimo 10 y eliminatorio. Acierto +0,2, error −0,05."
+    },
+    {
+     "nombre": "Tercer ejercicio",
+     "descripcion": "Práctico: 20 preguntas tipo test sobre supuestos prácticos de la parte específica, en 60 minutos. Puntuación de 0 a 40 (2 puntos por acierto), mínimo 20 y eliminatorio. Error −0,5."
+    }
+   ],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "Temario de 47 temas, muy técnico y de laboratorio forense, con tres ejercicios tipo test eliminatorios y elevado número de preguntas, además de un requisito de titulación que no coincide con el suyo."
+   },
+   "aspirantes": {
+    "estimacion": "600–1.500 (≈ 35–80 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicos de cuerpos técnicos de la Administración de Justicia con pocas plazas y temario exigente; no hay datos de convocatorias anteriores en el texto."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 111,
+   "puesto": "Tramitación Procesal y Administrativa",
+   "cuerpo": "Cuerpo de Tramitación Procesal y Administrativa (código 4049)",
+   "organismo": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 1010,
+   "accesible": "si",
+   "motivoAccesible": "Exige Bachillerato o equivalente, que cumples con tu Técnico Superior, y hay turno libre.",
+   "titulacion": "Bachillerato o equivalente",
+   "requisitos": "Nacionalidad española, capacidad funcional, no haber sido separado del servicio público, no ser ya funcionario de carrera de este cuerpo, no tener antecedentes penales cancelables. Titulaciones extranjeras con homologación o equivalencia.",
+   "estado": "abierta",
+   "publicado": "2026-12-30",
+   "publicadoBOE": "2026-12-30",
+   "inicioPlazo": "2026-12-31",
+   "finPlazo": "2027-01-29",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-27553",
+     "fecha": "2026-12-30",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27553",
+     "titulo": "Orden PJC/1411/2026, de 21 de diciembre, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, a los Cuerpos de Gestión Procesal y Administrativa, Tramitación Procesal y Administrativa y Auxilio Judicial de la Administración de Justicia.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria del Ministerio de Justicia para ingreso por turno libre en los Cuerpos de Gestión Procesal y Administrativa, Tramitación Procesal y Administrativa y Auxilio Judicial (658, 1.010 y 335 plazas). Solo Tramitación (C1) y Auxilio (C2) son accesibles con tu título de Técnico Superior; Gestión exige un título universitario. El plazo de solicitud está abierto desde el 31/12/2026 y vence el 29/01/2027 (20 días hábiles, inscripción solo electrónica).",
+   "temario": {
+    "disponible": true,
+    "num_temas": 37,
+    "bloques": [
+     {
+      "nombre": "Derecho Constitucional y Organización Judicial",
+      "num_temas": 15,
+      "resumen": "Constitución, Cortes, Gobierno, Unión Europea, Poder Judicial, Tribunales de Instancia y Oficinas de Justicia, derechos de la ciudadanía ante la Justicia."
+     },
+     {
+      "nombre": "Procedimientos civiles, penales y administrativos",
+      "num_temas": 12,
+      "resumen": "Juicio ordinario y verbal, ejecución civil, procesos matrimoniales y monitorio, procedimiento penal, delitos leves, recurso contencioso-administrativo y proceso laboral."
+     },
+     {
+      "nombre": "Actos procesales, registro civil y archivo",
+      "num_temas": 6,
+      "resumen": "Requisitos y plazos de los actos procesales, resoluciones judiciales, comunicaciones, Registro Civil e inscripciones, archivo judicial."
+     },
+     {
+      "nombre": "Informática y ofimática",
+      "num_temas": 6,
+      "resumen": "Hardware y software, sistemas operativos, Windows, explorador de archivos, Word 365, Outlook 365 e Internet."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Primer ejercicio",
+     "descripcion": "Test de 100 preguntas con 4 respuestas (1 correcta) sobre temas 1 a 31, 110 minutos, 0 a 60 puntos. Acierto +0,60; error -0,15. Eliminatorio con mínimo de 30 puntos."
+    },
+    {
+     "nombre": "Segundo ejercicio",
+     "descripcion": "Caso práctico con 10 preguntas tipo test, 30 minutos, 0 a 20 puntos (2 por acierto). Error -0,50. Eliminatorio con mínimo de 10 puntos."
+    },
+    {
+     "nombre": "Tercer ejercicio",
+     "descripcion": "Test de 20 preguntas prácticas sobre Windows 11 y Microsoft 365 (temas 32 a 37), 40 minutos, 0 a 20 puntos. Error -0,25. Eliminatorio con mínimo de 10 puntos."
+    }
+   ],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Temario más corto que Gestión y requisito de título bajo, pero con un examen ofimático específico y 1.010 plazas que atraen mucha demanda."
+   },
+   "aspirantes": {
+    "estimacion": "30.000-45.000 (≈ 30-45 por plaza)",
+    "explicacion": "Estimación orientativa: es el cuerpo con más plazas y requisito de titulación bajo, por lo que se espera alta demanda; no hay datos de ediciones previas en el texto."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 112,
+   "puesto": "Auxilio Judicial",
+   "cuerpo": "Cuerpo de Auxilio Judicial (código 4050)",
+   "organismo": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C2",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 335,
+   "accesible": "si",
+   "motivoAccesible": "Exige ESO o equivalente, que cumples con tu Técnico Superior, y hay turno libre.",
+   "titulacion": "Graduado en Educación Secundaria Obligatoria o equivalente",
+   "requisitos": "Nacionalidad española, capacidad funcional, no haber sido separado del servicio público, no ser ya funcionario de carrera de este cuerpo, no tener antecedentes penales cancelables. Titulaciones extranjeras con homologación o equivalencia.",
+   "estado": "abierta",
+   "publicado": "2026-12-30",
+   "publicadoBOE": "2026-12-30",
+   "inicioPlazo": "2026-12-31",
+   "finPlazo": "2027-01-29",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 11.66,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-27553",
+     "fecha": "2026-12-30",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27553",
+     "titulo": "Orden PJC/1411/2026, de 21 de diciembre, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, a los Cuerpos de Gestión Procesal y Administrativa, Tramitación Procesal y Administrativa y Auxilio Judicial de la Administración de Justicia.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria del Ministerio de Justicia para ingreso por turno libre en los Cuerpos de Gestión Procesal y Administrativa, Tramitación Procesal y Administrativa y Auxilio Judicial (658, 1.010 y 335 plazas). Solo Tramitación (C1) y Auxilio (C2) son accesibles con tu título de Técnico Superior; Gestión exige un título universitario. El plazo de solicitud está abierto desde el 31/12/2026 y vence el 29/01/2027 (20 días hábiles, inscripción solo electrónica).",
+   "temario": {
+    "disponible": true,
+    "num_temas": 26,
+    "bloques": [
+     {
+      "nombre": "Derecho Constitucional y Organización Judicial",
+      "num_temas": 11,
+      "resumen": "Constitución, Cortes, Gobierno, Unión Europea, Poder Judicial, Tribunales de Instancia y derechos de la ciudadanía ante la Justicia."
+     },
+     {
+      "nombre": "Procedimientos civiles, penales y administrativos",
+      "num_temas": 8,
+      "resumen": "Procesos declarativos y de ejecución civil, medidas cautelares, procedimiento penal, juicios rápidos, delitos leves y contencioso-administrativo."
+     },
+     {
+      "nombre": "Actos procesales, comunicaciones y Registro Civil",
+      "num_temas": 7,
+      "resumen": "Requisitos y plazos de actos procesales, resoluciones, exhortos y mandamientos, notificaciones, Registro Civil y archivo judicial."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Primer ejercicio",
+     "descripcion": "Test de 100 preguntas con 4 respuestas (1 correcta) sobre el programa (anexo VI.c), 110 minutos, 0 a 60 puntos. Acierto +0,60; error -0,15. Eliminatorio con mínimo de 30 puntos."
+    },
+    {
+     "nombre": "Segundo ejercicio",
+     "descripcion": "Test de 40 preguntas sobre dos casos prácticos de diligencia judicial, 60 minutos, 0 a 40 puntos (1 por acierto). Error -0,25. Eliminatorio con mínimo de 20 puntos."
+    }
+   ],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Dos ejercicios tipo test y temario más breve, pero la competencia por plaza suele ser elevada por el requisito de título mínimo."
+   },
+   "aspirantes": {
+    "estimacion": "10.000-15.000 (≈ 30-45 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicos de cuerpos de justicia con requisito de ESO; el texto no incluye datos de convocatorias anteriores."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 113,
+   "puesto": "Agente del Servicio de Vigilancia Aduanera (especialidad Investigación)",
+   "cuerpo": "Cuerpo de Agentes del Servicio de Vigilancia Aduanera, código 0010I",
+   "organismo": "MINISTERIO DE HACIENDA",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 180,
+   "accesible": "si",
+   "motivoAccesible": "Exige Bachiller o Técnico, por lo que tu título de Técnico Superior cumple el requisito; hay turno libre. Verifica el subgrupo, que no figura expresamente en el anuncio.",
+   "titulacion": "Bachiller o Técnico (o equivalente), a la fecha de fin de solicitudes",
+   "requisitos": "Nacionalidad española; no tener antecedentes penales; permiso de conducir categoría B; compromiso de portar armas; capacidad funcional; edad mínima 16 años y no superar la de jubilación forzosa. De las 180 plazas, 110 corresponden al RD 387/2026 y 70 al RD 656/2024. El subgrupo C1 no aparece en el texto; se indica por la naturaleza del cuerpo y debe verificarse en el BOE.",
+   "estado": "abierta",
+   "publicado": "2026-12-30",
+   "publicadoBOE": "2026-12-30",
+   "inicioPlazo": "2026-12-31",
+   "finPlazo": "2027-01-29",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://sede.agenciatributaria.gob.es/Sede/procedimientoini/B201.shtml",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-27555",
+     "fecha": "2026-12-30",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27555",
+     "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Agentes del Servicio de Vigilancia Aduanera, especialidades de Investigación y Marítima.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria del Estado de 202 plazas de acceso libre en el Cuerpo de Agentes del Servicio de Vigilancia Aduanera (180 de la especialidad de Investigación y 22 de la Marítima), con plazo de solicitud de 20 días hábiles desde el 31 de diciembre de 2026. Exige Bachiller o Técnico, por lo que es accesible con tu titulación de Técnico Superior, aunque requiere carnet B, pruebas físicas y médicas.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 37,
+    "bloques": [
+     {
+      "nombre": "Organización del Estado y de la Administración pública y Derecho Administrativo",
+      "num_temas": 9,
+      "resumen": "Constitución, UE, Administración General del Estado, administración electrónica, Estatuto Básico del Empleado Público, Agencia Tributaria, fuentes del derecho, procedimiento administrativo e igualdad de género."
+     },
+     {
+      "nombre": "Legislación Aduanera",
+      "num_temas": 8,
+      "resumen": "Territorio aduanero, arancel, deuda aduanera, despacho, regímenes especiales (tránsito, depósito, perfeccionamiento) y asistencia mutua (Nápoles II, Reglamento 515/97)."
+     },
+     {
+      "nombre": "Derecho Penal, Legislación de Contrabando y Derecho Procesal",
+      "num_temas": 14,
+      "resumen": "Código Penal y delitos (contrabando, blanqueo, Hacienda Pública, contra la Administración), detención, entrada y registro, atestado, proceso penal y Ministerio Fiscal."
+     },
+     {
+      "nombre": "Derecho Financiero y Tributario, Impuestos Especiales y Medioambientales",
+      "num_temas": 6,
+      "resumen": "Ley General Tributaria, obligación tributaria, procedimiento y sanciones tributarias, Impuestos Especiales de fabricación, alcohol, hidrocarburos, tabaco e impuestos medioambientales."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Primer ejercicio (oposición, eliminatorio)",
+     "descripcion": "Cuestionario de 80 preguntas de respuesta múltiple con 4 alternativas (una correcta). Penaliza cada error con un cuarto del valor de un acierto. Puntuación de 0 a 30, mínimo 15. Tiempo máximo: 1 hora y 30 minutos."
+    },
+    {
+     "nombre": "Segundo ejercicio, primera parte (pruebas físicas, apto/no apto)",
+     "descripcion": "Hombres: 50 m en 8 s, 800 m en 3 min, salto de longitud de 3,42 m y 50 m natación en 50 s. Mujeres: 50 m en 9,60 s, 800 m en 3 min 53 s, salto de 2,85 m y 50 m natación en 1 min. Requiere certificado médico oficial de los 15 días previos."
+    },
+    {
+     "nombre": "Segundo ejercicio, segunda parte (prueba psicotécnica, apto/no apto)",
+     "descripcion": "Dos test de aptitud intelectual (35 preguntas en 30 min y 25 preguntas en 20 min), cuestionario de personalidad de 185 preguntas en 40 min y, excepcionalmente, entrevista personal. Apto si la aptitud intelectual alcanza el 50% de la puntuación máxima."
+    },
+    {
+     "nombre": "Tercer ejercicio, primera parte (supuesto teórico-práctico, eliminatorio)",
+     "descripcion": "Supuesto teórico-práctico de 2 horas, puntuado de 0 a 60 con mínimo de 30. Investigación: Legislación Aduanera y Derecho Penal/Procesal. Marítima: Derecho Penal/Procesal con cuestiones de navegación (Reglamento de abordajes, nudos, equipos de emergencia)."
+    },
+    {
+     "nombre": "Tercer ejercicio, segunda parte (prueba de aptitud médica, apto/no apto)",
+     "descripcion": "Reconocimiento médico según el cuadro de exclusiones del anexo IV (visión, audición, aparato locomotor, cardiovascular, psiquiátrico, analíticas de drogas, entre otros). Solo la superan quienes hayan aprobado la primera parte."
+    }
+   ],
+   "dificultad": {
+    "nivel": 5,
+    "explicacion": "Temario extenso (37 temas), test de 80 preguntas con penalización, supuesto práctico jurídico, pruebas físicas exigentes y reconocimiento médico estricto. Competencia alta por las 180 plazas."
+   },
+   "aspirantes": {
+    "estimacion": "10.000–20.000 (≈ 55–110 por plaza)",
+    "explicacion": "Estimación orientativa basada en las ratios típicas de cuerpos estatales con pruebas físicas y gran demanda. No se dispone de datos de ediciones anteriores de esta oposición en el texto."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 114,
+   "puesto": "Agente del Servicio de Vigilancia Aduanera (especialidad Marítima)",
+   "cuerpo": "Cuerpo de Agentes del Servicio de Vigilancia Aduanera, código 0010J",
+   "organismo": "MINISTERIO DE HACIENDA",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 22,
+   "accesible": "si",
+   "motivoAccesible": "Exige Bachiller o Técnico y hay turno libre, así que tu titulación cumple. Requiere además un título náutico (Marinero de Puente o Máquinas) o tarjeta de Marinero Pescador, que no tienes por defecto.",
+   "titulacion": "Bachiller o Técnico (o equivalente), a la fecha de fin de solicitudes",
+   "requisitos": "Nacionalidad española; carnet de conducir B; título profesional de Marinero de Puente o de Máquinas, o tarjeta profesional de Marinero Pescador; compromiso de portar armas; edad mínima 16 años. De las 22 plazas, 20 son del RD 387/2026 y 2 del RD 656/2024. 8 plazas se reservan a militares profesionales de tropa y marinería con 5 años de servicio; las no cubiertas se acumulan al acceso general. El subgrupo C1 no aparece en el texto; verifícalo en el BOE.",
+   "estado": "abierta",
+   "publicado": "2026-12-30",
+   "publicadoBOE": "2026-12-30",
+   "inicioPlazo": "2026-12-31",
+   "finPlazo": "2027-01-29",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://sede.agenciatributaria.gob.es/Sede/procedimientoini/B201.shtml",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-27555",
+     "fecha": "2026-12-30",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27555",
+     "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Agentes del Servicio de Vigilancia Aduanera, especialidades de Investigación y Marítima.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria del Estado de 202 plazas de acceso libre en el Cuerpo de Agentes del Servicio de Vigilancia Aduanera (180 de la especialidad de Investigación y 22 de la Marítima), con plazo de solicitud de 20 días hábiles desde el 31 de diciembre de 2026. Exige Bachiller o Técnico, por lo que es accesible con tu titulación de Técnico Superior, aunque requiere carnet B, pruebas físicas y médicas.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 37,
+    "bloques": [
+     {
+      "nombre": "Organización del Estado y de la Administración pública y Derecho Administrativo",
+      "num_temas": 9,
+      "resumen": "Constitución, UE, Administración General del Estado, administración electrónica, Estatuto Básico del Empleado Público, Agencia Tributaria, fuentes del derecho, procedimiento administrativo e igualdad de género."
+     },
+     {
+      "nombre": "Legislación Aduanera",
+      "num_temas": 8,
+      "resumen": "Territorio aduanero, arancel, deuda aduanera, despacho, regímenes especiales (tránsito, depósito, perfeccionamiento) y asistencia mutua (Nápoles II, Reglamento 515/97)."
+     },
+     {
+      "nombre": "Derecho Penal, Legislación de Contrabando y Derecho Procesal",
+      "num_temas": 14,
+      "resumen": "Código Penal y delitos (contrabando, blanqueo, Hacienda Pública, contra la Administración), detención, entrada y registro en embarcaciones, atestado, proceso penal y Ministerio Fiscal."
+     },
+     {
+      "nombre": "Derecho Marítimo y Seguridad Marítima",
+      "num_temas": 6,
+      "resumen": "Convención de Montego Bay, nacionalidad y despacho de buques, SOLAS y Reglamento de abordajes, prevención y extinción de incendios, salvamento y búsqueda de personas al agua, y comunicaciones y radiobalizas de socorro."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Primer ejercicio (oposición, eliminatorio)",
+     "descripcion": "Cuestionario de 80 preguntas de respuesta múltiple con 4 alternativas (una correcta). Penaliza cada error con un cuarto del valor de un acierto. Puntuación de 0 a 30, mínimo 15. Tiempo máximo: 1 hora y 30 minutos."
+    },
+    {
+     "nombre": "Segundo ejercicio, primera parte (pruebas físicas, apto/no apto)",
+     "descripcion": "Hombres: 50 m en 8 s, 800 m en 3 min, salto de longitud de 3,42 m y 50 m natación en 50 s. Mujeres: 50 m en 9,60 s, 800 m en 3 min 53 s, salto de 2,85 m y 50 m natación en 1 min. Requiere certificado médico oficial de los 15 días previos."
+    },
+    {
+     "nombre": "Segundo ejercicio, segunda parte (prueba psicotécnica, apto/no apto)",
+     "descripcion": "Dos test de aptitud intelectual (35 preguntas en 30 min y 25 preguntas en 20 min), cuestionario de personalidad de 185 preguntas en 40 min y, excepcionalmente, entrevista personal. Apto si la aptitud intelectual alcanza el 50% de la puntuación máxima. Los aspirantes de tropa y marinería reservados están exentos."
+    },
+    {
+     "nombre": "Tercer ejercicio, primera parte (supuesto teórico-práctico, eliminatorio)",
+     "descripcion": "Supuesto teórico-práctico de 2 horas, puntuado de 0 a 60 con mínimo de 30, sobre Derecho Penal/Procesal y cuestiones prácticas de marinero a bordo: notificación de demoras y marcaciones, Reglamento de abordajes, Código internacional de señales, órdenes al timonel en español e inglés, atraque, nudos y equipos de emergencia."
+    },
+    {
+     "nombre": "Tercer ejercicio, segunda parte (prueba de aptitud médica, apto/no apto)",
+     "descripcion": "Reconocimiento médico según el cuadro de exclusiones del anexo IV (visión, audición, aparato locomotor, cardiovascular, psiquiátrico, analíticas de drogas, entre otros). Solo la superan quienes hayan aprobado la primera parte."
+    }
+   ],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "Mismo temario general y pruebas que Investigación, con un tema marítimo técnico y cuestiones prácticas de navegación, pero menos plazas y, probablemente, menos competencia."
+   },
+   "aspirantes": {
+    "estimacion": "800–1.500 (≈ 35–70 por plaza)",
+    "explicacion": "Estimación orientativa. La exigencia de título náutico o tarjeta de Marinero Pescador reduce el número de candidatos elegibles. No hay datos de ediciones anteriores en el texto."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 115,
+   "puesto": "Agente Medioambiental (acceso libre)",
+   "cuerpo": "Escala de Agentes Medioambientales de Organismos Autónomos del Ministerio de Medio Ambiente (código 5000)",
+   "organismo": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 156,
+   "accesible": "si",
+   "motivoAccesible": "Subgrupo C1 con turno libre y titulación de Bachiller o Técnico, requisito que cumples con tu Técnico Superior.",
+   "titulacion": "Título de Bachiller o Técnico (o equivalente). Tu Técnico Superior cumple el requisito.",
+   "requisitos": "Nacionalidad española (o de la UE en los supuestos del punto 3.2), permiso de conducción clase B que debe mantenerse hasta la toma de posesión, capacidad funcional y no estar inhabilitado. Elegir ámbito territorial (General, Illes Balears o Islas Canarias) y provincia de examen; Illes Balears o Santa Cruz de Tenerife limitan las plazas a ese ámbito. Examen de 2 partes y prueba física.",
+   "estado": "abierta",
+   "publicado": "2026-12-30",
+   "publicadoBOE": "2026-12-30",
+   "inicioPlazo": "2026-12-31",
+   "finPlazo": "2027-01-29",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-27565",
+     "fecha": "2026-12-30",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27565",
+     "titulo": "Resolución de 18 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para el ingreso en la Escala de Agentes Medioambientales de Organismos Autónomos del Ministerio de Medio Ambiente por el sistema general de acceso libre, promoción interna y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria de 156 plazas de acceso libre y 8 de promoción interna para la Escala de Agentes Medioambientales de Organismos Autónomos del Ministerio para la Transición Ecológica, publicada en el BOE del 30-12-2026. Por acceso libre (C1, Bachiller o Técnico) es accesible para tu perfil; el plazo de 20 días hábiles empieza al día siguiente de esta publicación.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 38,
+    "bloques": [
+     {
+      "nombre": "Temas generales",
+      "num_temas": 13,
+      "resumen": "Constitución, Cortes y Gobierno, organización territorial, derecho administrativo (fuentes, acto y procedimiento), régimen del empleado público, Poder Judicial, igualdad y gobierno abierto."
+     },
+     {
+      "nombre": "Temas específicos",
+      "num_temas": 25,
+      "resumen": "Dominio público marítimo-terrestre y Ley de Costas, dominio público hidráulico y Ley de Aguas, planificación y vertidos, régimen sancionador, Ley de Montes, Red Natura 2000 y biodiversidad, CITES, lucha contra el furtivismo y Ley 4/2024 de agentes forestales y medioambientales."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Primer ejercicio (oposición, eliminatorio)",
+     "descripcion": "Dos partes realizadas conjuntamente, máximo 2 horas. Primera parte: test de 55 preguntas (más 5 de reserva) sobre el programa, con 4 respuestas y penalización de 1/4 por error; 0 a 50 puntos y mínimo 25. Segunda parte: un supuesto práctico elegido entre dos propuestos, con 15 preguntas (más 3 de reserva), 0 a 50 puntos y mínimo 25."
+    },
+    {
+     "nombre": "Segundo ejercicio (prueba física, eliminatorio)",
+     "descripcion": "Carrera de 4 km en pista o calle libre desde parado, en 25 minutos (hombres) o 30 minutos (mujeres). Calificación apto/no apto. Puede haber control de drogas tras la prueba."
+    }
+   ],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "Temario extenso (38 temas) muy técnico en costas, aguas y biodiversidad, test con penalización y prueba física eliminatoria. Son 156 plazas, lo que suaviza algo la exigencia."
+   },
+   "aspirantes": {
+    "estimacion": "3.000–6.000 (≈ 20–40 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicos de escalas medioambientales estatales con muchas plazas, no en datos de convocatorias anteriores de esta escala."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 117,
+   "puesto": "Administrativo de Tráfico (acceso libre)",
+   "cuerpo": "Cuerpo General Administrativo de la Administración del Estado, especialidad de Tráfico (código 1135I)",
+   "organismo": "MINISTERIO DEL INTERIOR",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 122,
+   "accesible": "si",
+   "motivoAccesible": "Acceso libre con turno libre y titulación de Bachiller o Técnico, que cumple su Técnico Superior. Exige además permiso de conducción B y C o D.",
+   "titulacion": "Título de Bachiller o Técnico (o en condiciones de obtenerlo a la fecha de fin de plazo)",
+   "requisitos": "Nacionalidad española (o de la UE en las condiciones previstas); edad mínima de 23 años; permiso de conducción clase B con al menos 3 años de antigüedad y permiso de clase C o D en vigor; capacidad funcional; no estar inhabilitado para cargos públicos. Elegir ámbito territorial: General (84), Cataluña (29), Illes Balears (4) o País Vasco (5).",
+   "estado": "proxima",
+   "publicado": "2026-12-31",
+   "publicadoBOE": "2026-12-31",
+   "inicioPlazo": "2027-01-04",
+   "finPlazo": "2027-02-01",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-27635",
+     "fecha": "2026-12-31",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27635",
+     "titulo": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y por promoción interna, en el Cuerpo General Administrativo de la Administración del Estado, especialidad de Tráfico.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria del Cuerpo General Administrativo de la Administración del Estado (C1), especialidad de Tráfico, con 122 plazas por acceso libre y 40 por promoción interna. El plazo de 20 días hábiles empieza el día siguiente a la publicación en el BOE de hoy.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 35,
+    "bloques": [
+     {
+      "nombre": "Organización del Estado y funcionamiento de la AGE",
+      "num_temas": 8,
+      "resumen": "Constitución, Cortes, Gobierno, organización territorial, administración electrónica, gobierno abierto, políticas de igualdad y discapacidad, y Estatuto Básico del Empleado Público."
+     },
+     {
+      "nombre": "Derecho Administrativo General",
+      "num_temas": 4,
+      "resumen": "Fuentes del derecho, actos administrativos, procedimiento administrativo común y recursos, incluida la jurisdicción contencioso-administrativa."
+     },
+     {
+      "nombre": "Normativa de Tráfico",
+      "num_temas": 9,
+      "resumen": "Marco jurídico de la seguridad vial, DGT y su organización, Estrategia de Seguridad Vial 2030, permisos de conducción, pruebas de aptitud y examinadores, mercancías peligrosas y enseñanza de la conducción."
+     },
+     {
+      "nombre": "Seguridad Vial",
+      "num_temas": 14,
+      "resumen": "Normas de circulación, velocidad y adelantamiento, maniobras, prioridad de paso, alumbrado, señalización, vehículos, seguridad activa y pasiva, técnica de conducción, siniestros y factores de riesgo."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Primer ejercicio: test",
+     "descripcion": "100 preguntas tipo test con 4 respuestas, una correcta; 100 minutos sin material. Cada acierto suma 1 punto, cada error resta 0,333 y las no contestadas no restan. Se puntúa de 0 a 100 y hay que obtener al menos 50. Eliminatorio."
+    },
+    {
+     "nombre": "Segundo ejercicio: prueba práctica de conducción",
+     "descripcion": "Conducción de un turismo en vías abiertas al tráfico general durante unos 30 minutos, con asesores especialistas. Se puntúa de 0 a 100 y hay que obtener al menos 50. Eliminatorio."
+    },
+    {
+     "nombre": "Curso selectivo",
+     "descripcion": "Se realiza tras la oposición con hasta 10 semanas en el Centro de Formación de la DGT en Móstoles y una semana de prácticas en Jefatura Provincial. Se califica como apto o no apto."
+    }
+   ],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "Temario amplio de 35 temas con un test de 100 preguntas penalizado y una prueba práctica de conducción eliminatoria. Es un proceso muy competido por el número de plazas y su atractivo."
+   },
+   "aspirantes": {
+    "estimacion": "4.000–8.000 (≈ 35–65 por plaza)",
+    "explicacion": "Estimación orientativa basada en la ratio típica de cuerpos C1 de la AGE con muchas plazas y en la posibilidad de presentarse desde toda España. No es una cifra oficial."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 107,
+   "puesto": "Profesor/a de Escuela de Música (flauta travesera)",
+   "cuerpo": "Técnico/a superior (OEP 2025)",
+   "organismo": "Ayuntamiento de Alcorcón",
+   "ambito": "ayuntamiento_alcorcon",
+   "ambitoNombre": "Ayto. Alcorcón",
+   "subgrupo": "DESCONOCIDO",
+   "grupoLaboral": null,
+   "personal": "desconocido",
+   "sistema": "concurso-oposicion",
+   "plazas": 1,
+   "accesible": "dudoso",
+   "motivoAccesible": "El anuncio no indica el subgrupo ni la titulación exigida. La denominación 'técnico/a superior' podría implicar un título universitario (A1/A2), por lo que hay que verificarlo en las bases.",
+   "titulacion": "No especificada en el anuncio; deberá consultarse en las bases.",
+   "requisitos": "Especialidad de flauta travesera. Resto de requisitos en las bases publicadas en la web municipal.",
+   "estado": "proxima",
+   "publicado": "2026-12-30",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "El plazo se abrirá al publicarse el extracto de la convocatoria en el BOE, según indica el anuncio. La fecha no consta; no se puede estimar con precisión.",
+   "urlInscripcion": "https://www.ayto-alcorcon.es/",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261230-97",
+     "fecha": "2026-12-30",
+     "url": "https://www.bocm.es/bocm-20261230-97",
+     "titulo": "– Alcorcón. Ofertas de empleo. Proceso selectivo",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria de 1 plaza de técnico/a superior de profesor/a de Escuela de Música (flauta travesera) del Ayuntamiento de Alcorcón, por concurso-oposición en turno libre (OEP 2025). El plazo de solicitudes se abrirá cuando se publique el extracto en el BOE y las bases están en la web municipal.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Concurso-oposición con una sola plaza y perfil musical especializado (flauta travesera). El temario y los ejercicios no constan en el anuncio, por lo que la valoración es provisional."
+   },
+   "aspirantes": {
+    "estimacion": "30–100 (≈30–100 por plaza)",
+    "explicacion": "Estimación orientativa, no dato oficial. Las plazas docentes especializadas de música en ayuntamientos suelen atraer a un número moderado de candidatos, según el perfil exigido."
+   },
+   "afin": false,
+   "nuevo": true,
+   "modo": "ia"
+  },
+  {
+   "id": 108,
+   "puesto": "Técnico/a de Gestión",
+   "cuerpo": "Técnico/a de Gestión",
+   "organismo": "Ayuntamiento de Pinto",
+   "ambito": "ayuntamiento_pinto",
+   "ambitoNombre": "Ayto. Pinto",
+   "subgrupo": "DESCONOCIDO",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 1,
+   "accesible": "dudoso",
+   "motivoAccesible": "El anuncio no indica subgrupo ni titulación exigida. Los puestos de Técnico de Gestión suelen ser A2 y pedir grado universitario, lo que sería no accesible; hay que comprobarlo en las bases.",
+   "titulacion": "No consta en el anuncio",
+   "requisitos": "No consta en el anuncio; revisar las bases.",
+   "estado": "proxima",
+   "publicado": "2026-12-30",
+   "publicadoBOE": null,
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": "El plazo se abrirá al día siguiente de la publicación del extracto de este anuncio en el BOE, por lo que aún no está abierto. Fecha exacta pendiente de dicha publicación.",
+   "urlInscripcion": "https://www.ayto-pinto.es/",
+   "tasa": 26.8,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261230-130",
+     "fecha": "2026-12-30",
+     "url": "https://www.bocm.es/bocm-20261230-130",
+     "titulo": "– Pinto. Ofertas de empleo. Proceso selectivo",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "El Ayuntamiento de Pinto convoca por oposición libre una plaza de Técnico/a de Gestión (funcionario), incluida en la OEP de 2024, con tasa de 26,80 euros. El plazo de solicitudes son 20 días hábiles desde el día siguiente a la publicación del extracto en el BOE, y las bases completas están en pinto.convoca.online.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Plaza única en oposición libre de un ayuntamiento. El temario y los ejercicios no vienen en el anuncio, por lo que la valoración es orientativa."
+   },
+   "aspirantes": {
+    "estimacion": "150–400 (≈150–400 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicos de plazas sueltas de ayuntamientos de tamaño medio-grande de la zona sur de Madrid. No hay datos de ediciones anteriores."
+   },
+   "afin": false,
    "nuevo": true,
    "modo": "ia"
   },
@@ -1364,7 +1990,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en plazas sueltas de oficios en ayuntamientos del área metropolitana de Madrid; no hay datos de ediciones anteriores en el anuncio."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1542,7 +2168,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa basada en ratios típicos de auxiliares administrativos de grandes ayuntamientos de Madrid; no hay datos de ediciones anteriores."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1596,7 +2222,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa; las plazas de Policía Local en municipios de la Comunidad de Madrid suelen tener muchos aspirantes."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1650,7 +2276,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa para una plaza única de C2 en un ayuntamiento de tamaño medio-grande."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1704,7 +2330,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa para una plaza única de C1."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -1758,7 +2384,7 @@ window.RADAR = {
     "explicacion": "Estimación orientativa para plazas de oficio de C2 en un ayuntamiento grande."
    },
    "afin": false,
-   "nuevo": true,
+   "nuevo": false,
    "modo": "ia"
   },
   {
@@ -2361,6 +2987,60 @@ window.RADAR = {
    },
    "afin": false,
    "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 116,
+   "puesto": "Técnico Superior Nivel 1",
+   "cuerpo": "Personal laboral fijo, categoría Técnico Superior Nivel 1 (convenio colectivo propio del Consorcio)",
+   "organismo": "MINISTERIO DE HACIENDA",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "LABORAL",
+   "grupoLaboral": null,
+   "personal": "laboral",
+   "sistema": "desconocido",
+   "plazas": 1,
+   "accesible": "dudoso",
+   "motivoAccesible": "El anuncio no indica la titulación exigida ni el sistema selectivo; hay que revisar las bases para confirmar si un Técnico Superior puede acceder.",
+   "titulacion": "No consta en el anuncio; se remite a las bases de la convocatoria.",
+   "requisitos": "No consta en el anuncio; se remite a las bases de la convocatoria.",
+   "estado": "consultar",
+   "publicado": "2026-12-31",
+   "publicadoBOE": "2026-12-31",
+   "inicioPlazo": null,
+   "finPlazo": null,
+   "plazoTexto": "",
+   "aperturaEstimada": "Las bases se publicarán el día siguiente a la publicación de la resolución en el BOE (31-12-2026), es decir, previsiblemente el 2027-01-01; el plazo de solicitudes se abrirá después según las bases.",
+   "urlInscripcion": "www.zonafranca.org",
+   "tasa": null,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-27631",
+     "fecha": "2026-12-31",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27631",
+     "titulo": "Resolución de 21 de diciembre de 2026, de la Delegación Especial del Estado en el Consorcio de la Zona Franca de Gran Canaria, por la que se convoca proceso selectivo para la provisión de plaza de personal laboral fijo.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "El Consorcio de la Zona Franca de Gran Canaria convoca una plaza de personal laboral fijo de Técnico Superior Nivel 1 por acceso libre, con cargo a la OEP 2026. Las bases se publicarán en su web y en el Punto de Acceso General el día siguiente a la publicación de la resolución en el BOE.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Estimación: plaza única de personal laboral, sin datos de temario ni ejercicios en el anuncio; la dificultad real dependerá de las bases."
+   },
+   "aspirantes": {
+    "estimacion": "50–150 (≈ 50–150 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicos de plazas laborales únicas de entidades estatales; no hay ediciones anteriores conocidas en el texto."
+   },
+   "afin": false,
+   "nuevo": true,
    "modo": "ia"
   },
   {
@@ -7312,6 +7992,257 @@ window.RADAR = {
    "aspirantes": {
     "estimacion": "700–1.500 (≈ 40–90 por plaza)",
     "explicacion": "Estimación orientativa. Al haber menos plazas que en Archivos o Bibliotecas, el número de aspirantes absolutos suele ser menor. No se dispone de datos de ediciones anteriores de esta escala."
+   },
+   "afin": false,
+   "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 60,
+   "puesto": "Cuerpo General Auxiliar de la Administración del Estado (ingreso libre)",
+   "cuerpo": "Cuerpo General Auxiliar de la Administración del Estado (código 1146)",
+   "organismo": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C2",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 1450,
+   "accesible": "si",
+   "motivoAccesible": "Subgrupo C2, turno libre y titulación de ESO, por debajo de su Técnico Superior.",
+   "titulacion": "Graduado en ESO o equivalente (Orden EDU/1603/2009). Se admite acreditar un título superior, como el de Técnico Superior.",
+   "requisitos": "Nacionalidad española o de otro Estado con derecho de libre circulación; capacidad funcional; no haber sido separado del servicio; no pertenecer ya al mismo cuerpo; ser mayor de 16 años y no superar la edad de jubilación.",
+   "estado": "cerrada",
+   "publicado": "2026-11-26",
+   "publicadoBOE": "2026-11-26",
+   "inicioPlazo": "2026-11-27",
+   "finPlazo": "2026-12-29",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 11.66,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-24839",
+     "fecha": "2026-11-26",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839",
+     "titulo": "Resolución de 24 de noviembre de 2026, de la Secretaría de Estado de Función Pública, por la que se convocan procesos selectivos para el ingreso y el acceso en Cuerpos de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria del INAP (Secretaría de Estado de Función Pública) de ingreso libre y promoción interna en el Cuerpo General Auxiliar (C2), el Cuerpo General Administrativo (C1) y el Cuerpo de Técnicos Auxiliares de Informática (C1), con plazo de 20 días hábiles desde el 27/11/2026. Los cuerpos A2 de Gestión quedan fuera por exigir título universitario.",
+   "temario": {
+    "disponible": true,
+    "num_temas": 28,
+    "bloques": [
+     {
+      "nombre": "Bloque I. Organización pública",
+      "num_temas": 16,
+      "resumen": "Constitución, Cortes, Gobierno, Administración General del Estado, organización territorial, Unión Europea, procedimiento administrativo, protección de datos, función pública, presupuesto e igualdad y discapacidad."
+     },
+     {
+      "nombre": "Bloque II. Actividad administrativa y ofimática",
+      "num_temas": 12,
+      "resumen": "Atención al público, registro y archivo, administración electrónica, informática básica, Windows 11, Word, Excel, Access, Outlook y Teams, internet e inteligencia artificial en el puesto de trabajo."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Primera parte (ejercicio único)",
+     "descripcion": "Cuestionario tipo test de hasta 60 preguntas: 30 del bloque I y 30 psicotécnicas, más 5 de reserva. Eliminatoria, mínimo 25 de 50 puntos. Cada error resta un tercio del valor de un acierto."
+    },
+    {
+     "nombre": "Segunda parte (ejercicio único)",
+     "descripcion": "Cuestionario tipo test de hasta 50 preguntas del bloque II, más 5 de reserva. Eliminatoria, mínimo 25 de 50 puntos. Cada error resta un tercio. Las preguntas de Windows y Office se refieren a Windows 11 y Microsoft 365 de escritorio. Tiempo total del ejercicio: 110 minutos."
+    }
+   ],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "Programa amplio de 28 temas y dos partes test con penalización de un tercio, aunque el psicotécnico es entrenable. Tiene muchas plazas (1.450), lo que facilita el acceso relativo."
+   },
+   "aspirantes": {
+    "estimacion": "80.000–130.000 (≈ 55–90 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicos de los cuerpos generales del Estado de nivel C2; no se dispone de datos de convocatorias anteriores en el texto."
+   },
+   "afin": false,
+   "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 61,
+   "puesto": "Cuerpo General Administrativo de la Administración del Estado (ingreso libre)",
+   "cuerpo": "Cuerpo General Administrativo de la Administración del Estado (código 1135)",
+   "organismo": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 2300,
+   "accesible": "si",
+   "motivoAccesible": "Subgrupo C1, turno libre y titulación de Bachiller o Técnico, que su Técnico Superior supera.",
+   "titulacion": "Bachiller o Técnico (Orden EDU/1603/2009). Se admite acreditar un título superior, como el de Técnico Superior.",
+   "requisitos": "Nacionalidad española o de otro Estado con derecho de libre circulación; capacidad funcional; no haber sido separado del servicio; mayor de 16 años.",
+   "estado": "cerrada",
+   "publicado": "2026-11-26",
+   "publicadoBOE": "2026-11-26",
+   "inicioPlazo": "2026-11-27",
+   "finPlazo": "2026-12-29",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-24839",
+     "fecha": "2026-11-26",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839",
+     "titulo": "Resolución de 24 de noviembre de 2026, de la Secretaría de Estado de Función Pública, por la que se convocan procesos selectivos para el ingreso y el acceso en Cuerpos de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria del INAP (Secretaría de Estado de Función Pública) de ingreso libre y promoción interna en el Cuerpo General Auxiliar (C2), el Cuerpo General Administrativo (C1) y el Cuerpo de Técnicos Auxiliares de Informática (C1), con plazo de 20 días hábiles desde el 27/11/2026. Los cuerpos A2 de Gestión quedan fuera por exigir título universitario.",
+   "temario": {
+    "disponible": true,
+    "num_temas": null,
+    "bloques": [
+     {
+      "nombre": "Bloque I. Organización del Estado y de la Administración pública",
+      "num_temas": 11,
+      "resumen": "Constitución, Corona, Cortes Generales, Poder Judicial, Gobierno, Gobierno Abierto, transparencia, Administración General del Estado, organización territorial y Unión Europea. El texto recibido está truncado y solo permite identificar con seguridad este bloque; el resto del programa (bloques II a VI) no aparece completo."
+     }
+    ]
+   },
+   "ejercicios": [
+    {
+     "nombre": "Primera parte",
+     "descripcion": "Cuestionario tipo test de hasta 70 preguntas: 40 de los bloques I a V y 30 del bloque VI (ofimática), más 5 de reserva. Eliminatoria, mínimo 25 de 50 puntos. Cada error resta un tercio."
+    },
+    {
+     "nombre": "Segunda parte",
+     "descripcion": "Supuesto práctico a elegir entre dos propuestos, con 20 preguntas tipo test. Eliminatoria, mínimo 25 de 50 puntos. Si no se marca el supuesto o se marcan los dos, no se corrige. Tiempo total de ambas partes: 100 minutos."
+    }
+   ],
+   "dificultad": {
+    "nivel": 4,
+    "explicacion": "Programa muy extenso (seis bloques), 70 preguntas más un supuesto práctico y penalización de un tercio. El número de plazas es alto, pero la competencia también lo es."
+   },
+   "aspirantes": {
+    "estimacion": "50.000–90.000 (≈ 20–40 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios habituales de los cuerpos C1 generales del Estado; no hay datos de ediciones anteriores en el texto."
+   },
+   "afin": false,
+   "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 62,
+   "puesto": "Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado (ingreso libre)",
+   "cuerpo": "Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado",
+   "organismo": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
+   "ambito": "estatal",
+   "ambitoNombre": "Estado (AGE)",
+   "subgrupo": "C1",
+   "grupoLaboral": null,
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 1103,
+   "accesible": "si",
+   "motivoAccesible": "Subgrupo C1, turno libre y titulación de Bachiller o Técnico, que su Técnico Superior supera. Conviene revisar el anexo V porque no aparece completo.",
+   "titulacion": "Bachiller o Técnico (base 3.7.2). Se admite acreditar un título superior, como el de Técnico Superior.",
+   "requisitos": "Requisitos generales de la convocatoria. El anexo V, con programa y ejercicios, no aparece completo en el texto recibido.",
+   "estado": "cerrada",
+   "publicado": "2026-11-26",
+   "publicadoBOE": "2026-11-26",
+   "inicioPlazo": "2026-11-27",
+   "finPlazo": "2026-12-29",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "tasa": 15.57,
+   "enlaces": [
+    {
+     "fuente": "BOE",
+     "id": "BOE-A-2026-24839",
+     "fecha": "2026-11-26",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839",
+     "titulo": "Resolución de 24 de noviembre de 2026, de la Secretaría de Estado de Función Pública, por la que se convocan procesos selectivos para el ingreso y el acceso en Cuerpos de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección.",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria del INAP (Secretaría de Estado de Función Pública) de ingreso libre y promoción interna en el Cuerpo General Auxiliar (C2), el Cuerpo General Administrativo (C1) y el Cuerpo de Técnicos Auxiliares de Informática (C1), con plazo de 20 días hábiles desde el 27/11/2026. Los cuerpos A2 de Gestión quedan fuera por exigir título universitario.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "El programa y los ejercicios del anexo V no están completos en el texto recibido. La estimación de dificultad es provisional, dado que el perfil técnico informático puede suponer ventaja."
+   },
+   "aspirantes": {
+    "estimacion": "30.000–60.000 (≈ 27–55 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios de cuerpos técnicos del Estado de nivel C1; no hay datos de ediciones anteriores en el texto."
+   },
+   "afin": true,
+   "nuevo": false,
+   "modo": "ia"
+  },
+  {
+   "id": 63,
+   "puesto": "Auxiliar de Archivos, Bibliotecas y Museos (acceso libre)",
+   "cuerpo": "Cuerpo de Técnicos Auxiliares, Escala de Auxiliares de Archivos, Bibliotecas y Museos, Administración Especial",
+   "organismo": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+   "ambito": "comunidad_madrid",
+   "ambitoNombre": "Comunidad de Madrid",
+   "subgrupo": "C1",
+   "grupoLaboral": "Grupo Profesional III",
+   "personal": "funcionario",
+   "sistema": "oposicion",
+   "plazas": 29,
+   "accesible": "si",
+   "motivoAccesible": "Es turno libre y la titulación exigida es Bachiller o Técnico de FP, que cumple su Técnico Superior.",
+   "titulacion": "Bachiller, Técnico de Formación Profesional o titulación equivalente",
+   "requisitos": "Ausencia de condena firme por delitos contra la libertad e indemnidad sexual si hay contacto habitual con menores o con personas con discapacidad o en situación de dependencia. Dos plazas reservadas para discapacidad igual o superior al 33 %. Certificado negativo de delitos sexuales al tomar posesión si el puesto implica contacto con menores.",
+   "estado": "cerrada",
+   "publicado": "2026-11-27",
+   "publicadoBOE": null,
+   "inicioPlazo": "2026-11-30",
+   "finPlazo": "2026-12-30",
+   "plazoTexto": "20 días hábiles",
+   "aperturaEstimada": null,
+   "urlInscripcion": "http://www.comunidad.madrid/servicios/empleo/oposiciones-administracion-servicios-comunidad-madrid",
+   "tasa": 21.11,
+   "enlaces": [
+    {
+     "fuente": "BOCM",
+     "id": "BOCM-20261127-1",
+     "fecha": "2026-11-27",
+     "url": "https://www.bocm.es/bocm-20261127-1",
+     "titulo": "Convocatoria proceso selectivo – Orden 2534/2026, de 12 de noviembre, de la Consejería de Economía, Hacienda y Empleo, por la que se convocan pruebas selectivas para el ingreso, por el sistema general de acceso libre y por promoción interna, en el Cuerpo de Técnicos Auxiliares, Escala de Auxiliares de Archivos, Bibliotecas y Museos, de Administración Especial, Grupo C, Subgrupo C1, de la Comunidad de Madrid",
+     "tipo": "convocatoria"
+    }
+   ],
+   "resumen": "Convocatoria de 29 plazas por acceso libre (oposición, C1) y 4 por promoción interna (concurso-oposición) para Auxiliares de Archivos, Bibliotecas y Museos de la Comunidad de Madrid. El plazo es de 20 días hábiles desde el 28 de noviembre de 2026; según un cálculo orientativo termina hacia el 29 de diciembre de 2026.",
+   "temario": {
+    "disponible": false,
+    "num_temas": null,
+    "bloques": []
+   },
+   "ejercicios": [],
+   "dificultad": {
+    "nivel": 3,
+    "explicacion": "El texto no incluye el programa ni el detalle de los ejercicios (están en los Anexos III y I), por lo que la valoración es orientativa. Se trata de una oposición de C1 con 29 plazas y temario probablemente amplio."
+   },
+   "aspirantes": {
+    "estimacion": "1.500–3.000 (≈ 50–100 por plaza)",
+    "explicacion": "Estimación orientativa basada en ratios típicos de los cuerpos C1 de la Comunidad de Madrid con requisito de Bachiller o FP. No se dispone de datos de ediciones anteriores de esta escala."
    },
    "afin": false,
    "nuevo": false,
