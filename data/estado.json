@@ -1,7 +1,15 @@
 {
- "ejecucion": "2027-01-01T16:25",
+ "ejecucion": "2027-01-02T15:08",
  "fuentes": {
   "BOE": {
+   "ok": 0,
+   "errores": 1,
+   "candidatos": 0,
+   "avisos": [
+    "No se pudo descargar https://www.boe.es/datosabiertos/api/boe/sumario/20270102"
+   ]
+  },
+  "BOCM": {
    "ok": 1,
    "errores": 0,
    "candidatos": 0,
